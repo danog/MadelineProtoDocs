@@ -120,7 +120,7 @@ $id = $MadelineProto->broadcastMessages(
         ['message' => 'This broadcast is powered by @MadelineProto!'],
         ['message' => 'This media broadcast is powered by @MadelineProto!', 'media' => [
             '_' => 'inputMediaUploadedPhoto',
-            'file' => 'https://docs.madelineproto.xyz/logo-hover.png'
+            'file' => new \danog\MadelineProto\RemoteUrl('https://docs.madelineproto.xyz/logo-hover.png')
         ]],
     ],
     pin: false,

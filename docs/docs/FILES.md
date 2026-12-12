@@ -287,12 +287,13 @@ Click [here &raquo;](https://docs.madelineproto.xyz/PHP/danog/MadelineProto/API.
 $MessageMedia = $MadelineProto->messages->uploadMedia([
     'media' => [
         '_' => 'inputMediaUploadedPhoto',
-        'file' => 'faust.jpg'
+        'file' => new \danog\MadelineProto\LocalFile('faust.jpg')
     ],
 ]);
 ```
 
-The `file` can be a file name, a URL, or a file uploaded by someone else (can be used to rename files).
+The `file` can be a `\danog\MadelineProto\LocalFile` (a local file), a `\danog\MadelineProto\RemoteUrl` (a URL), a stream, or a file uploaded by someone else (can be used to rename files).  
+Plain strings are not accepted: a string could come from anywhere, Telegram included, so MadelineProto never takes one for a path or a URL.
 
 You can also only upload a file, without actually sending it to anyone, storing only the file ID for later usage.
 
@@ -318,10 +319,10 @@ $sentMessage = $MadelineProto->messages->sendMedia([
 `$MadelineProto->messages->uploadMedia` and bot API file IDs do not allow you to modify the type of the file to send: however, MadelineProto provides methods that can generate a file object that can be resent with multiple file types.
 
 ```php
-$inputFile = $MadelineProto->upload('filename.mp4');
+$inputFile = $MadelineProto->upload(new \danog\MadelineProto\LocalFile('filename.mp4'));
 ```
 
-The file name can also be a URL.  
+The file can also be a URL (`new \danog\MadelineProto\RemoteUrl('https://...')`).  
 More optional parameters are available, check the PHPDOC of the method in your IDE.  
 You can also upload a file from a stream (this is especially useful, for example, when downloading YouTube videos using `youtube-dl` with `ffmpeg` and [async AMPHP CLI streams](https://github.com/amphp/process)):  
 
