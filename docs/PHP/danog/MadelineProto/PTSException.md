@@ -20,7 +20,6 @@ Internal error indicating a problem with Telegram's servers.
 
 ## Method list:
 * [`__construct(mixed $message, mixed $file = '')`](#__construct)
-* [`getTLTrace(): string`](#getTLTrace)
 * [`getMessage(): string`](#getMessage)
 * [`getCode()`](#getCode)
 * [`getFile(): string`](#getFile)
@@ -28,6 +27,7 @@ Internal error indicating a problem with Telegram's servers.
 * [`getTrace(): array`](#getTrace)
 * [`getPrevious(): ?Throwable`](#getPrevious)
 * [`getTraceAsString(): string`](#getTraceAsString)
+* [`getTLTrace(): string`](#getTLTrace)
 
 ## Methods:
 ### <a name="__construct"></a> `__construct(mixed $message, mixed $file = '')`
@@ -39,12 +39,6 @@ Parameters:
 
 * `$message`: `mixed`   
 * `$file`: `mixed`   
-
-
-
-### <a name="getTLTrace"></a> `getTLTrace(): string`
-
-Get TL trace.
 
 
 
@@ -92,6 +86,12 @@ Get TL trace.
 ### <a name="getTraceAsString"></a> `getTraceAsString(): string`
 
 
+
+
+
+### <a name="getTLTrace"></a> `getTLTrace(): string`
+
+Get TL trace.
 
 
 

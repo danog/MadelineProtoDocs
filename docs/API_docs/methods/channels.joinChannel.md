@@ -17,6 +17,7 @@ Join a channel/supergroup
 
 | Name     |    Type       | Description | Required |
 |----------|---------------|-------------|----------|
+|for\_news|[Bool](/API_docs/types/Bool.html) |  | Optional|
 |channel|[Username, chat ID, Update, Message or InputChannel](/API_docs/types/InputChannel.html) | Channel/supergroup to join | Optional|
 
 
@@ -43,6 +44,6 @@ include 'madeline.php';
 $MadelineProto = new \danog\MadelineProto\API('session.madeline');
 $MadelineProto->start();
 
-$messages_ChatInviteJoinResult = $MadelineProto->channels->joinChannel(channel: $InputChannel, );
+$messages_ChatInviteJoinResult = $MadelineProto->channels->joinChannel(for_news: $Bool, channel: $InputChannel, );
 ```
 

@@ -1073,6 +1073,12 @@ Here's a full list of all MTProto filters (click on each filter name to view the
 * [onUpdateBotWidgetCopyQuery &raquo;](https://docs.madelineproto.xyz/API_docs/constructors/updateBotWidgetCopyQuery.html) - 
 * [onUpdateMessageWidgetData &raquo;](https://docs.madelineproto.xyz/API_docs/constructors/updateMessageWidgetData.html) - 
 * [onUpdateTranscribedAudioFile &raquo;](https://docs.madelineproto.xyz/API_docs/constructors/updateTranscribedAudioFile.html) - 
+* [onUpdateBotProfileWidgetQuery &raquo;](https://docs.madelineproto.xyz/API_docs/constructors/updateBotProfileWidgetQuery.html) - 
+* [onUpdateBotProfileWidgetData &raquo;](https://docs.madelineproto.xyz/API_docs/constructors/updateBotProfileWidgetData.html) - 
+* [onUpdateBotProfileWidget &raquo;](https://docs.madelineproto.xyz/API_docs/constructors/updateBotProfileWidget.html) - 
+* [onUpdateReadFeed &raquo;](https://docs.madelineproto.xyz/API_docs/constructors/updateReadFeed.html) - 
+* [onUpdateSimBindState &raquo;](https://docs.madelineproto.xyz/API_docs/constructors/updateSimBindState.html) - 
+* [onUpdateForYouSettings &raquo;](https://docs.madelineproto.xyz/API_docs/constructors/updateForYouSettings.html) - 
 
 
 <!-- cut_here_end mtprotofilters -->

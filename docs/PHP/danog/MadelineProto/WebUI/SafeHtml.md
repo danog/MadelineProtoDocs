@@ -22,8 +22,8 @@ Only wrap markup that does not contain user input.
 
 ## Method list:
 * [`__construct(string $html)`](#__construct)
-* [`escape(string $text): \danog\MadelineProto\WebUI\SafeHtml`](#escape)
-* [`linkify(string $text): \danog\MadelineProto\WebUI\SafeHtml`](#linkify)
+* [`escape(string $text): self`](#escape)
+* [`linkify(string $text): self`](#linkify)
 * [`jsonSerialize(): array`](#jsonSerialize)
 
 ## Methods:
@@ -38,7 +38,7 @@ Parameters:
 
 
 
-### <a name="escape"></a> `escape(string $text): \danog\MadelineProto\WebUI\SafeHtml`
+### <a name="escape"></a> `escape(string $text): self`
 
 Escape a plain string into a safe HTML fragment.
 
@@ -49,7 +49,7 @@ Parameters:
 
 
 
-### <a name="linkify"></a> `linkify(string $text): \danog\MadelineProto\WebUI\SafeHtml`
+### <a name="linkify"></a> `linkify(string $text): self`
 
 Escape a plain string, turning the URLs it contains into links.
 

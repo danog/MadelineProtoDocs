@@ -38,7 +38,7 @@ gets it in the `$page` variable; in the browser, the web app renders it again wi
 ## Method list:
 * [`__construct(string $title, (string|\danog\MadelineProto\WebUI\SafeHtml) $lead = '', ?\danog\MadelineProto\WebUI\Step $step = NULL, list<\danog\MadelineProto\WebUI\Field> $fields = [], ?string $submit = NULL, list<\danog\MadelineProto\WebUI\Alert> $alerts = [], list<\danog\MadelineProto\WebUI\Action> $actions = [], list<(string|\danog\MadelineProto\WebUI\SafeHtml)> $instructions = [], ?string $qrEndpoint = NULL, string $template = 'page', string $view = 'setup', array<string, mixed> $data = [], array<string, string> $sessions = [], ?string $session = NULL)`](#__construct)
 * [`jsonSerialize(): array`](#jsonSerialize)
-* [`addAlert(\danog\MadelineProto\WebUI\Alert ...$alerts): \danog\MadelineProto\WebUI\Page`](#addAlert)
+* [`addAlert(\danog\MadelineProto\WebUI\Alert ...$alerts): self`](#addAlert)
 
 ## Methods:
 ### <a name="__construct"></a> `__construct(string $title, (string|\danog\MadelineProto\WebUI\SafeHtml) $lead = '', ?\danog\MadelineProto\WebUI\Step $step = NULL, list<\danog\MadelineProto\WebUI\Field> $fields = [], ?string $submit = NULL, list<\danog\MadelineProto\WebUI\Alert> $alerts = [], list<\danog\MadelineProto\WebUI\Action> $actions = [], list<(string|\danog\MadelineProto\WebUI\SafeHtml)> $instructions = [], ?string $qrEndpoint = NULL, string $template = 'page', string $view = 'setup', array<string, mixed> $data = [], array<string, string> $sessions = [], ?string $session = NULL)`
@@ -82,7 +82,7 @@ Parameters:
 
 
 
-### <a name="addAlert"></a> `addAlert(\danog\MadelineProto\WebUI\Alert ...$alerts): \danog\MadelineProto\WebUI\Page`
+### <a name="addAlert"></a> `addAlert(\danog\MadelineProto\WebUI\Alert ...$alerts): self`
 
 Add alerts to the page.
 

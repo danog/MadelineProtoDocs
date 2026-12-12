@@ -74,5 +74,7 @@ You can also provide one of the following objects, instead, MadelineProto will h
 
 [$MadelineProto->bots->createBot](/API_docs/methods/bots.createBot.html)  
 
+[$MadelineProto->bots->setBotSettings](/API_docs/methods/bots.setBotSettings.html)  
+
 
 

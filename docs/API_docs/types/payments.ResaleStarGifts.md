@@ -20,5 +20,7 @@ redirect_from: /API_docs/types/payments_ResaleStarGifts.html
 
 [$MadelineProto->payments->getResaleStarGifts](/API_docs/methods/payments.getResaleStarGifts.html)  
 
+[$MadelineProto->payments->getResaleStarGiftsMerged](/API_docs/methods/payments.getResaleStarGiftsMerged.html)  
+
 
 

@@ -69,10 +69,10 @@ Logger class.
 * `danog\MadelineProto\Logger::LOGGER_CALLABLE`: Callable logger.
 
 ## Properties
-* `$default`: `?danog\MadelineProto\Logger` Default logger instance.
+* `$default`: `?self` Default logger instance.
 
 ## Method list:
-* [`constructorFromSettings(\danog\MadelineProto\Settings\Logger $settings): \danog\MadelineProto\Logger`](#constructorFromSettings)
+* [`constructorFromSettings(\danog\MadelineProto\Settings\Logger $settings): self`](#constructorFromSettings)
 * [`__construct(\danog\MadelineProto\Settings\Logger $settings, string $prefix = '')`](#__construct)
 * [`truncate(): void`](#truncate)
 * [`log(mixed $param, int $level = \self::NOTICE): void`](#log)
@@ -80,7 +80,7 @@ Logger class.
 * [`getPsrLogger(): \Psr\Log\LoggerInterface`](#getPsrLogger)
 
 ## Methods:
-### <a name="constructorFromSettings"></a> `constructorFromSettings(\danog\MadelineProto\Settings\Logger $settings): \danog\MadelineProto\Logger`
+### <a name="constructorFromSettings"></a> `constructorFromSettings(\danog\MadelineProto\Settings\Logger $settings): self`
 
 Construct global static logger from MadelineProto settings.
 

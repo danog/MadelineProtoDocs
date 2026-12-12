@@ -2006,17 +2006,31 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 
 * <a href="account.confirmBotConnection.html" name="account.confirmBotConnection">account.confirmBotConnection</a>
 
+* <a href="account.confirmSimBind.html" name="account.confirmSimBind">account.confirmSimBind</a>
+
+* <a href="account.confirmSimBindOutbound.html" name="account.confirmSimBindOutbound">account.confirmSimBindOutbound</a>
+
 * <a href="account.deletePasskey.html" name="account.deletePasskey">account.deletePasskey</a>
 
 * <a href="account.deleteWebBrowserSettingsExceptions.html" name="account.deleteWebBrowserSettingsExceptions">account.deleteWebBrowserSettingsExceptions</a>
 
 * <a href="account.getPasskeys.html" name="account.getPasskeys">account.getPasskeys</a>
 
+* <a href="account.getSimBindState.html" name="account.getSimBindState">account.getSimBindState</a>
+
 * <a href="account.getWebBrowserSettings.html" name="account.getWebBrowserSettings">account.getWebBrowserSettings</a>
 
 * <a href="account.initPasskeyRegistration.html" name="account.initPasskeyRegistration">account.initPasskeyRegistration</a>
 
 * <a href="account.registerPasskey.html" name="account.registerPasskey">account.registerPasskey</a>
+
+* <a href="account.reportSimBindDiagnostics.html" name="account.reportSimBindDiagnostics">account.reportSimBindDiagnostics</a>
+
+* <a href="account.reportSimState.html" name="account.reportSimState">account.reportSimState</a>
+
+* <a href="account.requestSimBind.html" name="account.requestSimBind">account.requestSimBind</a>
+
+* <a href="account.requestSimBindOutbound.html" name="account.requestSimBindOutbound">account.requestSimBindOutbound</a>
 
 * <a href="account.toggleWebBrowserSettingsException.html" name="account.toggleWebBrowserSettingsException">account.toggleWebBrowserSettingsException</a>
 
@@ -2062,9 +2076,17 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 
 * <a href="bots.editAccessSettings.html" name="bots.editAccessSettings">bots.editAccessSettings</a>
 
+* <a href="bots.editProfileWidgetChatData.html" name="bots.editProfileWidgetChatData">bots.editProfileWidgetChatData</a>
+
+* <a href="bots.editProfileWidgetData.html" name="bots.editProfileWidgetData">bots.editProfileWidgetData</a>
+
 * <a href="bots.exportBotToken.html" name="bots.exportBotToken">bots.exportBotToken</a>
 
 * <a href="bots.getAccessSettings.html" name="bots.getAccessSettings">bots.getAccessSettings</a>
+
+* <a href="bots.getProfileWidgetPublicData.html" name="bots.getProfileWidgetPublicData">bots.getProfileWidgetPublicData</a>
+
+* <a href="bots.getProfileWidgetQueryAnswer.html" name="bots.getProfileWidgetQueryAnswer">bots.getProfileWidgetQueryAnswer</a>
 
 * <a href="bots.getRequestedWebViewButton.html" name="bots.getRequestedWebViewButton">bots.getRequestedWebViewButton</a>
 
@@ -2072,7 +2094,11 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 
 * <a href="bots.requestWebViewButton.html" name="bots.requestWebViewButton">bots.requestWebViewButton</a>
 
+* <a href="bots.setBotSettings.html" name="bots.setBotSettings">bots.setBotSettings</a>
+
 * <a href="bots.setJoinChatResults.html" name="bots.setJoinChatResults">bots.setJoinChatResults</a>
+
+* <a href="channels.editChannelNews.html" name="channels.editChannelNews">channels.editChannelNews</a>
 
 * <a href="communities.create.html" name="communities.create">communities.create</a>
 
@@ -2113,6 +2139,36 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 * <a href="ephemeral.reportMessage.html" name="ephemeral.reportMessage">ephemeral.reportMessage</a>
 
 * <a href="ephemeral.sendMessage.html" name="ephemeral.sendMessage">ephemeral.sendMessage</a>
+
+* <a href="feed.dislikePost.html" name="feed.dislikePost">feed.dislikePost</a>
+
+* <a href="feed.getFeed.html" name="feed.getFeed">feed.getFeed</a>
+
+* <a href="feed.getForYou.html" name="feed.getForYou">feed.getForYou</a>
+
+* <a href="feed.getHiddenChannels.html" name="feed.getHiddenChannels">feed.getHiddenChannels</a>
+
+* <a href="feed.getInterestCategories.html" name="feed.getInterestCategories">feed.getInterestCategories</a>
+
+* <a href="feed.getSettings.html" name="feed.getSettings">feed.getSettings</a>
+
+* <a href="feed.getSponsoredMessages.html" name="feed.getSponsoredMessages">feed.getSponsoredMessages</a>
+
+* <a href="feed.likePost.html" name="feed.likePost">feed.likePost</a>
+
+* <a href="feed.readFeed.html" name="feed.readFeed">feed.readFeed</a>
+
+* <a href="feed.setChannelHidden.html" name="feed.setChannelHidden">feed.setChannelHidden</a>
+
+* <a href="feed.setExpandedView.html" name="feed.setExpandedView">feed.setExpandedView</a>
+
+* <a href="feed.setForYouSettings.html" name="feed.setForYouSettings">feed.setForYouSettings</a>
+
+* <a href="feed.setInterestCategories.html" name="feed.setInterestCategories">feed.setInterestCategories</a>
+
+* <a href="feed.setSelectedTab.html" name="feed.setSelectedTab">feed.setSelectedTab</a>
+
+* <a href="feed.translatePosts.html" name="feed.translatePosts">feed.translatePosts</a>
 
 * <a href="messages.addPollAnswer.html" name="messages.addPollAnswer">messages.addPollAnswer</a>
 
@@ -2168,6 +2224,8 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 
 * <a href="messages.getUnreadPollVotes.html" name="messages.getUnreadPollVotes">messages.getUnreadPollVotes</a>
 
+* <a href="messages.getVoipModels.html" name="messages.getVoipModels">messages.getVoipModels</a>
+
 * <a href="messages.getWidgetPublicData.html" name="messages.getWidgetPublicData">messages.getWidgetPublicData</a>
 
 * <a href="messages.inviteUsersToBot.html" name="messages.inviteUsersToBot">messages.inviteUsersToBot</a>
@@ -2176,7 +2234,11 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 
 * <a href="messages.reorderPinnedForumTopics.html" name="messages.reorderPinnedForumTopics">messages.reorderPinnedForumTopics</a>
 
+* <a href="messages.reportFeedEvents.html" name="messages.reportFeedEvents">messages.reportFeedEvents</a>
+
 * <a href="messages.reportMusicListen.html" name="messages.reportMusicListen">messages.reportMusicListen</a>
+
+* <a href="messages.reportNotSpam.html" name="messages.reportNotSpam">messages.reportNotSpam</a>
 
 * <a href="messages.reportReadMetrics.html" name="messages.reportReadMetrics">messages.reportReadMetrics</a>
 
@@ -2233,6 +2295,8 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 * <a href="payments.getOnrampProviders.html" name="payments.getOnrampProviders">payments.getOnrampProviders</a>
 
 * <a href="payments.getOnrampQuote.html" name="payments.getOnrampQuote">payments.getOnrampQuote</a>
+
+* <a href="payments.getResaleStarGiftsMerged.html" name="payments.getResaleStarGiftsMerged">payments.getResaleStarGiftsMerged</a>
 
 * <a href="payments.getStarGiftActiveAuctions.html" name="payments.getStarGiftActiveAuctions">payments.getStarGiftActiveAuctions</a>
 
@@ -2294,6 +2358,8 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 
 * <a href="wallet.getProofChallenge.html" name="wallet.getProofChallenge">wallet.getProofChallenge</a>
 
+* <a href="wallet.getStakingInfo.html" name="wallet.getStakingInfo">wallet.getStakingInfo</a>
+
 * <a href="wallet.getState.html" name="wallet.getState">wallet.getState</a>
 
 * <a href="wallet.getTransactions.html" name="wallet.getTransactions">wallet.getTransactions</a>
@@ -2309,6 +2375,8 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 * <a href="wallet.sendTransfer.html" name="wallet.sendTransfer">wallet.sendTransfer</a>
 
 * <a href="wallet.setCardStickers.html" name="wallet.setCardStickers">wallet.setCardStickers</a>
+
+* <a href="wallet.stake.html" name="wallet.stake">wallet.stake</a>
 
 * <a href="wallet.tonConnectClaimRequest.html" name="wallet.tonConnectClaimRequest">wallet.tonConnectClaimRequest</a>
 
@@ -2327,5 +2395,7 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 * <a href="wallet.tonConnectSubmitConnectResult.html" name="wallet.tonConnectSubmitConnectResult">wallet.tonConnectSubmitConnectResult</a>
 
 * <a href="wallet.tonConnectSubmitResponse.html" name="wallet.tonConnectSubmitResponse">wallet.tonConnectSubmitResponse</a>
+
+* <a href="wallet.unstake.html" name="wallet.unstake">wallet.unstake</a>
 
 

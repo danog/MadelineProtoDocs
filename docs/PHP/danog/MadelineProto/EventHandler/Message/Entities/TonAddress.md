@@ -24,7 +24,7 @@ Message entity representing a TON address (not supported by the Bot API).
 * [`toMTProto(): array`](#toMTProto)
 * [`__construct(int $offset, int $length)`](#__construct)
 * [`fromRawEntities(list<array> $entities): list<self>`](#fromRawEntities)
-* [`fromRawEntity(\danog\MadelineProto\EventHandler\Message\Entities\MessageEntity|array $entity): \danog\MadelineProto\EventHandler\Message\Entities\MessageEntity`](#fromRawEntity)
+* [`fromRawEntity(self|array $entity): self`](#fromRawEntity)
 
 ## Methods:
 ### <a name="toBotAPI"></a> `toBotAPI(): array`
@@ -62,14 +62,14 @@ Parameters:
 
 
 
-### <a name="fromRawEntity"></a> `fromRawEntity(\danog\MadelineProto\EventHandler\Message\Entities\MessageEntity|array $entity): \danog\MadelineProto\EventHandler\Message\Entities\MessageEntity`
+### <a name="fromRawEntity"></a> `fromRawEntity(self|array $entity): self`
 
 
 
 
 Parameters:
 
-* `$entity`: `\danog\MadelineProto\EventHandler\Message\Entities\MessageEntity|array`   
+* `$entity`: `self|array`   
 
 
 

@@ -52,6 +52,16 @@ $message = $MadelineProto->extractMessageId($Updates);
 
 [$MadelineProto->account->toggleWebBrowserSettingsException](/API_docs/methods/account.toggleWebBrowserSettingsException.html)  
 
+[$MadelineProto->account->confirmSimBind](/API_docs/methods/account.confirmSimBind.html)  
+
+[$MadelineProto->account->confirmSimBindOutbound](/API_docs/methods/account.confirmSimBindOutbound.html)  
+
+[$MadelineProto->account->getSimBindState](/API_docs/methods/account.getSimBindState.html)  
+
+[$MadelineProto->account->reportSimState](/API_docs/methods/account.reportSimState.html)  
+
+[$MadelineProto->account->reportSimBindDiagnostics](/API_docs/methods/account.reportSimBindDiagnostics.html)  
+
 [$MadelineProto->users->suggestBirthday](/API_docs/methods/users.suggestBirthday.html)  
 
 [$MadelineProto->contacts->deleteContacts](/API_docs/methods/contacts.deleteContacts.html)  
@@ -214,6 +224,8 @@ $message = $MadelineProto->extractMessageId($Updates);
 
 [$MadelineProto->channels->toggleAutotranslation](/API_docs/methods/channels.toggleAutotranslation.html)  
 
+[$MadelineProto->channels->editChannelNews](/API_docs/methods/channels.editChannelNews.html)  
+
 [$MadelineProto->bots->allowSendMessage](/API_docs/methods/bots.allowSendMessage.html)  
 
 [$MadelineProto->payments->assignAppStoreTransaction](/API_docs/methods/payments.assignAppStoreTransaction.html)  
@@ -319,6 +331,8 @@ $message = $MadelineProto->extractMessageId($Updates);
 [$MadelineProto->wallet->sendTransfer](/API_docs/methods/wallet.sendTransfer.html)  
 
 [$MadelineProto->wallet->getGaslessInfo](/API_docs/methods/wallet.getGaslessInfo.html)  
+
+[$MadelineProto->feed->readFeed](/API_docs/methods/feed.readFeed.html)  
 
 
 

@@ -44,22 +44,22 @@ encrypted messages).
 * [`selfSeed(): string`](#selfSeed)
 * [`publicKeyForSsrc(int $ssrc): ?string`](#publicKeyForSsrc)
 * [`create(bool $muted = false): void`](#create)
-* [`join(bool $muted = false): \danog\MadelineProto\Tgcalls\E2E\ConferenceCall`](#join)
+* [`join(bool $muted = false): self`](#join)
 * [`editParticipant(array|string|int $participant, ?bool $muted = NULL, ?int $volume = NULL, ?bool $videoPaused = NULL): void`](#editParticipant)
 * [`toggleSettings(?bool $joinMuted = NULL, bool $resetInviteHash = false, ?bool $messagesEnabled = NULL): void`](#toggleSettings)
-* [`invite(string|int ...$users): \danog\MadelineProto\Tgcalls\E2E\ConferenceCall`](#invite)
+* [`invite(string|int ...$users): self`](#invite)
 * [`exportInvite(bool $canSelfUnmute = false): string`](#exportInvite)
-* [`removeParticipant(string|int ...$participants): \danog\MadelineProto\Tgcalls\E2E\ConferenceCall`](#removeParticipant)
+* [`removeParticipant(string|int ...$participants): self`](#removeParticipant)
 * [`syncChain(int $subChainId): void`](#syncChain)
-* [`then(\danog\MadelineProto\LocalFile|\danog\MadelineProto\RemoteUrl|\Amp\ByteStream\ReadableStream $file, \danog\MadelineProto\MediaDestination $dest = \danog\MadelineProto\MediaDestination::Camera): \danog\MadelineProto\Tgcalls\E2E\ConferenceCall`](#then)
-* [`discard(): \danog\MadelineProto\Tgcalls\E2E\ConferenceCall`](#discard)
-* [`leave(): \danog\MadelineProto\Tgcalls\E2E\ConferenceCall`](#leave)
+* [`then(\danog\MadelineProto\LocalFile|\danog\MadelineProto\RemoteUrl|\Amp\ByteStream\ReadableStream $file, \danog\MadelineProto\MediaDestination $dest = \danog\MadelineProto\MediaDestination::Camera): self`](#then)
+* [`discard(): self`](#discard)
+* [`leave(): self`](#leave)
 * [`getParticipants(): array<int, \danog\MadelineProto\EventHandler\Calls\ConferenceCallParticipant>`](#getParticipants)
 * [`getVisualization(): (list<string>|null)`](#getVisualization)
-* [`sendMessage(string $message, ?\danog\MadelineProto\ParseMode $parseMode = NULL, ?int $paidStars = NULL, mixed $sendAs = NULL): \danog\MadelineProto\Tgcalls\E2E\ConferenceCall`](#sendMessage)
-* [`sendReaction(string $emoji, ?int $customEmojiId = NULL): \danog\MadelineProto\Tgcalls\E2E\ConferenceCall`](#sendReaction)
+* [`sendMessage(string $message, ?\danog\MadelineProto\ParseMode $parseMode = NULL, ?int $paidStars = NULL, mixed $sendAs = NULL): self`](#sendMessage)
+* [`sendReaction(string $emoji, ?int $customEmojiId = NULL): self`](#sendReaction)
 * [`setOutput(\danog\MadelineProto\LocalFile|\Amp\ByteStream\WritableStream $file, string|int|null $participant = NULL, ?\danog\MadelineProto\RecordingFormat $format = NULL, ?StreamMask $streams = NULL): StreamMask`](#setOutput)
-* [`setOutputFolder(\danog\MadelineProto\LocalDirectory $dir, string|int|null $participant = NULL, ?\danog\MadelineProto\RecordingFormat $format = NULL): \danog\MadelineProto\Tgcalls\E2E\ConferenceCall`](#setOutputFolder)
+* [`setOutputFolder(\danog\MadelineProto\LocalDirectory $dir, string|int|null $participant = NULL, ?\danog\MadelineProto\RecordingFormat $format = NULL): self`](#setOutputFolder)
 * [`getChain(): \danog\MadelineProto\Tgcalls\E2E\ConferenceChain`](#getChain)
 * [`log(string $message, int $level = \danog\MadelineProto\Logger::NOTICE): void`](#log)
 * [`onIncomingSource(int $source): void`](#onIncomingSource)
@@ -201,7 +201,7 @@ Parameters:
 
 
 
-### <a name="join"></a> `join(bool $muted = false): \danog\MadelineProto\Tgcalls\E2E\ConferenceCall`
+### <a name="join"></a> `join(bool $muted = false): self`
 
 Join an existing conference call: fetch the chain, add ourselves in a new block, and join with
 that block.  
@@ -242,7 +242,7 @@ Parameters:
 
 
 
-### <a name="invite"></a> `invite(string|int ...$users): \danog\MadelineProto\Tgcalls\E2E\ConferenceCall`
+### <a name="invite"></a> `invite(string|int ...$users): self`
 
 Invite users to the conference call (phone.inviteConferenceCallParticipant), ringing them; once
 they accept they add themselves to the chain with their own self-join block.  
@@ -267,7 +267,7 @@ Parameters:
 
 
 
-### <a name="removeParticipant"></a> `removeParticipant(string|int ...$participants): \danog\MadelineProto\Tgcalls\E2E\ConferenceCall`
+### <a name="removeParticipant"></a> `removeParticipant(string|int ...$participants): self`
 
 Remove participants from the conference: build a block dropping them and rekeying for the
 remaining members, then submit it with phone.deleteConferenceCallParticipants. Requires the  
@@ -292,7 +292,7 @@ Parameters:
 
 
 
-### <a name="then"></a> `then(\danog\MadelineProto\LocalFile|\danog\MadelineProto\RemoteUrl|\Amp\ByteStream\ReadableStream $file, \danog\MadelineProto\MediaDestination $dest = \danog\MadelineProto\MediaDestination::Camera): \danog\MadelineProto\Tgcalls\E2E\ConferenceCall`
+### <a name="then"></a> `then(\danog\MadelineProto\LocalFile|\danog\MadelineProto\RemoteUrl|\Amp\ByteStream\ReadableStream $file, \danog\MadelineProto\MediaDestination $dest = \danog\MadelineProto\MediaDestination::Camera): self`
 
 
 
@@ -312,14 +312,14 @@ Parameters:
 
 
 
-### <a name="discard"></a> `discard(): \danog\MadelineProto\Tgcalls\E2E\ConferenceCall`
+### <a name="discard"></a> `discard(): self`
 
 End the conference for everyone (phone.discardGroupCall, allowed to its creator only) and leave
 it; if the server refuses, just leave.  
 
 
 
-### <a name="leave"></a> `leave(): \danog\MadelineProto\Tgcalls\E2E\ConferenceCall`
+### <a name="leave"></a> `leave(): self`
 
 Leave the conference, keeping it running for the other participants: stop the backstop poll and
 stop receiving its updates.  
@@ -345,7 +345,7 @@ and revealed their nonce for it.
 
 
 
-### <a name="sendMessage"></a> `sendMessage(string $message, ?\danog\MadelineProto\ParseMode $parseMode = NULL, ?int $paidStars = NULL, mixed $sendAs = NULL): \danog\MadelineProto\Tgcalls\E2E\ConferenceCall`
+### <a name="sendMessage"></a> `sendMessage(string $message, ?\danog\MadelineProto\ParseMode $parseMode = NULL, ?int $paidStars = NULL, mixed $sendAs = NULL): self`
 
 Send an end-to-end encrypted in-call message to every participant: a `groupCallMessage` JSON
 document, as [the protocol](https://core.telegram.org/api/end-to-end/group-calls#in-call-messages)  
@@ -366,7 +366,7 @@ Parameters:
 
 
 
-### <a name="sendReaction"></a> `sendReaction(string $emoji, ?int $customEmojiId = NULL): \danog\MadelineProto\Tgcalls\E2E\ConferenceCall`
+### <a name="sendReaction"></a> `sendReaction(string $emoji, ?int $customEmojiId = NULL): self`
 
 Send an end-to-end encrypted in-call reaction: a single emoji, or a custom emoji with `$emoji`
 as its fallback.  
@@ -404,7 +404,7 @@ Return value: The streams the participant currently sends, as {@see CallStream} 
 
 
 
-### <a name="setOutputFolder"></a> `setOutputFolder(\danog\MadelineProto\LocalDirectory $dir, string|int|null $participant = NULL, ?\danog\MadelineProto\RecordingFormat $format = NULL): \danog\MadelineProto\Tgcalls\E2E\ConferenceCall`
+### <a name="setOutputFolder"></a> `setOutputFolder(\danog\MadelineProto\LocalDirectory $dir, string|int|null $participant = NULL, ?\danog\MadelineProto\RecordingFormat $format = NULL): self`
 
 Record the conference (decrypted) into a directory, as numbered series of Matroska files, one
 per participant, see {@see GroupMediaTrait::recordFolder()}.  

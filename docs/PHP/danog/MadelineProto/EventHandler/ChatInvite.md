@@ -17,10 +17,10 @@ Chat invite link that was used by the user to send the [join request »](https:/
 
 
 ## Method list:
-* [`fromRawChatInvite(array $rawChatInvite): \danog\MadelineProto\EventHandler\ChatInvite`](#fromRawChatInvite)
+* [`fromRawChatInvite(array $rawChatInvite): self`](#fromRawChatInvite)
 
 ## Methods:
-### <a name="fromRawChatInvite"></a> `fromRawChatInvite(array $rawChatInvite): \danog\MadelineProto\EventHandler\ChatInvite`
+### <a name="fromRawChatInvite"></a> `fromRawChatInvite(array $rawChatInvite): self`
 
 
 

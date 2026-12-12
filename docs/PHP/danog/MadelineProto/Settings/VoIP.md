@@ -18,7 +18,7 @@ VoIP settings.
 
 ## Method list:
 * [`getPlaybackLookahead(): int`](#getPlaybackLookahead)
-* [`setPlaybackLookahead(int<0, max> $playbackLookahead): \danog\MadelineProto\Settings\VoIP`](#setPlaybackLookahead)
+* [`setPlaybackLookahead(int<0, max> $playbackLookahead): self`](#setPlaybackLookahead)
 
 ## Methods:
 ### <a name="getPlaybackLookahead"></a> `getPlaybackLookahead(): int`
@@ -27,7 +27,7 @@ Get how far ahead of playback the files played in calls are read, in millisecond
 
 
 
-### <a name="setPlaybackLookahead"></a> `setPlaybackLookahead(int<0, max> $playbackLookahead): \danog\MadelineProto\Settings\VoIP`
+### <a name="setPlaybackLookahead"></a> `setPlaybackLookahead(int<0, max> $playbackLookahead): self`
 
 Set how far ahead of playback the files played in calls are read, in milliseconds.
   

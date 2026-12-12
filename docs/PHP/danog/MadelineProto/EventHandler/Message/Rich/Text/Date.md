@@ -27,7 +27,7 @@ A date, shown in the local time zone of the user, in the specified format.
 
 ## Method list:
 * [`__construct(\danog\MadelineProto\EventHandler\Message\Rich\RichText|string $text, int $date, bool $relative = false, bool $shortTime = false, bool $longTime = false, bool $shortDate = false, bool $longDate = false, bool $dayOfWeek = false)`](#__construct)
-* [`from(\danog\MadelineProto\EventHandler\Message\Rich\RichText|string $text): \danog\MadelineProto\EventHandler\Message\Rich\RichText`](#from)
+* [`from(self|string $text): self`](#from)
 * [`getText(): string`](#getText)
 * [`getEntities(): list<\danog\MadelineProto\EventHandler\Message\Entities\MessageEntity>`](#getEntities)
 * [`getHTML(bool $allowTelegramTags = false): string`](#getHTML)
@@ -56,14 +56,14 @@ Parameters:
 
 
 
-### <a name="from"></a> `from(\danog\MadelineProto\EventHandler\Message\Rich\RichText|string $text): \danog\MadelineProto\EventHandler\Message\Rich\RichText`
+### <a name="from"></a> `from(self|string $text): self`
 
 Get a rich text from a rich text or a plain string.
 
 
 Parameters:
 
-* `$text`: `\danog\MadelineProto\EventHandler\Message\Rich\RichText|string`   
+* `$text`: `self|string`   
 
 
 
