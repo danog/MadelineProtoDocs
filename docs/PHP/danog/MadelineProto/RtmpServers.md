@@ -34,20 +34,20 @@ a later DNS answer nor a differently parsed URL can get around it.
 * `$value`: `int` 
 
 ## Method list:
-* [`isWithin(\danog\MadelineProto\RtmpServers $servers): bool`](#isWithin)
+* [`isWithin(self $servers): bool`](#isWithin)
 * [`cases(): array`](#cases)
 * [`from(string|int $value): static`](#from)
 * [`tryFrom(string|int $value): ?static`](#tryFrom)
 
 ## Methods:
-### <a name="isWithin"></a> `isWithin(\danog\MadelineProto\RtmpServers $servers): bool`
+### <a name="isWithin"></a> `isWithin(self $servers): bool`
 
 Whether a stream allowed to connect to these servers may be used where only those of $servers are allowed.
 
 
 Parameters:
 
-* `$servers`: `\danog\MadelineProto\RtmpServers`   
+* `$servers`: `self`   
 
 
 

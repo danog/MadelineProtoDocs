@@ -35,7 +35,7 @@ Used to signify non-content related updates such as reactions.
 * `$keyboard`: `(danog\MadelineProto\EventHandler\Keyboard\InlineKeyboard | danog\MadelineProto\EventHandler\Keyboard\ReplyKeyboard | null)` Inline or reply keyboard.
 * `$imported`: `bool` Whether this message was [imported from a foreign chat service](https://core.telegram.org/api/import)
 * `$psaType`: `?string` For Public Service Announcement messages, the PSA type
-* `$nextSent`: `?danog\MadelineProto\EventHandler\Message` 
+* `$nextSent`: `?self` 
 * `$views`: `?int` View counter for messages from channels or forwarded from channels
 * `$forwards`: `?int` Forward counter for messages from channels or forwarded from channels
 * `$signature`: `?string` Author of the post, if signatures are enabled for messages from channels or forwarded from channels
@@ -86,7 +86,6 @@ All messages associated to the same album will have an identical grouped ID.
 * [`canRequestCall(): bool`](#canRequestCall)
 * [`getCallDenialReason(): ?\danog\MadelineProto\EventHandler\Calls\CallDenialReason`](#getCallDenialReason)
 * [`requestCall(): \danog\MadelineProto\EventHandler\Call`](#requestCall)
-* [`getHTML(bool $allowTelegramTags = false): string`](#getHTML)
 * [`isReply(): bool`](#isReply)
 * [`getReply(class-string<T> $class = 'danog\\MadelineProto\\EventHandler\\AbstractMessage'): ?T`](#getReply)
 * [`delete(boolean $revoke = true): void`](#delete)
@@ -110,6 +109,7 @@ All messages associated to the same album will have an identical grouped ID.
 * [`disableTTL(): \danog\MadelineProto\EventHandler\Message\Service\DialogSetTTL`](#disableTTL)
 * [`enableAutoTranslate(): bool`](#enableAutoTranslate)
 * [`disableAutoTranslate(): bool`](#disableAutoTranslate)
+* [`getHTML(bool $allowTelegramTags = false): string`](#getHTML)
 
 ## Methods:
 ### <a name="pin"></a> `pin(bool $pmOneside = false, bool $silent = false): void`
@@ -399,17 +399,6 @@ for groups and channels, this creates a video chat or livestream (use `join()` o
 #### See also: 
 * [`\danog\MadelineProto\EventHandler\Call`: Common interface implemented by every call type: one-to-one {@see Calls\PrivateCall} calls, and the](../../../danog/MadelineProto/EventHandler/Call.html)
 
-
-
-
-### <a name="getHTML"></a> `getHTML(bool $allowTelegramTags = false): string`
-
-Get an HTML version of the message.
-
-
-Parameters:
-
-* `$allowTelegramTags`: `bool` Whether to allow telegram-specific tags like tg-spoiler, tg-emoji, mention links and so on...  
 
 
 
@@ -960,6 +949,17 @@ Show the [real-time chat translation popup](https://core.telegram.org/api/transl
 ### <a name="disableAutoTranslate"></a> `disableAutoTranslate(): bool`
 
 Hide the [real-time chat translation popup](https://core.telegram.org/api/translation) for a certain chat.
+
+
+
+### <a name="getHTML"></a> `getHTML(bool $allowTelegramTags = false): string`
+
+Get an HTML version of the message.
+
+
+Parameters:
+
+* `$allowTelegramTags`: `bool` Whether to allow telegram-specific tags like tg-spoiler, tg-emoji, mention links and so on...  
 
 
 

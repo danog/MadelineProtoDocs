@@ -73,6 +73,14 @@ $MadelineProto->[account->confirmPhone](/API_docs/methods/account.confirmPhone.h
 
 ***
 <br><br>
+$MadelineProto->[account->confirmSimBind](/API_docs/methods/account.confirmSimBind.html)(\[phone_code_hash: $[string](/API_docs/types/string.html), phone_code: $[string](/API_docs/types/string.html), sim: $[InputSimInfo](/API_docs/types/InputSimInfo.html), \]) === [$Updates](/API_docs/types/Updates.html)<a name="account.confirmSimBind"></a>  
+
+***
+<br><br>
+$MadelineProto->[account->confirmSimBindOutbound](/API_docs/methods/account.confirmSimBindOutbound.html)(\[token: $[string](/API_docs/types/string.html), \]) === [$Updates](/API_docs/types/Updates.html)<a name="account.confirmSimBindOutbound"></a>  
+
+***
+<br><br>
 $MadelineProto->[account->createBusinessChatLink](/API_docs/methods/account.createBusinessChatLink.html)(\[link: $[InputBusinessChatLink](/API_docs/types/InputBusinessChatLink.html), \]) === [$BusinessChatLink](/API_docs/types/BusinessChatLink.html)<a name="account.createBusinessChatLink"></a>  
 
 ***
@@ -253,6 +261,10 @@ $MadelineProto->[account->getSecureValue](/API_docs/methods/account.getSecureVal
 
 ***
 <br><br>
+$MadelineProto->[account->getSimBindState](/API_docs/methods/account.getSimBindState.html)(\[\]) === [$Updates](/API_docs/types/Updates.html)<a name="account.getSimBindState"></a>  
+
+***
+<br><br>
 $MadelineProto->[account->getTheme](/API_docs/methods/account.getTheme.html)(\[format: $[string](/API_docs/types/string.html), theme: $[InputTheme](/API_docs/types/InputTheme.html), \]) === [$Theme](/API_docs/types/Theme.html)<a name="account.getTheme"></a>  
 
 ***
@@ -322,6 +334,22 @@ $MadelineProto->[account->reportPeer](/API_docs/methods/account.reportPeer.html)
 ***
 <br><br>
 $MadelineProto->[account->reportProfilePhoto](/API_docs/methods/account.reportProfilePhoto.html)(\[peer: $[InputPeer](/API_docs/types/InputPeer.html), photo_id: $[InputPhoto](/API_docs/types/InputPhoto.html), reason: $[ReportReason](/API_docs/types/ReportReason.html), message: $[string](/API_docs/types/string.html), \]) === [$Bool](/API_docs/types/Bool.html)<a name="account.reportProfilePhoto"></a>  
+
+***
+<br><br>
+$MadelineProto->[account->reportSimBindDiagnostics](/API_docs/methods/account.reportSimBindDiagnostics.html)(\[events: \[$[InputSimBindDiagnosticEvent](/API_docs/types/InputSimBindDiagnosticEvent.html)\], \]) === [$Updates](/API_docs/types/Updates.html)<a name="account.reportSimBindDiagnostics"></a>  
+
+***
+<br><br>
+$MadelineProto->[account->reportSimState](/API_docs/methods/account.reportSimState.html)(\[sim_present: $[Bool](/API_docs/types/Bool.html), sim_changed: $[Bool](/API_docs/types/Bool.html), sim: $[InputSimInfo](/API_docs/types/InputSimInfo.html), \]) === [$Updates](/API_docs/types/Updates.html)<a name="account.reportSimState"></a>  
+
+***
+<br><br>
+$MadelineProto->[account->requestSimBind](/API_docs/methods/account.requestSimBind.html)(\[settings: $[CodeSettings](/API_docs/types/CodeSettings.html), \]) === [$auth.SentCode](/API_docs/types/auth.SentCode.html)<a name="account.requestSimBind"></a>  
+
+***
+<br><br>
+$MadelineProto->[account->requestSimBindOutbound](/API_docs/methods/account.requestSimBindOutbound.html)(\[\]) === [$account.SimBindChallenge](/API_docs/types/account.SimBindChallenge.html)<a name="account.requestSimBindOutbound"></a>  
 
 ***
 <br><br>
@@ -745,6 +773,14 @@ $MadelineProto->[bots->editPreviewMedia](/API_docs/methods/bots.editPreviewMedia
 
 ***
 <br><br>
+$MadelineProto->[bots->editProfileWidgetChatData](/API_docs/methods/bots.editProfileWidgetChatData.html)(\[user_id: $[InputUser](/API_docs/types/InputUser.html), chat_data: $[string](/API_docs/types/string.html), \]) === [$Bool](/API_docs/types/Bool.html)<a name="bots.editProfileWidgetChatData"></a>  
+
+***
+<br><br>
+$MadelineProto->[bots->editProfileWidgetData](/API_docs/methods/bots.editProfileWidgetData.html)(\[cache_time: $[int](/API_docs/types/int.html), public_data: $[string](/API_docs/types/string.html), \]) === [$Bool](/API_docs/types/Bool.html)<a name="bots.editProfileWidgetData"></a>  
+
+***
+<br><br>
 $MadelineProto->[bots->exportBotToken](/API_docs/methods/bots.exportBotToken.html)(\[bot: $[InputUser](/API_docs/types/InputUser.html), revoke: $[Bool](/API_docs/types/Bool.html), \]) === [$bots.ExportedBotToken](/API_docs/types/bots.ExportedBotToken.html)<a name="bots.exportBotToken"></a>  
 
 ***
@@ -782,6 +818,14 @@ $MadelineProto->[bots->getPreviewInfo](/API_docs/methods/bots.getPreviewInfo.htm
 ***
 <br><br>
 $MadelineProto->[bots->getPreviewMedias](/API_docs/methods/bots.getPreviewMedias.html)(\[bot: $[InputUser](/API_docs/types/InputUser.html), \]) === [$Vector\_of\_BotPreviewMedia](/API_docs/types/BotPreviewMedia.html)<a name="bots.getPreviewMedias"></a>  
+
+***
+<br><br>
+$MadelineProto->[bots->getProfileWidgetPublicData](/API_docs/methods/bots.getProfileWidgetPublicData.html)(\[bot: $[InputUser](/API_docs/types/InputUser.html), hash: $[long](/API_docs/types/long.html), \]) === [$messages.WidgetPublicData](/API_docs/types/messages.WidgetPublicData.html)<a name="bots.getProfileWidgetPublicData"></a>  
+
+***
+<br><br>
+$MadelineProto->[bots->getProfileWidgetQueryAnswer](/API_docs/methods/bots.getProfileWidgetQueryAnswer.html)(\[bot: $[InputUser](/API_docs/types/InputUser.html), query_type: $[WidgetQueryType](/API_docs/types/WidgetQueryType.html), data: $[bytes](/API_docs/types/bytes.html), \]) === [$messages.BotWidgetQueryAnswer](/API_docs/types/messages.BotWidgetQueryAnswer.html)<a name="bots.getProfileWidgetQueryAnswer"></a>  
 
 ***
 <br><br>
@@ -834,6 +878,10 @@ $MadelineProto->[bots->setBotInfo](/API_docs/methods/bots.setBotInfo.html)(\[bot
 ***
 <br><br>
 $MadelineProto->[bots->setBotMenuButton](/API_docs/methods/bots.setBotMenuButton.html)(\[user_id: $[InputUser](/API_docs/types/InputUser.html), button: $[BotMenuButton](/API_docs/types/BotMenuButton.html), \]) === [$Bool](/API_docs/types/Bool.html)<a name="bots.setBotMenuButton"></a>  
+
+***
+<br><br>
+$MadelineProto->[bots->setBotSettings](/API_docs/methods/bots.setBotSettings.html)(\[bot: $[InputUser](/API_docs/types/InputUser.html), inline_mode: $[Bool](/API_docs/types/Bool.html), inline_placeholder: $[string](/API_docs/types/string.html), inline_geo: $[Bool](/API_docs/types/Bool.html), inline_feedback: $[int](/API_docs/types/int.html), nochats: $[Bool](/API_docs/types/Bool.html), chat_history: $[Bool](/API_docs/types/Bool.html), business: $[Bool](/API_docs/types/Bool.html), can_manage_bots: $[Bool](/API_docs/types/Bool.html), guestchat: $[Bool](/API_docs/types/Bool.html), guard: $[Bool](/API_docs/types/Bool.html), forum_view: $[Bool](/API_docs/types/Bool.html), forum_can_manage_topics: $[Bool](/API_docs/types/Bool.html), forum_sidebar: $[Bool](/API_docs/types/Bool.html), bot_to_bot_communication_mode: $[Bool](/API_docs/types/Bool.html), callback_mode: $[string](/API_docs/types/string.html), \]) === [$User](/API_docs/types/User.html)<a name="bots.setBotSettings"></a>  
 
 ***
 <br><br>
@@ -902,6 +950,10 @@ $MadelineProto->[channels->editAdmin](/API_docs/methods/channels.editAdmin.html)
 ***
 <br><br>
 $MadelineProto->[channels->editBanned](/API_docs/methods/channels.editBanned.html)(\[channel: $[InputChannel](/API_docs/types/InputChannel.html), participant: $[InputPeer](/API_docs/types/InputPeer.html), banned_rights: $[ChatBannedRights](/API_docs/types/ChatBannedRights.html), \]) === [$Updates](/API_docs/types/Updates.html)<a name="channels.editBanned"></a>  
+
+***
+<br><br>
+$MadelineProto->[channels->editChannelNews](/API_docs/methods/channels.editChannelNews.html)(\[channel: $[InputChannel](/API_docs/types/InputChannel.html), news: $[Bool](/API_docs/types/Bool.html), \]) === [$Updates](/API_docs/types/Updates.html)<a name="channels.editChannelNews"></a>  
 
 ***
 <br><br>
@@ -977,7 +1029,7 @@ $MadelineProto->[channels->inviteToChannel](/API_docs/methods/channels.inviteToC
 
 ***
 <br><br>
-$MadelineProto->[channels->joinChannel](/API_docs/methods/channels.joinChannel.html)(\[channel: $[InputChannel](/API_docs/types/InputChannel.html), \]) === [$messages.ChatInviteJoinResult](/API_docs/types/messages.ChatInviteJoinResult.html)<a name="channels.joinChannel"></a>  
+$MadelineProto->[channels->joinChannel](/API_docs/methods/channels.joinChannel.html)(\[for_news: $[Bool](/API_docs/types/Bool.html), channel: $[InputChannel](/API_docs/types/InputChannel.html), \]) === [$messages.ChatInviteJoinResult](/API_docs/types/messages.ChatInviteJoinResult.html)<a name="channels.joinChannel"></a>  
 
 ***
 <br><br>
@@ -1322,6 +1374,66 @@ $MadelineProto->[ephemeral->reportMessage](/API_docs/methods/ephemeral.reportMes
 ***
 <br><br>
 $MadelineProto->[ephemeral->sendMessage](/API_docs/methods/ephemeral.sendMessage.html)(\[invert_media: $[Bool](/API_docs/types/Bool.html), welcome: $[Bool](/API_docs/types/Bool.html), anchor: $[Bool](/API_docs/types/Bool.html), noforwards: $[Bool](/API_docs/types/Bool.html), peer: $[InputPeer](/API_docs/types/InputPeer.html), receiver_id: $[InputUser](/API_docs/types/InputUser.html), query_id: $[long](/API_docs/types/long.html), message: $[string](/API_docs/types/string.html), entities: \[$[MessageEntity](/API_docs/types/MessageEntity.html)\], media: $[InputMedia](/API_docs/types/InputMedia.html), reply_markup: $[ReplyMarkup](/API_docs/types/ReplyMarkup.html), rich_message: $[InputRichMessage](/API_docs/types/InputRichMessage.html), reply_to: $[InputReplyTo](/API_docs/types/InputReplyTo.html), \]) === [$Updates](/API_docs/types/Updates.html)<a name="ephemeral.sendMessage"></a>  
+
+***
+<br><br>
+$MadelineProto->[feed->dislikePost](/API_docs/methods/feed.dislikePost.html)(\[peer: $[InputPeer](/API_docs/types/InputPeer.html), msg_id: $[int](/API_docs/types/int.html), \]) === [$Bool](/API_docs/types/Bool.html)<a name="feed.dislikePost"></a>  
+
+***
+<br><br>
+$MadelineProto->[feed->getFeed](/API_docs/methods/feed.getFeed.html)(\[offset_to_max_read: $[Bool](/API_docs/types/Bool.html), filter_id: $[int](/API_docs/types/int.html), settings: $[FeedSourcesSettings](/API_docs/types/FeedSourcesSettings.html), offset_position: $[FeedPosition](/API_docs/types/FeedPosition.html), add_offset: $[int](/API_docs/types/int.html), limit: $[int](/API_docs/types/int.html), max_position: $[FeedPosition](/API_docs/types/FeedPosition.html), min_position: $[FeedPosition](/API_docs/types/FeedPosition.html), hash: $[long](/API_docs/types/long.html), \]) === [$feed.FeedMessages](/API_docs/types/feed.FeedMessages.html)<a name="feed.getFeed"></a>  
+
+***
+<br><br>
+$MadelineProto->[feed->getForYou](/API_docs/methods/feed.getForYou.html)(\[refresh: $[Bool](/API_docs/types/Bool.html), query: $[string](/API_docs/types/string.html), limit: $[int](/API_docs/types/int.html), \]) === [$feed.ForYouFeed](/API_docs/types/feed.ForYouFeed.html)<a name="feed.getForYou"></a>  
+
+***
+<br><br>
+$MadelineProto->[feed->getHiddenChannels](/API_docs/methods/feed.getHiddenChannels.html)(\[query: $[string](/API_docs/types/string.html), offset: $[string](/API_docs/types/string.html), limit: $[int](/API_docs/types/int.html), \]) === [$feed.HiddenChannels](/API_docs/types/feed.HiddenChannels.html)<a name="feed.getHiddenChannels"></a>  
+
+***
+<br><br>
+$MadelineProto->[feed->getInterestCategories](/API_docs/methods/feed.getInterestCategories.html)(\[hash: $[long](/API_docs/types/long.html), \]) === [$feed.InterestCategories](/API_docs/types/feed.InterestCategories.html)<a name="feed.getInterestCategories"></a>  
+
+***
+<br><br>
+$MadelineProto->[feed->getSettings](/API_docs/methods/feed.getSettings.html)(\[\]) === [$FeedSettings](/API_docs/types/FeedSettings.html)<a name="feed.getSettings"></a>  
+
+***
+<br><br>
+$MadelineProto->[feed->getSponsoredMessages](/API_docs/methods/feed.getSponsoredMessages.html)(\[for_you: $[Bool](/API_docs/types/Bool.html), \]) === [$messages.SponsoredMessages](/API_docs/types/messages.SponsoredMessages.html)<a name="feed.getSponsoredMessages"></a>  
+
+***
+<br><br>
+$MadelineProto->[feed->likePost](/API_docs/methods/feed.likePost.html)(\[peer: $[InputPeer](/API_docs/types/InputPeer.html), msg_id: $[int](/API_docs/types/int.html), \]) === [$Bool](/API_docs/types/Bool.html)<a name="feed.likePost"></a>  
+
+***
+<br><br>
+$MadelineProto->[feed->readFeed](/API_docs/methods/feed.readFeed.html)(\[filter_id: $[int](/API_docs/types/int.html), max_position: $[FeedPosition](/API_docs/types/FeedPosition.html), \]) === [$Updates](/API_docs/types/Updates.html)<a name="feed.readFeed"></a>  
+
+***
+<br><br>
+$MadelineProto->[feed->setChannelHidden](/API_docs/methods/feed.setChannelHidden.html)(\[channel: $[InputChannel](/API_docs/types/InputChannel.html), hidden: $[Bool](/API_docs/types/Bool.html), \]) === [$Bool](/API_docs/types/Bool.html)<a name="feed.setChannelHidden"></a>  
+
+***
+<br><br>
+$MadelineProto->[feed->setExpandedView](/API_docs/methods/feed.setExpandedView.html)(\[expanded_view: $[Bool](/API_docs/types/Bool.html), \]) === [$FeedSettings](/API_docs/types/FeedSettings.html)<a name="feed.setExpandedView"></a>  
+
+***
+<br><br>
+$MadelineProto->[feed->setForYouSettings](/API_docs/methods/feed.setForYouSettings.html)(\[translate_to_lang: $[string](/API_docs/types/string.html), do_not_translate_langs: \[$[string](/API_docs/types/string.html)\], \]) === [$FeedSettings](/API_docs/types/FeedSettings.html)<a name="feed.setForYouSettings"></a>  
+
+***
+<br><br>
+$MadelineProto->[feed->setInterestCategories](/API_docs/methods/feed.setInterestCategories.html)(\[category_ids: \[$[int](/API_docs/types/int.html)\], \]) === [$Bool](/API_docs/types/Bool.html)<a name="feed.setInterestCategories"></a>  
+
+***
+<br><br>
+$MadelineProto->[feed->setSelectedTab](/API_docs/methods/feed.setSelectedTab.html)(\[open_added: $[Bool](/API_docs/types/Bool.html), \]) === [$FeedSettings](/API_docs/types/FeedSettings.html)<a name="feed.setSelectedTab"></a>  
+
+***
+<br><br>
+$MadelineProto->[feed->translatePosts](/API_docs/methods/feed.translatePosts.html)(\[posts: \[$[InputFeedPost](/API_docs/types/InputFeedPost.html)\], to_lang: $[string](/API_docs/types/string.html), \]) === [$messages.TranslatedText](/API_docs/types/messages.TranslatedText.html)<a name="feed.translatePosts"></a>  
 
 ***
 <br><br>
@@ -2109,6 +2221,10 @@ $MadelineProto->[messages->getUnreadReactions](/API_docs/methods/messages.getUnr
 
 ***
 <br><br>
+$MadelineProto->[messages->getVoipModels](/API_docs/methods/messages.getVoipModels.html)(\[version: $[int](/API_docs/types/int.html), \]) === [$Vector\_of\_VoipModel](/API_docs/types/VoipModel.html)<a name="messages.getVoipModels"></a>  
+
+***
+<br><br>
 $MadelineProto->[messages->getWebPage](/API_docs/methods/messages.getWebPage.html)(\[url: $[string](/API_docs/types/string.html), hash: $[int](/API_docs/types/int.html), \]) === [$messages.WebPage](/API_docs/types/messages.WebPage.html)<a name="messages.getWebPage"></a>  
 
 ***
@@ -2237,11 +2353,19 @@ $MadelineProto->[messages->reportEncryptedSpam](/API_docs/methods/messages.repor
 
 ***
 <br><br>
+$MadelineProto->[messages->reportFeedEvents](/API_docs/methods/messages.reportFeedEvents.html)(\[events: \[$[InputFeedEvent](/API_docs/types/InputFeedEvent.html)\], \]) === [$Bool](/API_docs/types/Bool.html)<a name="messages.reportFeedEvents"></a>  
+
+***
+<br><br>
 $MadelineProto->[messages->reportMessagesDelivery](/API_docs/methods/messages.reportMessagesDelivery.html)(\[push: $[Bool](/API_docs/types/Bool.html), peer: $[InputPeer](/API_docs/types/InputPeer.html), id: \[$[int](/API_docs/types/int.html)\], \]) === [$Bool](/API_docs/types/Bool.html)<a name="messages.reportMessagesDelivery"></a>  
 
 ***
 <br><br>
 $MadelineProto->[messages->reportMusicListen](/API_docs/methods/messages.reportMusicListen.html)(\[id: $[InputDocument](/API_docs/types/InputDocument.html), listened_duration: $[int](/API_docs/types/int.html), \]) === [$Bool](/API_docs/types/Bool.html)<a name="messages.reportMusicListen"></a>  
+
+***
+<br><br>
+$MadelineProto->[messages->reportNotSpam](/API_docs/methods/messages.reportNotSpam.html)(\[peer: $[InputPeer](/API_docs/types/InputPeer.html), \]) === [$Bool](/API_docs/types/Bool.html)<a name="messages.reportNotSpam"></a>  
 
 ***
 <br><br>
@@ -2742,6 +2866,10 @@ $MadelineProto->[payments->getPremiumGiftCodeOptions](/API_docs/methods/payments
 ***
 <br><br>
 $MadelineProto->[payments->getResaleStarGifts](/API_docs/methods/payments.getResaleStarGifts.html)(\[sort_by_price: $[Bool](/API_docs/types/Bool.html), sort_by_num: $[Bool](/API_docs/types/Bool.html), for_craft: $[Bool](/API_docs/types/Bool.html), stars_only: $[Bool](/API_docs/types/Bool.html), ton_only: $[Bool](/API_docs/types/Bool.html), fragment_only: $[Bool](/API_docs/types/Bool.html), attributes_hash: $[long](/API_docs/types/long.html), gift_id: $[long](/API_docs/types/long.html), attributes: \[$[StarGiftAttributeId](/API_docs/types/StarGiftAttributeId.html)\], offset: $[string](/API_docs/types/string.html), limit: $[int](/API_docs/types/int.html), \]) === [$payments.ResaleStarGifts](/API_docs/types/payments.ResaleStarGifts.html)<a name="payments.getResaleStarGifts"></a>  
+
+***
+<br><br>
+$MadelineProto->[payments->getResaleStarGiftsMerged](/API_docs/methods/payments.getResaleStarGiftsMerged.html)(\[sort_by_price: $[Bool](/API_docs/types/Bool.html), sort_by_num: $[Bool](/API_docs/types/Bool.html), sort_desc: $[Bool](/API_docs/types/Bool.html), stars_only: $[Bool](/API_docs/types/Bool.html), ton_only: $[Bool](/API_docs/types/Bool.html), attributes_hash: $[long](/API_docs/types/long.html), gift_ids: \[$[long](/API_docs/types/long.html)\], attributes: \[$[StarGiftAttributeId](/API_docs/types/StarGiftAttributeId.html)\], query: $[string](/API_docs/types/string.html), offset: $[string](/API_docs/types/string.html), limit: $[int](/API_docs/types/int.html), \]) === [$payments.ResaleStarGifts](/API_docs/types/payments.ResaleStarGifts.html)<a name="payments.getResaleStarGiftsMerged"></a>  
 
 ***
 <br><br>
@@ -3481,6 +3609,10 @@ $MadelineProto->[wallet->getProofChallenge](/API_docs/methods/wallet.getProofCha
 
 ***
 <br><br>
+$MadelineProto->[wallet->getStakingInfo](/API_docs/methods/wallet.getStakingInfo.html)(\[\]) === [$wallet.StakingInfo](/API_docs/types/wallet.StakingInfo.html)<a name="wallet.getStakingInfo"></a>  
+
+***
+<br><br>
 $MadelineProto->[wallet->getState](/API_docs/methods/wallet.getState.html)(\[\]) === [$WalletState](/API_docs/types/WalletState.html)<a name="wallet.getState"></a>  
 
 ***
@@ -3510,6 +3642,10 @@ $MadelineProto->[wallet->sendTransfer](/API_docs/methods/wallet.sendTransfer.htm
 ***
 <br><br>
 $MadelineProto->[wallet->setCardStickers](/API_docs/methods/wallet.setCardStickers.html)(\[stickers: \[$[InputWalletCardSticker](/API_docs/types/InputWalletCardSticker.html)\], bg_nft_address: $[string](/API_docs/types/string.html), \]) === [$wallet.Card](/API_docs/types/wallet.Card.html)<a name="wallet.setCardStickers"></a>  
+
+***
+<br><br>
+$MadelineProto->[wallet->stake](/API_docs/methods/wallet.stake.html)(\[stake_all: $[Bool](/API_docs/types/Bool.html), amount: $[long](/API_docs/types/long.html), \]) === [$wallet.StakingPrepared](/API_docs/types/wallet.StakingPrepared.html)<a name="wallet.stake"></a>  
 
 ***
 <br><br>
@@ -3546,5 +3682,9 @@ $MadelineProto->[wallet->tonConnectSubmitConnectResult](/API_docs/methods/wallet
 ***
 <br><br>
 $MadelineProto->[wallet->tonConnectSubmitResponse](/API_docs/methods/wallet.tonConnectSubmitResponse.html)(\[session_id: $[long](/API_docs/types/long.html), msg_id: $[int](/API_docs/types/int.html), body: $[bytes](/API_docs/types/bytes.html), trace_id: $[string](/API_docs/types/string.html), \]) === [$Bool](/API_docs/types/Bool.html)<a name="wallet.tonConnectSubmitResponse"></a>  
+
+***
+<br><br>
+$MadelineProto->[wallet->unstake](/API_docs/methods/wallet.unstake.html)(\[withdraw_all: $[Bool](/API_docs/types/Bool.html), amount: $[long](/API_docs/types/long.html), \]) === [$wallet.StakingPrepared](/API_docs/types/wallet.StakingPrepared.html)<a name="wallet.unstake"></a>  
 
 

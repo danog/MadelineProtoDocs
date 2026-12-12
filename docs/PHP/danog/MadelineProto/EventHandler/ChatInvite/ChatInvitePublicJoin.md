@@ -17,10 +17,10 @@ Used in updates and in the channel log to indicate when a user is requesting to 
 
 
 ## Method list:
-* [`fromRawChatInvite(array $rawChatInvite): \danog\MadelineProto\EventHandler\ChatInvite`](#fromRawChatInvite)
+* [`fromRawChatInvite(array $rawChatInvite): self`](#fromRawChatInvite)
 
 ## Methods:
-### <a name="fromRawChatInvite"></a> `fromRawChatInvite(array $rawChatInvite): \danog\MadelineProto\EventHandler\ChatInvite`
+### <a name="fromRawChatInvite"></a> `fromRawChatInvite(array $rawChatInvite): self`
 
 
 

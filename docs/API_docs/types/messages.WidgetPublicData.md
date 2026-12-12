@@ -22,5 +22,7 @@ redirect_from: /API_docs/types/messages_WidgetPublicData.html
 
 [$MadelineProto->messages->getWidgetPublicData](/API_docs/methods/messages.getWidgetPublicData.html)  
 
+[$MadelineProto->bots->getProfileWidgetPublicData](/API_docs/methods/bots.getProfileWidgetPublicData.html)  
+
 
 

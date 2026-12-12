@@ -25,6 +25,8 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 
 [walletTransactionPeerOnchainGift](/API_docs/constructors/walletTransactionPeerOnchainGift.html)  
 
+[walletTransactionPeerStaking](/API_docs/constructors/walletTransactionPeerStaking.html)  
+
 
 
 ### Methods that return an object of this type (methods):

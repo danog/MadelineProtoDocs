@@ -363,6 +363,18 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 
 [updateTranscribedAudioFile](/API_docs/constructors/updateTranscribedAudioFile.html)  
 
+[updateBotProfileWidgetQuery](/API_docs/constructors/updateBotProfileWidgetQuery.html)  
+
+[updateBotProfileWidgetData](/API_docs/constructors/updateBotProfileWidgetData.html)  
+
+[updateBotProfileWidget](/API_docs/constructors/updateBotProfileWidget.html)  
+
+[updateReadFeed](/API_docs/constructors/updateReadFeed.html)  
+
+[updateSimBindState](/API_docs/constructors/updateSimBindState.html)  
+
+[updateForYouSettings](/API_docs/constructors/updateForYouSettings.html)  
+
 
 
 ### Methods that return an object of this type (methods):

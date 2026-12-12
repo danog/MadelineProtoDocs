@@ -17,17 +17,17 @@ Metric settings.
 
 
 ## Method list:
-* [`setReturnMetricsFromStartAndLoop(bool $enable): \danog\MadelineProto\Settings\Metrics`](#setReturnMetricsFromStartAndLoop)
+* [`setReturnMetricsFromStartAndLoop(bool $enable): self`](#setReturnMetricsFromStartAndLoop)
 * [`getReturnMetricsFromStartAndLoop(): bool`](#getReturnMetricsFromStartAndLoop)
-* [`setEnablePrometheusCollection(bool $enable): \danog\MadelineProto\Settings\Metrics`](#setEnablePrometheusCollection)
+* [`setEnablePrometheusCollection(bool $enable): self`](#setEnablePrometheusCollection)
 * [`getEnablePrometheusCollection(): bool`](#getEnablePrometheusCollection)
-* [`setEnableMemprofCollection(bool $enable): \danog\MadelineProto\Settings\Metrics`](#setEnableMemprofCollection)
+* [`setEnableMemprofCollection(bool $enable): self`](#setEnableMemprofCollection)
 * [`getEnableMemprofCollection(): bool`](#getEnableMemprofCollection)
-* [`setMetricsBindTo(?\Amp\Socket\SocketAddress $metricsBindTo): \danog\MadelineProto\Settings\Metrics`](#setMetricsBindTo)
+* [`setMetricsBindTo(?\Amp\Socket\SocketAddress $metricsBindTo): self`](#setMetricsBindTo)
 * [`getMetricsBindTo(): ?\Amp\Socket\SocketAddress`](#getMetricsBindTo)
 
 ## Methods:
-### <a name="setReturnMetricsFromStartAndLoop"></a> `setReturnMetricsFromStartAndLoop(bool $enable): \danog\MadelineProto\Settings\Metrics`
+### <a name="setReturnMetricsFromStartAndLoop"></a> `setReturnMetricsFromStartAndLoop(bool $enable): self`
 
 Whether to expose prometheus/memprof metrics with startAndLoop, by providing a ?metrics or ?pprof query string.
 
@@ -44,7 +44,7 @@ Whether to expose prometheus/memprof metrics with startAndLoop, by providing a ?
 
 
 
-### <a name="setEnablePrometheusCollection"></a> `setEnablePrometheusCollection(bool $enable): \danog\MadelineProto\Settings\Metrics`
+### <a name="setEnablePrometheusCollection"></a> `setEnablePrometheusCollection(bool $enable): self`
 
 Whether to enable additional prometheus stat collection for this session.
 
@@ -61,7 +61,7 @@ Whether additional prometheus stat collection is enabled for this session.
 
 
 
-### <a name="setEnableMemprofCollection"></a> `setEnableMemprofCollection(bool $enable): \danog\MadelineProto\Settings\Metrics`
+### <a name="setEnableMemprofCollection"></a> `setEnableMemprofCollection(bool $enable): self`
 
 Whether to enable memprof memory stat collection for this session.
 
@@ -78,7 +78,7 @@ Whether to enable memprof memory stat collection for this session.
 
 
 
-### <a name="setMetricsBindTo"></a> `setMetricsBindTo(?\Amp\Socket\SocketAddress $metricsBindTo): \danog\MadelineProto\Settings\Metrics`
+### <a name="setMetricsBindTo"></a> `setMetricsBindTo(?\Amp\Socket\SocketAddress $metricsBindTo): self`
 
 Whether to expose metrics on the specified endpoint via HTTP.
 

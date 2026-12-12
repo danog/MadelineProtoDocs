@@ -22,5 +22,7 @@ redirect_from: /API_docs/types/messages_SponsoredMessages.html
 
 [$MadelineProto->messages->getSponsoredMessages](/API_docs/methods/messages.getSponsoredMessages.html)  
 
+[$MadelineProto->feed->getSponsoredMessages](/API_docs/methods/feed.getSponsoredMessages.html)  
+
 
 

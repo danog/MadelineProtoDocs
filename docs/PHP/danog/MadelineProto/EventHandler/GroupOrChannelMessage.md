@@ -35,7 +35,7 @@ Used to signify non-content related updates such as reactions.
 * `$keyboard`: `(danog\MadelineProto\EventHandler\Keyboard\InlineKeyboard | danog\MadelineProto\EventHandler\Keyboard\ReplyKeyboard | null)` Inline or reply keyboard.
 * `$imported`: `bool` Whether this message was [imported from a foreign chat service](https://core.telegram.org/api/import)
 * `$psaType`: `?string` For Public Service Announcement messages, the PSA type
-* `$nextSent`: `?danog\MadelineProto\EventHandler\Message` 
+* `$nextSent`: `?self` 
 * `$views`: `?int` View counter for messages from channels or forwarded from channels
 * `$forwards`: `?int` Forward counter for messages from channels or forwarded from channels
 * `$signature`: `?string` Author of the post, if signatures are enabled for messages from channels or forwarded from channels
@@ -89,7 +89,6 @@ All messages associated to the same album will have an identical grouped ID.
 * [`replyOrEdit(string $message, \danog\MadelineProto\ParseMode $parseMode = \danog\MadelineProto\ParseMode::TEXT, (array|null) $replyMarkup = NULL, (int|null) $scheduleDate = NULL, bool $noWebpage = false): \danog\MadelineProto\EventHandler\Message`](#replyOrEdit)
 * [`replyOrEditRich((string|array|\danog\MadelineProto\EventHandler\Message\RichMessage) $message, \danog\MadelineProto\RichParseMode $parseMode = \danog\MadelineProto\RichParseMode::TEXT, (array|null) $replyMarkup = NULL, (int|null) $scheduleDate = NULL, array $media = [], boolean $rtl = false, boolean $noAutolink = false): \danog\MadelineProto\EventHandler\Message`](#replyOrEditRich)
 * [`forward((integer|string) $peer, list<int> $id = [], bool $dropAuthor = false, bool $dropCaption = false, int $topicId = 1, boolean $silent = false, boolean $noForwards = false, boolean $background = false, boolean $score = false, (integer|null) $scheduleDate = NULL, (integer|string|null) $sendAs = NULL): non-empty-list<\danog\MadelineProto\EventHandler\Message>`](#forward)
-* [`getHTML(bool $allowTelegramTags = false): string`](#getHTML)
 * [`isReply(): bool`](#isReply)
 * [`getReply(class-string<T> $class = 'danog\\MadelineProto\\EventHandler\\AbstractMessage'): ?T`](#getReply)
 * [`delete(boolean $revoke = true): void`](#delete)
@@ -113,6 +112,7 @@ All messages associated to the same album will have an identical grouped ID.
 * [`disableTTL(): \danog\MadelineProto\EventHandler\Message\Service\DialogSetTTL`](#disableTTL)
 * [`enableAutoTranslate(): bool`](#enableAutoTranslate)
 * [`disableAutoTranslate(): bool`](#disableAutoTranslate)
+* [`getHTML(bool $allowTelegramTags = false): string`](#getHTML)
 
 ## Methods:
 ### <a name="getMember"></a> `getMember((string|integer|null) $member = NULL): \danog\MadelineProto\EventHandler\Participant`
@@ -433,17 +433,6 @@ Parameters:
 #### See also: 
 * `non-empty-list`
 
-
-
-
-### <a name="getHTML"></a> `getHTML(bool $allowTelegramTags = false): string`
-
-Get an HTML version of the message.
-
-
-Parameters:
-
-* `$allowTelegramTags`: `bool` Whether to allow telegram-specific tags like tg-spoiler, tg-emoji, mention links and so on...  
 
 
 
@@ -994,6 +983,17 @@ Show the [real-time chat translation popup](https://core.telegram.org/api/transl
 ### <a name="disableAutoTranslate"></a> `disableAutoTranslate(): bool`
 
 Hide the [real-time chat translation popup](https://core.telegram.org/api/translation) for a certain chat.
+
+
+
+### <a name="getHTML"></a> `getHTML(bool $allowTelegramTags = false): string`
+
+Get an HTML version of the message.
+
+
+Parameters:
+
+* `$allowTelegramTags`: `bool` Whether to allow telegram-specific tags like tg-spoiler, tg-emoji, mention links and so on...  
 
 
 

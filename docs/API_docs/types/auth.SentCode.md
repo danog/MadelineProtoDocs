@@ -36,5 +36,7 @@ redirect_from: /API_docs/types/auth_SentCode.html
 
 [$MadelineProto->account->sendVerifyPhoneCode](/API_docs/methods/account.sendVerifyPhoneCode.html)  
 
+[$MadelineProto->account->requestSimBind](/API_docs/methods/account.requestSimBind.html)  
+
 
 

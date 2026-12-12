@@ -27,7 +27,7 @@ Telegram adds new entity types in new layers: they're wrapped in this class inst
 * [`toBotAPI(): array`](#toBotAPI)
 * [`toMTProto(): array`](#toMTProto)
 * [`fromRawEntities(list<array> $entities): list<self>`](#fromRawEntities)
-* [`fromRawEntity(\danog\MadelineProto\EventHandler\Message\Entities\MessageEntity|array $entity): \danog\MadelineProto\EventHandler\Message\Entities\MessageEntity`](#fromRawEntity)
+* [`fromRawEntity(self|array $entity): self`](#fromRawEntity)
 
 ## Methods:
 ### <a name="__construct"></a> `__construct(int $offset, int $length, array $raw = [  '_' => 'messageEntityUnknown',])`
@@ -66,14 +66,14 @@ Parameters:
 
 
 
-### <a name="fromRawEntity"></a> `fromRawEntity(\danog\MadelineProto\EventHandler\Message\Entities\MessageEntity|array $entity): \danog\MadelineProto\EventHandler\Message\Entities\MessageEntity`
+### <a name="fromRawEntity"></a> `fromRawEntity(self|array $entity): self`
 
 
 
 
 Parameters:
 
-* `$entity`: `\danog\MadelineProto\EventHandler\Message\Entities\MessageEntity|array`   
+* `$entity`: `self|array`   
 
 
 

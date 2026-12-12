@@ -20,5 +20,7 @@ redirect_from: /API_docs/types/messages_TranslatedText.html
 
 [$MadelineProto->messages->translateText](/API_docs/methods/messages.translateText.html)  
 
+[$MadelineProto->feed->translatePosts](/API_docs/methods/feed.translatePosts.html)  
+
 
 

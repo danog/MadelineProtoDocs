@@ -69,6 +69,8 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 
 [BotPreviewMedia](/API_docs/types/BotPreviewMedia.html)<a name="BotPreviewMedia"></a>  
 
+[BotProfileWidget](/API_docs/types/BotProfileWidget.html)<a name="BotProfileWidget"></a>  
+
 [BotVerification](/API_docs/types/BotVerification.html)<a name="BotVerification"></a>  
 
 [BotVerifierSettings](/API_docs/types/BotVerifierSettings.html)<a name="BotVerifierSettings"></a>  
@@ -233,6 +235,14 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 
 [FactCheck](/API_docs/types/FactCheck.html)<a name="FactCheck"></a>  
 
+[FeedItem](/API_docs/types/FeedItem.html)<a name="FeedItem"></a>  
+
+[FeedPosition](/API_docs/types/FeedPosition.html)<a name="FeedPosition"></a>  
+
+[FeedSettings](/API_docs/types/FeedSettings.html)<a name="FeedSettings"></a>  
+
+[FeedSourcesSettings](/API_docs/types/FeedSourcesSettings.html)<a name="FeedSourcesSettings"></a>  
+
 [FileHash](/API_docs/types/FileHash.html)<a name="FileHash"></a>  
 
 [FileLocation](/API_docs/types/FileLocation.html)<a name="FileLocation"></a>  
@@ -329,6 +339,10 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 
 [InputEncryptedFile](/API_docs/types/InputEncryptedFile.html)<a name="InputEncryptedFile"></a>  
 
+[InputFeedEvent](/API_docs/types/InputFeedEvent.html)<a name="InputFeedEvent"></a>  
+
+[InputFeedPost](/API_docs/types/InputFeedPost.html)<a name="InputFeedPost"></a>  
+
 [InputFile](/API_docs/types/InputFile.html)<a name="InputFile"></a>  
 
 [InputFileLocation](/API_docs/types/InputFileLocation.html)<a name="InputFileLocation"></a>  
@@ -382,6 +396,12 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 [InputSecureFile](/API_docs/types/InputSecureFile.html)<a name="InputSecureFile"></a>  
 
 [InputSecureValue](/API_docs/types/InputSecureValue.html)<a name="InputSecureValue"></a>  
+
+[InputSimBindDiagnosticEvent](/API_docs/types/InputSimBindDiagnosticEvent.html)<a name="InputSimBindDiagnosticEvent"></a>  
+
+[InputSimBindDiagnosticSubscription](/API_docs/types/InputSimBindDiagnosticSubscription.html)<a name="InputSimBindDiagnosticSubscription"></a>  
+
+[InputSimInfo](/API_docs/types/InputSimInfo.html)<a name="InputSimInfo"></a>  
 
 [InputSingleMedia](/API_docs/types/InputSingleMedia.html)<a name="InputSingleMedia"></a>  
 
@@ -831,6 +851,8 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 
 [VideoSize](/API_docs/types/VideoSize.html)<a name="VideoSize"></a>  
 
+[VoipModel](/API_docs/types/VoipModel.html)<a name="VoipModel"></a>  
+
 [WallPaper](/API_docs/types/WallPaper.html)<a name="WallPaper"></a>  
 
 [WallPaperSettings](/API_docs/types/WallPaperSettings.html)<a name="WallPaperSettings"></a>  
@@ -838,6 +860,8 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 [WalletOnchainGiftAction](/API_docs/types/WalletOnchainGiftAction.html)<a name="WalletOnchainGiftAction"></a>  
 
 [WalletOwnershipProof](/API_docs/types/WalletOwnershipProof.html)<a name="WalletOwnershipProof"></a>  
+
+[WalletStakingAction](/API_docs/types/WalletStakingAction.html)<a name="WalletStakingAction"></a>  
 
 [WalletState](/API_docs/types/WalletState.html)<a name="WalletState"></a>  
 
@@ -910,6 +934,10 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 [account.SavedRingtones](/API_docs/types/account.SavedRingtones.html)<a name="account.SavedRingtones"></a>  
 
 [account.SentEmailCode](/API_docs/types/account.SentEmailCode.html)<a name="account.SentEmailCode"></a>  
+
+[account.SimBindChallenge](/API_docs/types/account.SimBindChallenge.html)<a name="account.SimBindChallenge"></a>  
+
+[account.SimBindState](/API_docs/types/account.SimBindState.html)<a name="account.SimBindState"></a>  
 
 [account.Takeout](/API_docs/types/account.Takeout.html)<a name="account.Takeout"></a>  
 
@@ -996,6 +1024,18 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 [contacts.TopPeers](/API_docs/types/contacts.TopPeers.html)<a name="contacts.TopPeers"></a>  
 
 [ephemeral.WelcomeMessages](/API_docs/types/ephemeral.WelcomeMessages.html)<a name="ephemeral.WelcomeMessages"></a>  
+
+[feed.FeedMessages](/API_docs/types/feed.FeedMessages.html)<a name="feed.FeedMessages"></a>  
+
+[feed.ForYouFeed](/API_docs/types/feed.ForYouFeed.html)<a name="feed.ForYouFeed"></a>  
+
+[feed.HiddenChannel](/API_docs/types/feed.HiddenChannel.html)<a name="feed.HiddenChannel"></a>  
+
+[feed.HiddenChannels](/API_docs/types/feed.HiddenChannels.html)<a name="feed.HiddenChannels"></a>  
+
+[feed.InterestCategories](/API_docs/types/feed.InterestCategories.html)<a name="feed.InterestCategories"></a>  
+
+[feed.InterestCategory](/API_docs/types/feed.InterestCategory.html)<a name="feed.InterestCategory"></a>  
 
 [fragment.CollectibleInfo](/API_docs/types/fragment.CollectibleInfo.html)<a name="fragment.CollectibleInfo"></a>  
 
@@ -1354,6 +1394,10 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 [wallet.ProofChallenge](/API_docs/types/wallet.ProofChallenge.html)<a name="wallet.ProofChallenge"></a>  
 
 [wallet.SecretPhraseParts](/API_docs/types/wallet.SecretPhraseParts.html)<a name="wallet.SecretPhraseParts"></a>  
+
+[wallet.StakingInfo](/API_docs/types/wallet.StakingInfo.html)<a name="wallet.StakingInfo"></a>  
+
+[wallet.StakingPrepared](/API_docs/types/wallet.StakingPrepared.html)<a name="wallet.StakingPrepared"></a>  
 
 [wallet.TonConnectChallenge](/API_docs/types/wallet.TonConnectChallenge.html)<a name="wallet.TonConnectChallenge"></a>  
 

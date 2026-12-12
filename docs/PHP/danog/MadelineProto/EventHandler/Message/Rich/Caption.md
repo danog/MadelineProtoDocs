@@ -21,7 +21,7 @@ Caption of a media, collage, slideshow or map block of a rich message.
 
 ## Method list:
 * [`__construct(\danog\MadelineProto\EventHandler\Message\Rich\RichText|string $text, \danog\MadelineProto\EventHandler\Message\Rich\RichText|string|null $credit = NULL)`](#__construct)
-* [`from(\danog\MadelineProto\EventHandler\Message\Rich\Caption|\danog\MadelineProto\EventHandler\Message\Rich\RichText|string|null $caption): ?\danog\MadelineProto\EventHandler\Message\Rich\Caption`](#from)
+* [`from(self|\danog\MadelineProto\EventHandler\Message\Rich\RichText|string|null $caption): ?self`](#from)
 
 ## Methods:
 ### <a name="__construct"></a> `__construct(\danog\MadelineProto\EventHandler\Message\Rich\RichText|string $text, \danog\MadelineProto\EventHandler\Message\Rich\RichText|string|null $credit = NULL)`
@@ -41,14 +41,14 @@ Parameters:
 
 
 
-### <a name="from"></a> `from(\danog\MadelineProto\EventHandler\Message\Rich\Caption|\danog\MadelineProto\EventHandler\Message\Rich\RichText|string|null $caption): ?\danog\MadelineProto\EventHandler\Message\Rich\Caption`
+### <a name="from"></a> `from(self|\danog\MadelineProto\EventHandler\Message\Rich\RichText|string|null $caption): ?self`
 
 Get a caption from a caption, a rich text or a plain string.
 
 
 Parameters:
 
-* `$caption`: `\danog\MadelineProto\EventHandler\Message\Rich\Caption|\danog\MadelineProto\EventHandler\Message\Rich\RichText|string|null`   
+* `$caption`: `self|\danog\MadelineProto\EventHandler\Message\Rich\RichText|string|null`   
 
 
 #### See also: 

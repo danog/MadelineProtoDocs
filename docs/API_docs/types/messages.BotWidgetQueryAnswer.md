@@ -20,5 +20,7 @@ redirect_from: /API_docs/types/messages_BotWidgetQueryAnswer.html
 
 [$MadelineProto->messages->getBotWidgetQueryAnswer](/API_docs/methods/messages.getBotWidgetQueryAnswer.html)  
 
+[$MadelineProto->bots->getProfileWidgetQueryAnswer](/API_docs/methods/bots.getProfileWidgetQueryAnswer.html)  
+
 
 

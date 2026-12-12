@@ -22,7 +22,7 @@ Master class for message entities.
 ## Method list:
 * [`__construct(int $offset, int $length)`](#__construct)
 * [`fromRawEntities(list<array> $entities): list<self>`](#fromRawEntities)
-* [`fromRawEntity(\danog\MadelineProto\EventHandler\Message\Entities\MessageEntity|array $entity): \danog\MadelineProto\EventHandler\Message\Entities\MessageEntity`](#fromRawEntity)
+* [`fromRawEntity(self|array $entity): self`](#fromRawEntity)
 * [`toBotAPI(): array`](#toBotAPI)
 * [`toMTProto(): array`](#toMTProto)
 
@@ -50,14 +50,14 @@ Parameters:
 
 
 
-### <a name="fromRawEntity"></a> `fromRawEntity(\danog\MadelineProto\EventHandler\Message\Entities\MessageEntity|array $entity): \danog\MadelineProto\EventHandler\Message\Entities\MessageEntity`
+### <a name="fromRawEntity"></a> `fromRawEntity(self|array $entity): self`
 
 
 
 
 Parameters:
 
-* `$entity`: `\danog\MadelineProto\EventHandler\Message\Entities\MessageEntity|array`   
+* `$entity`: `self|array`   
 
 
 

@@ -20,36 +20,36 @@ Settings class used for configuring MadelineProto.
 * [`__construct()`](#__construct)
 * [`merge(\danog\MadelineProto\SettingsAbstract $settings): void`](#merge)
 * [`getAppInfo(): \danog\MadelineProto\Settings\AppInfo`](#getAppInfo)
-* [`setAppInfo(\danog\MadelineProto\Settings\AppInfo $appInfo): \danog\MadelineProto\Settings`](#setAppInfo)
+* [`setAppInfo(\danog\MadelineProto\Settings\AppInfo $appInfo): self`](#setAppInfo)
 * [`getAuth(): \danog\MadelineProto\Settings\Auth`](#getAuth)
-* [`setAuth(\danog\MadelineProto\Settings\Auth $auth): \danog\MadelineProto\Settings`](#setAuth)
+* [`setAuth(\danog\MadelineProto\Settings\Auth $auth): self`](#setAuth)
 * [`getConnection(): \danog\MadelineProto\Settings\Connection`](#getConnection)
-* [`setConnection(\danog\MadelineProto\Settings\Connection $connection): \danog\MadelineProto\Settings`](#setConnection)
+* [`setConnection(\danog\MadelineProto\Settings\Connection $connection): self`](#setConnection)
 * [`getFiles(): \danog\MadelineProto\Settings\Files`](#getFiles)
-* [`setFiles(\danog\MadelineProto\Settings\Files $files): \danog\MadelineProto\Settings`](#setFiles)
+* [`setFiles(\danog\MadelineProto\Settings\Files $files): self`](#setFiles)
 * [`getMetrics(): \danog\MadelineProto\Settings\Metrics`](#getMetrics)
-* [`setMetrics(\danog\MadelineProto\Settings\Metrics $metrics): \danog\MadelineProto\Settings`](#setMetrics)
+* [`setMetrics(\danog\MadelineProto\Settings\Metrics $metrics): self`](#setMetrics)
 * [`getLogger(): \danog\MadelineProto\Settings\Logger`](#getLogger)
-* [`setLogger(\danog\MadelineProto\Settings\Logger $logger): \danog\MadelineProto\Settings`](#setLogger)
+* [`setLogger(\danog\MadelineProto\Settings\Logger $logger): self`](#setLogger)
 * [`getPeer(): \danog\MadelineProto\Settings\Peer`](#getPeer)
-* [`setPeer(\danog\MadelineProto\Settings\Peer $peer): \danog\MadelineProto\Settings`](#setPeer)
+* [`setPeer(\danog\MadelineProto\Settings\Peer $peer): self`](#setPeer)
 * [`getRpc(): \danog\MadelineProto\Settings\RPC`](#getRpc)
-* [`setRpc(\danog\MadelineProto\Settings\RPC $rpc): \danog\MadelineProto\Settings`](#setRpc)
+* [`setRpc(\danog\MadelineProto\Settings\RPC $rpc): self`](#setRpc)
 * [`getSecretChats(): \danog\MadelineProto\Settings\SecretChats`](#getSecretChats)
-* [`setSecretChats(\danog\MadelineProto\Settings\SecretChats $secretChats): \danog\MadelineProto\Settings`](#setSecretChats)
+* [`setSecretChats(\danog\MadelineProto\Settings\SecretChats $secretChats): self`](#setSecretChats)
 * [`getSerialization(): \danog\MadelineProto\Settings\Serialization`](#getSerialization)
-* [`setSerialization(\danog\MadelineProto\Settings\Serialization $serialization): \danog\MadelineProto\Settings`](#setSerialization)
+* [`setSerialization(\danog\MadelineProto\Settings\Serialization $serialization): self`](#setSerialization)
 * [`getSchema(): \danog\MadelineProto\Settings\TLSchema`](#getSchema)
-* [`setSchema(\danog\MadelineProto\Settings\TLSchema $schema): \danog\MadelineProto\Settings`](#setSchema)
+* [`setSchema(\danog\MadelineProto\Settings\TLSchema $schema): self`](#setSchema)
 * [`getDb(): \danog\MadelineProto\Settings\DatabaseAbstract`](#getDb)
-* [`setDb(\danog\MadelineProto\Settings\DatabaseAbstract $db): \danog\MadelineProto\Settings`](#setDb)
+* [`setDb(\danog\MadelineProto\Settings\DatabaseAbstract $db): self`](#setDb)
 * [`getIpc(): \danog\MadelineProto\Settings\Ipc`](#getIpc)
-* [`setIpc(\danog\MadelineProto\Settings\Ipc $ipc): \danog\MadelineProto\Settings`](#setIpc)
+* [`setIpc(\danog\MadelineProto\Settings\Ipc $ipc): self`](#setIpc)
 * [`applyChanges(): \danog\MadelineProto\SettingsAbstract`](#applyChanges)
 * [`getTemplates(): \danog\MadelineProto\Settings\Templates`](#getTemplates)
-* [`setTemplates(\danog\MadelineProto\Settings\Templates $templates): \danog\MadelineProto\Settings`](#setTemplates)
+* [`setTemplates(\danog\MadelineProto\Settings\Templates $templates): self`](#setTemplates)
 * [`getVoip(): \danog\MadelineProto\Settings\VoIP`](#getVoip)
-* [`setVoip(\danog\MadelineProto\Settings\VoIP $voip): \danog\MadelineProto\Settings`](#setVoip)
+* [`setVoip(\danog\MadelineProto\Settings\VoIP $voip): self`](#setVoip)
 
 ## Methods:
 ### <a name="__construct"></a> `__construct()`
@@ -85,7 +85,7 @@ Get app information.
 
 
 
-### <a name="setAppInfo"></a> `setAppInfo(\danog\MadelineProto\Settings\AppInfo $appInfo): \danog\MadelineProto\Settings`
+### <a name="setAppInfo"></a> `setAppInfo(\danog\MadelineProto\Settings\AppInfo $appInfo): self`
 
 Set app information.
 
@@ -112,7 +112,7 @@ Get cryptography settings.
 
 
 
-### <a name="setAuth"></a> `setAuth(\danog\MadelineProto\Settings\Auth $auth): \danog\MadelineProto\Settings`
+### <a name="setAuth"></a> `setAuth(\danog\MadelineProto\Settings\Auth $auth): self`
 
 Set cryptography settings.
 
@@ -139,7 +139,7 @@ Get connection settings.
 
 
 
-### <a name="setConnection"></a> `setConnection(\danog\MadelineProto\Settings\Connection $connection): \danog\MadelineProto\Settings`
+### <a name="setConnection"></a> `setConnection(\danog\MadelineProto\Settings\Connection $connection): self`
 
 Set connection settings.
 
@@ -166,7 +166,7 @@ Get file management settings.
 
 
 
-### <a name="setFiles"></a> `setFiles(\danog\MadelineProto\Settings\Files $files): \danog\MadelineProto\Settings`
+### <a name="setFiles"></a> `setFiles(\danog\MadelineProto\Settings\Files $files): self`
 
 Set file management settings.
 
@@ -193,7 +193,7 @@ Get metrics settings.
 
 
 
-### <a name="setMetrics"></a> `setMetrics(\danog\MadelineProto\Settings\Metrics $metrics): \danog\MadelineProto\Settings`
+### <a name="setMetrics"></a> `setMetrics(\danog\MadelineProto\Settings\Metrics $metrics): self`
 
 Set metrics settings.
 
@@ -220,7 +220,7 @@ Get logger settings.
 
 
 
-### <a name="setLogger"></a> `setLogger(\danog\MadelineProto\Settings\Logger $logger): \danog\MadelineProto\Settings`
+### <a name="setLogger"></a> `setLogger(\danog\MadelineProto\Settings\Logger $logger): self`
 
 Set logger settings.
 
@@ -247,7 +247,7 @@ Get peer database settings.
 
 
 
-### <a name="setPeer"></a> `setPeer(\danog\MadelineProto\Settings\Peer $peer): \danog\MadelineProto\Settings`
+### <a name="setPeer"></a> `setPeer(\danog\MadelineProto\Settings\Peer $peer): self`
 
 Set peer database settings.
 
@@ -274,7 +274,7 @@ Get RPC settings.
 
 
 
-### <a name="setRpc"></a> `setRpc(\danog\MadelineProto\Settings\RPC $rpc): \danog\MadelineProto\Settings`
+### <a name="setRpc"></a> `setRpc(\danog\MadelineProto\Settings\RPC $rpc): self`
 
 Set RPC settings.
 
@@ -301,7 +301,7 @@ Get secret chat settings.
 
 
 
-### <a name="setSecretChats"></a> `setSecretChats(\danog\MadelineProto\Settings\SecretChats $secretChats): \danog\MadelineProto\Settings`
+### <a name="setSecretChats"></a> `setSecretChats(\danog\MadelineProto\Settings\SecretChats $secretChats): self`
 
 Set secret chat settings.
 
@@ -328,7 +328,7 @@ Get serialization settings.
 
 
 
-### <a name="setSerialization"></a> `setSerialization(\danog\MadelineProto\Settings\Serialization $serialization): \danog\MadelineProto\Settings`
+### <a name="setSerialization"></a> `setSerialization(\danog\MadelineProto\Settings\Serialization $serialization): self`
 
 Set serialization settings.
 
@@ -355,7 +355,7 @@ Get TL schema settings.
 
 
 
-### <a name="setSchema"></a> `setSchema(\danog\MadelineProto\Settings\TLSchema $schema): \danog\MadelineProto\Settings`
+### <a name="setSchema"></a> `setSchema(\danog\MadelineProto\Settings\TLSchema $schema): self`
 
 Set TL schema settings.
 
@@ -382,7 +382,7 @@ Get database settings.
 
 
 
-### <a name="setDb"></a> `setDb(\danog\MadelineProto\Settings\DatabaseAbstract $db): \danog\MadelineProto\Settings`
+### <a name="setDb"></a> `setDb(\danog\MadelineProto\Settings\DatabaseAbstract $db): self`
 
 Set database settings.
 
@@ -409,7 +409,7 @@ Get IPC server settings.
 
 
 
-### <a name="setIpc"></a> `setIpc(\danog\MadelineProto\Settings\Ipc $ipc): \danog\MadelineProto\Settings`
+### <a name="setIpc"></a> `setIpc(\danog\MadelineProto\Settings\Ipc $ipc): self`
 
 Set IPC server settings.
 
@@ -447,7 +447,7 @@ Get template settings.
 
 
 
-### <a name="setTemplates"></a> `setTemplates(\danog\MadelineProto\Settings\Templates $templates): \danog\MadelineProto\Settings`
+### <a name="setTemplates"></a> `setTemplates(\danog\MadelineProto\Settings\Templates $templates): self`
 
 Set template settings.
 
@@ -474,7 +474,7 @@ Get voIP settings.
 
 
 
-### <a name="setVoip"></a> `setVoip(\danog\MadelineProto\Settings\VoIP $voip): \danog\MadelineProto\Settings`
+### <a name="setVoip"></a> `setVoip(\danog\MadelineProto\Settings\VoIP $voip): self`
 
 Set voIP settings.
 

@@ -21,21 +21,21 @@ App information.
 * [`init(): void`](#init)
 * [`hasApiInfo(): bool`](#hasApiInfo)
 * [`getApiId(): int`](#getApiId)
-* [`setApiId(int $apiId): \danog\MadelineProto\Settings\AppInfo`](#setApiId)
+* [`setApiId(int $apiId): self`](#setApiId)
 * [`getApiHash(): string`](#getApiHash)
-* [`setApiHash(string $apiHash): \danog\MadelineProto\Settings\AppInfo`](#setApiHash)
+* [`setApiHash(string $apiHash): self`](#setApiHash)
 * [`getDeviceModel(): string`](#getDeviceModel)
-* [`setDeviceModel(string $deviceModel): \danog\MadelineProto\Settings\AppInfo`](#setDeviceModel)
+* [`setDeviceModel(string $deviceModel): self`](#setDeviceModel)
 * [`getSystemVersion(): string`](#getSystemVersion)
-* [`setSystemVersion(string $systemVersion): \danog\MadelineProto\Settings\AppInfo`](#setSystemVersion)
+* [`setSystemVersion(string $systemVersion): self`](#setSystemVersion)
 * [`getAppVersion(): string`](#getAppVersion)
-* [`setAppVersion(string $appVersion): \danog\MadelineProto\Settings\AppInfo`](#setAppVersion)
+* [`setAppVersion(string $appVersion): self`](#setAppVersion)
 * [`getLangCode(): string`](#getLangCode)
-* [`setLangCode(string $langCode): \danog\MadelineProto\Settings\AppInfo`](#setLangCode)
+* [`setLangCode(string $langCode): self`](#setLangCode)
 * [`getSystemLangCode(): string`](#getSystemLangCode)
-* [`setSystemLangCode(string $langCode): \danog\MadelineProto\Settings\AppInfo`](#setSystemLangCode)
+* [`setSystemLangCode(string $langCode): self`](#setSystemLangCode)
 * [`getLangPack(): string`](#getLangPack)
-* [`setLangPack(string $langPack): \danog\MadelineProto\Settings\AppInfo`](#setLangPack)
+* [`setLangPack(string $langPack): self`](#setLangPack)
 * [`getShowPrompt(): bool`](#getShowPrompt)
 * [`setShowPrompt(bool $showPrompt): static`](#setShowPrompt)
 
@@ -64,7 +64,7 @@ Get API ID.
 
 
 
-### <a name="setApiId"></a> `setApiId(int $apiId): \danog\MadelineProto\Settings\AppInfo`
+### <a name="setApiId"></a> `setApiId(int $apiId): self`
 
 Set API ID.
 
@@ -81,7 +81,7 @@ Get API hash.
 
 
 
-### <a name="setApiHash"></a> `setApiHash(string $apiHash): \danog\MadelineProto\Settings\AppInfo`
+### <a name="setApiHash"></a> `setApiHash(string $apiHash): self`
 
 Set API hash.
 
@@ -98,7 +98,7 @@ Get device model.
 
 
 
-### <a name="setDeviceModel"></a> `setDeviceModel(string $deviceModel): \danog\MadelineProto\Settings\AppInfo`
+### <a name="setDeviceModel"></a> `setDeviceModel(string $deviceModel): self`
 
 Set device model.
 
@@ -115,7 +115,7 @@ Get system version.
 
 
 
-### <a name="setSystemVersion"></a> `setSystemVersion(string $systemVersion): \danog\MadelineProto\Settings\AppInfo`
+### <a name="setSystemVersion"></a> `setSystemVersion(string $systemVersion): self`
 
 Set system version.
 
@@ -132,7 +132,7 @@ Get app version.
 
 
 
-### <a name="setAppVersion"></a> `setAppVersion(string $appVersion): \danog\MadelineProto\Settings\AppInfo`
+### <a name="setAppVersion"></a> `setAppVersion(string $appVersion): self`
 
 Set app version.
 
@@ -149,7 +149,7 @@ Get language code.
 
 
 
-### <a name="setLangCode"></a> `setLangCode(string $langCode): \danog\MadelineProto\Settings\AppInfo`
+### <a name="setLangCode"></a> `setLangCode(string $langCode): self`
 
 Set language code.
 
@@ -166,7 +166,7 @@ Get system language code.
 
 
 
-### <a name="setSystemLangCode"></a> `setSystemLangCode(string $langCode): \danog\MadelineProto\Settings\AppInfo`
+### <a name="setSystemLangCode"></a> `setSystemLangCode(string $langCode): self`
 
 Set system language code.
 
@@ -183,7 +183,7 @@ Get language pack.
 
 
 
-### <a name="setLangPack"></a> `setLangPack(string $langPack): \danog\MadelineProto\Settings\AppInfo`
+### <a name="setLangPack"></a> `setLangPack(string $langPack): self`
 
 Set language pack.
 

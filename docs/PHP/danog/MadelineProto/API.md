@@ -331,7 +331,7 @@ Main API wrapper for MadelineProto.
 * [`subscribeToUpdates(mixed $channel): bool`](#subscribeToUpdates)
 * [`tdToMTProto(array $params): array`](#tdToMTProto)
 * [`tdToTdcli(mixed $params): array`](#tdToTdcli)
-* [`tdcliToTd(mixed $params, array $key = NULL): array`](#tdcliToTd)
+* [`tdcliToTd(mixed $params, array $key = NULL): mixed`](#tdcliToTd)
 * [`testFibers(int $fiberCount = 100000): array{maxFibers: int, realMemoryMb: int, maps: ?int, maxMaps: ?int}`](#testFibers)
 * [`toCamelCase(string $input): string`](#toCamelCase)
 * [`toSnakeCase(string $input): string`](#toSnakeCase)
@@ -4204,7 +4204,7 @@ Parameters:
 
 
 
-### <a name="tdcliToTd"></a> `tdcliToTd(mixed $params, array $key = NULL): array`
+### <a name="tdcliToTd"></a> `tdcliToTd(mixed $params, array $key = NULL): mixed`
 
 Convert tdcli parameters to tdcli.
 

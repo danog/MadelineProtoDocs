@@ -23,8 +23,7 @@ Use `canRequestCall()` on a message to check in advance whether a call can be st
 * `$tlTrace`: `string` TL trace.
 
 ## Method list:
-* [`extension(string $extensionName): \danog\MadelineProto\Exception`](#extension)
-* [`getTLTrace(): string`](#getTLTrace)
+* [`extension(string $extensionName): self`](#extension)
 * [`getMessage(): string`](#getMessage)
 * [`getCode()`](#getCode)
 * [`getFile(): string`](#getFile)
@@ -32,9 +31,10 @@ Use `canRequestCall()` on a message to check in advance whether a call can be st
 * [`getTrace(): array`](#getTrace)
 * [`getPrevious(): ?Throwable`](#getPrevious)
 * [`getTraceAsString(): string`](#getTraceAsString)
+* [`getTLTrace(): string`](#getTLTrace)
 
 ## Methods:
-### <a name="extension"></a> `extension(string $extensionName): \danog\MadelineProto\Exception`
+### <a name="extension"></a> `extension(string $extensionName): self`
 
 Complain about missing extensions.
 
@@ -42,12 +42,6 @@ Complain about missing extensions.
 Parameters:
 
 * `$extensionName`: `string` Extension name  
-
-
-
-### <a name="getTLTrace"></a> `getTLTrace(): string`
-
-Get TL trace.
 
 
 
@@ -95,6 +89,12 @@ Get TL trace.
 ### <a name="getTraceAsString"></a> `getTraceAsString(): string`
 
 
+
+
+
+### <a name="getTLTrace"></a> `getTLTrace(): string`
+
+Get TL trace.
 
 
 

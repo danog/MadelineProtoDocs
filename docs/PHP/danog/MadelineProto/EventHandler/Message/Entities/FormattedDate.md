@@ -28,12 +28,12 @@ Message entity representing a date and time, displayed by clients in the local t
 
 ## Method list:
 * [`__construct(int $offset, int $length, int $date, bool $relative = false, bool $shortTime = false, bool $longTime = false, bool $shortDate = false, bool $longDate = false, bool $dayOfWeek = false)`](#__construct)
-* [`fromBotAPIFormat(int $offset, int $length, int $date, string $format): \danog\MadelineProto\EventHandler\Message\Entities\FormattedDate`](#fromBotAPIFormat)
+* [`fromBotAPIFormat(int $offset, int $length, int $date, string $format): self`](#fromBotAPIFormat)
 * [`getBotAPIFormat(): string`](#getBotAPIFormat)
 * [`toBotAPI(): array`](#toBotAPI)
 * [`toMTProto(): array`](#toMTProto)
 * [`fromRawEntities(list<array> $entities): list<self>`](#fromRawEntities)
-* [`fromRawEntity(\danog\MadelineProto\EventHandler\Message\Entities\MessageEntity|array $entity): \danog\MadelineProto\EventHandler\Message\Entities\MessageEntity`](#fromRawEntity)
+* [`fromRawEntity(self|array $entity): self`](#fromRawEntity)
 
 ## Methods:
 ### <a name="__construct"></a> `__construct(int $offset, int $length, int $date, bool $relative = false, bool $shortTime = false, bool $longTime = false, bool $shortDate = false, bool $longDate = false, bool $dayOfWeek = false)`
@@ -55,7 +55,7 @@ Parameters:
 
 
 
-### <a name="fromBotAPIFormat"></a> `fromBotAPIFormat(int $offset, int $length, int $date, string $format): \danog\MadelineProto\EventHandler\Message\Entities\FormattedDate`
+### <a name="fromBotAPIFormat"></a> `fromBotAPIFormat(int $offset, int $length, int $date, string $format): self`
 
 Create an entity from a bot API date_time_format string (as accepted by the bot API: r, or a combination of w, d/D and t/T).
 
@@ -98,14 +98,14 @@ Parameters:
 
 
 
-### <a name="fromRawEntity"></a> `fromRawEntity(\danog\MadelineProto\EventHandler\Message\Entities\MessageEntity|array $entity): \danog\MadelineProto\EventHandler\Message\Entities\MessageEntity`
+### <a name="fromRawEntity"></a> `fromRawEntity(self|array $entity): self`
 
 
 
 
 Parameters:
 
-* `$entity`: `\danog\MadelineProto\EventHandler\Message\Entities\MessageEntity|array`   
+* `$entity`: `self|array`   
 
 
 

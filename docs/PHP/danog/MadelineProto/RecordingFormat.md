@@ -36,14 +36,14 @@ defaults to {@see self::Webm}. A {@see Call::setOutputFolder()} recording defaul
 * `$name`: `string` 
 
 ## Method list:
-* [`fromFile(\danog\MadelineProto\LocalFile $file): \danog\MadelineProto\RecordingFormat`](#fromFile)
-* [`matroskaFor(\danog\MadelineProto\LocalFile|\Amp\ByteStream\WritableStream $file, ?\danog\MadelineProto\RecordingFormat $format): \danog\MadelineProto\RecordingFormat`](#matroskaFor)
+* [`fromFile(\danog\MadelineProto\LocalFile $file): self`](#fromFile)
+* [`matroskaFor(\danog\MadelineProto\LocalFile|\Amp\ByteStream\WritableStream $file, ?self $format): self`](#matroskaFor)
 * [`isMatroska(): bool`](#isMatroska)
 * [`docType(): string`](#docType)
 * [`cases(): array`](#cases)
 
 ## Methods:
-### <a name="fromFile"></a> `fromFile(\danog\MadelineProto\LocalFile $file): \danog\MadelineProto\RecordingFormat`
+### <a name="fromFile"></a> `fromFile(\danog\MadelineProto\LocalFile $file): self`
 
 Autodetect the recording format from a file's extension: `.mkv` and `.webm` map to the
 matching Matroska format, and anything else (including an unknown extension) to {@see self::Opus}.  
@@ -60,7 +60,7 @@ Parameters:
 
 
 
-### <a name="matroskaFor"></a> `matroskaFor(\danog\MadelineProto\LocalFile|\Amp\ByteStream\WritableStream $file, ?\danog\MadelineProto\RecordingFormat $format): \danog\MadelineProto\RecordingFormat`
+### <a name="matroskaFor"></a> `matroskaFor(\danog\MadelineProto\LocalFile|\Amp\ByteStream\WritableStream $file, ?self $format): self`
 
 Resolve the format of a multi-party call recording, which is always Matroska: the given one, or
 else {@see self::Webm} for a `.webm` {@see LocalFile} and {@see self::Mkv} for anything else.  
@@ -69,7 +69,7 @@ else {@see self::Webm} for a `.webm` {@see LocalFile} and {@see self::Mkv} for a
 Parameters:
 
 * `$file`: `\danog\MadelineProto\LocalFile|\Amp\ByteStream\WritableStream`   
-* `$format`: `?\danog\MadelineProto\RecordingFormat`   
+* `$format`: `?self`   
 
 
 #### See also: 
