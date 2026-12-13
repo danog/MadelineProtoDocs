@@ -34,8 +34,8 @@ joined, which fetches the call).
 * `$reactionCount`: `?int` Reaction counter
 * `$views`: `?int` View counter
 * `$recentViewers`: `list<int>` List of users who recently viewed the story
-* `$matches`: `list<string>` 
-Regex matches, if a filter regex is present
+* `$matches`: `array<array-key, (string | null | list{(string | null), int})>` 
+Regex matches, if a filter regex is present (by group number and name; with the flags of the filter, null for an unmatched group, or the match and its offset)
 * `$matchesAll`: `array<array-key, (array<array-key, (list{string, int} | null | string)> | mixed)>` 
 Regex matches, if a filter multiple match regex is present
 * `$senderId`: `int` ID of the sender of the story

@@ -83,6 +83,7 @@ Main API wrapper for MadelineProto.
 * `$ephemeral`: `\danog\MadelineProto\Namespace\Ephemeral` 
 * `$toncenter`: `\danog\MadelineProto\Namespace\Toncenter` 
 * `$wallet`: `\danog\MadelineProto\Namespace\Wallet` 
+* `$feed`: `\danog\MadelineProto\Namespace\Feed` 
 
 ## Method list:
 * [`__construct(string $session, \danog\MadelineProto\SettingsAbstract $settings = NULL)`](#__construct)
@@ -160,9 +161,9 @@ Main API wrapper for MadelineProto.
 * [`getConferenceCallBySlug(string $slug): ?\danog\MadelineProto\EventHandler\Calls\ConferenceCall`](#getConferenceCallBySlug)
 * [`getConfig(array $config = []): array`](#getConfig)
 * [`getDNSClient(): \Amp\Dns\DnsResolver`](#getDNSClient)
-* [`getDhConfig(?\Amp\Cancellation $cancellation = NULL): array`](#getDhConfig)
+* [`getDhConfig(?\Amp\Cancellation $cancellation = NULL): array{p: BigInteger, g: BigInteger, version: int, 3: ...}`](#getDhConfig)
 * [`getDialogIds(): list<int>`](#getDialogIds)
-* [`getDownloadInfo(mixed $messageMedia): array{ext: string, name: string, mime: string, size: int, InputFileLocation: array, key_fingerprint?: string, key?: string, iv?: string, thumb_size?: string}`](#getDownloadInfo)
+* [`getDownloadInfo(mixed $messageMedia): array{ext: string, name: string, mime: string, size?: int, InputFileLocation: array, key_fingerprint?: string, key?: string, iv?: string, thumb_size?: string, data?: string, MessageMedia?: array}`](#getDownloadInfo)
 * [`getDownloadLink(\danog\MadelineProto\EventHandler\Message|\danog\MadelineProto\EventHandler\Media|array|string $media, ?string $scriptUrl = NULL, ?int $size = NULL, ?string $name = NULL, ?string $mime = NULL): string`](#getDownloadLink)
 * [`getEventHandler((class-string<T>|null) $class = NULL): (T|\danog\MadelineProto\Ipc\EventHandlerProxy|\__PHP_Incomplete_Class|null)`](#getEventHandler)
 * [`getExtensionFromLocation(mixed $location, string $default): string`](#getExtensionFromLocation)
@@ -330,8 +331,8 @@ Main API wrapper for MadelineProto.
 * [`stringToStream(string $str): \Amp\ByteStream\ReadableBuffer`](#stringToStream)
 * [`subscribeToUpdates(mixed $channel): bool`](#subscribeToUpdates)
 * [`tdToMTProto(array $params): array`](#tdToMTProto)
-* [`tdToTdcli(mixed $params): array`](#tdToTdcli)
-* [`tdcliToTd(mixed $params, array $key = NULL): mixed`](#tdcliToTd)
+* [`tdToTdcli(mixed $params): ($params is array ? array : (scalar | null))`](#tdToTdcli)
+* [`tdcliToTd(mixed $params, array $key = NULL): ($params is array ? array : (scalar | null))`](#tdcliToTd)
 * [`testFibers(int $fiberCount = 100000): array{maxFibers: int, realMemoryMb: int, maps: ?int, maxMaps: ?int}`](#testFibers)
 * [`toCamelCase(string $input): string`](#toCamelCase)
 * [`toSnakeCase(string $input): string`](#toSnakeCase)
@@ -343,11 +344,11 @@ Main API wrapper for MadelineProto.
 * [`unsetEventHandler(): void`](#unsetEventHandler)
 * [`update2fa(array{password?: string, new_password?: string, email?: string, hint?: string} $params): void`](#update2fa)
 * [`updateSettings(\danog\MadelineProto\SettingsAbstract $settings): void`](#updateSettings)
-* [`upload((\danog\MadelineProto\FileCallbackInterface|\danog\MadelineProto\LocalFile|\danog\MadelineProto\RemoteUrl|\danog\MadelineProto\BotApiFileId|\Amp\ByteStream\ReadableStream|string|array|resource) $file, string $fileName = '', callable $cb = NULL, boolean $encrypted = false, ?\Amp\Cancellation $cancellation = NULL): array`](#upload)
+* [`upload((\danog\MadelineProto\FileCallbackInterface|\danog\MadelineProto\LocalFile|\danog\MadelineProto\RemoteUrl|\danog\MadelineProto\BotApiFileId|\Amp\ByteStream\ReadableStream|array|resource) $file, string $fileName = '', callable $cb = NULL, boolean $encrypted = false, ?\Amp\Cancellation $cancellation = NULL): array`](#upload)
 * [`uploadAudio((\danog\MadelineProto\EventHandler\Message|\danog\MadelineProto\EventHandler\Media|\danog\MadelineProto\LocalFile|\danog\MadelineProto\RemoteUrl|\danog\MadelineProto\BotApiFileId|\Amp\ByteStream\ReadableStream) $file, (\danog\MadelineProto\EventHandler\Message|\danog\MadelineProto\EventHandler\Media|\danog\MadelineProto\LocalFile|\danog\MadelineProto\RemoteUrl|\danog\MadelineProto\BotApiFileId|\Amp\ByteStream\ReadableStream|null) $thumb = NULL, (integer|string|null) $peer = NULL, string $caption = '', \danog\MadelineProto\ParseMode $parseMode = \danog\MadelineProto\ParseMode::TEXT, ?callable $callback = NULL, ?string $fileName = NULL, ?string $mimeType = NULL, (integer|null) $duration = NULL, (string|null) $title = NULL, (string|null) $performer = NULL, (integer|null) $replyToMsgId = NULL, (integer|null) $topMsgId = NULL, (array|null) $replyMarkup = NULL, (integer|string|null) $sendAs = NULL, (integer|null) $scheduleDate = NULL, boolean $silent = false, boolean $noForwards = false, boolean $background = false, boolean $clearDraft = false, boolean $forceResend = false, ?\Amp\Cancellation $cancellation = NULL): \danog\MadelineProto\EventHandler\Media`](#uploadAudio)
 * [`uploadDocument((\danog\MadelineProto\EventHandler\Message|\danog\MadelineProto\EventHandler\Media|\danog\MadelineProto\LocalFile|\danog\MadelineProto\RemoteUrl|\danog\MadelineProto\BotApiFileId|\Amp\ByteStream\ReadableStream) $file, (\danog\MadelineProto\EventHandler\Message|\danog\MadelineProto\EventHandler\Media|\danog\MadelineProto\LocalFile|\danog\MadelineProto\RemoteUrl|\danog\MadelineProto\BotApiFileId|\Amp\ByteStream\ReadableStream|null) $thumb = NULL, (integer|string|null) $peer = NULL, string $caption = '', \danog\MadelineProto\ParseMode $parseMode = \danog\MadelineProto\ParseMode::TEXT, ?callable $callback = NULL, ?string $fileName = NULL, ?string $mimeType = NULL, bool $spoiler = false, (integer|null) $replyToMsgId = NULL, (integer|null) $topMsgId = NULL, (array|null) $replyMarkup = NULL, (integer|null) $sendAs = NULL, (integer|null) $scheduleDate = NULL, boolean $silent = false, bool $noForwards = false, boolean $background = false, boolean $clearDraft = false, boolean $updateStickersetsOrder = false, boolean $forceResend = false, \Amp\Cancellation $cancellation = NULL): \danog\MadelineProto\EventHandler\Media`](#uploadDocument)
 * [`uploadDocumentPhoto((\danog\MadelineProto\EventHandler\Message|\danog\MadelineProto\EventHandler\Media|\danog\MadelineProto\LocalFile|\danog\MadelineProto\RemoteUrl|\danog\MadelineProto\BotApiFileId|\Amp\ByteStream\ReadableStream) $file, (integer|string|null) $peer = NULL, string $caption = '', \danog\MadelineProto\ParseMode $parseMode = \danog\MadelineProto\ParseMode::TEXT, ?callable $callback = NULL, ?string $fileName = NULL, bool $spoiler = false, (integer|null) $replyToMsgId = NULL, (integer|null) $topMsgId = NULL, (array|null) $replyMarkup = NULL, (integer|null) $sendAs = NULL, (integer|null) $scheduleDate = NULL, boolean $silent = false, bool $noForwards = false, boolean $background = false, boolean $clearDraft = false, boolean $updateStickersetsOrder = false, boolean $forceResend = false, \Amp\Cancellation $cancellation = NULL): \danog\MadelineProto\EventHandler\Media`](#uploadDocumentPhoto)
-* [`uploadEncrypted((\danog\MadelineProto\FileCallbackInterface|\danog\MadelineProto\LocalFile|\danog\MadelineProto\RemoteUrl|\danog\MadelineProto\BotApiFileId|string|array|resource) $file, string $fileName = '', callable $cb = NULL, ?\Amp\Cancellation $cancellation = NULL): array`](#uploadEncrypted)
+* [`uploadEncrypted((\danog\MadelineProto\FileCallbackInterface|\danog\MadelineProto\LocalFile|\danog\MadelineProto\RemoteUrl|\danog\MadelineProto\BotApiFileId|\Amp\ByteStream\ReadableStream|array|resource) $file, string $fileName = '', callable $cb = NULL, ?\Amp\Cancellation $cancellation = NULL): array`](#uploadEncrypted)
 * [`uploadFromCallable(callable(int, int, ?Cancellation): strin) $callable, integer $size = 0, ?string $mime = NULL, string $fileName = '', callable(float, float, float): voi) $cb = NULL, boolean $seekable = true, boolean $encrypted = false, ?\Amp\Cancellation $cancellation = NULL): array`](#uploadFromCallable)
 * [`uploadFromStream(mixed $stream, integer $size = 0, string $mime = NULL, string $fileName = '', callable $cb = NULL, boolean $encrypted = false, ?\Amp\Cancellation $cancellation = NULL): array`](#uploadFromStream)
 * [`uploadFromTgfile(mixed $media, callable $cb = NULL, boolean $encrypted = false, ?\Amp\Cancellation $cancellation = NULL): array`](#uploadFromTgfile)
@@ -1496,7 +1497,7 @@ Get async DNS client.
 
 
 
-### <a name="getDhConfig"></a> `getDhConfig(?\Amp\Cancellation $cancellation = NULL): array`
+### <a name="getDhConfig"></a> `getDhConfig(?\Amp\Cancellation $cancellation = NULL): array{p: BigInteger, g: BigInteger, version: int, 3: ...}`
 
 Get diffie-hellman configuration.
 
@@ -1508,6 +1509,8 @@ Parameters:
 
 #### See also: 
 * `\Amp\Cancellation`
+* `BigInteger`
+* `...`
 
 
 
@@ -1518,7 +1521,7 @@ Get dialog IDs.
 
 
 
-### <a name="getDownloadInfo"></a> `getDownloadInfo(mixed $messageMedia): array{ext: string, name: string, mime: string, size: int, InputFileLocation: array, key_fingerprint?: string, key?: string, iv?: string, thumb_size?: string}`
+### <a name="getDownloadInfo"></a> `getDownloadInfo(mixed $messageMedia): array{ext: string, name: string, mime: string, size?: int, InputFileLocation: array, key_fingerprint?: string, key?: string, iv?: string, thumb_size?: string, data?: string, MessageMedia?: array}`
 
 Get download info of file
 Returns an array with the following structure:.  
@@ -1526,7 +1529,7 @@ Returns an array with the following structure:.
 `$info['ext']` - The file extension  
 `$info['name']` - The file name, without the extension  
 `$info['mime']` - The file mime type  
-`$info['size']` - The file size  
+`$info['size']` - The file size, if known  
 
 
 Parameters:
@@ -4193,7 +4196,7 @@ Parameters:
 
 
 
-### <a name="tdToTdcli"></a> `tdToTdcli(mixed $params): array`
+### <a name="tdToTdcli"></a> `tdToTdcli(mixed $params): ($params is array ? array : (scalar | null))`
 
 Convert TD parameters to tdcli.
 
@@ -4204,7 +4207,7 @@ Parameters:
 
 
 
-### <a name="tdcliToTd"></a> `tdcliToTd(mixed $params, array $key = NULL): mixed`
+### <a name="tdcliToTd"></a> `tdcliToTd(mixed $params, array $key = NULL): ($params is array ? array : (scalar | null))`
 
 Convert tdcli parameters to tdcli.
 
@@ -4341,14 +4344,14 @@ Parameters:
 
 
 
-### <a name="upload"></a> `upload((\danog\MadelineProto\FileCallbackInterface|\danog\MadelineProto\LocalFile|\danog\MadelineProto\RemoteUrl|\danog\MadelineProto\BotApiFileId|\Amp\ByteStream\ReadableStream|string|array|resource) $file, string $fileName = '', callable $cb = NULL, boolean $encrypted = false, ?\Amp\Cancellation $cancellation = NULL): array`
+### <a name="upload"></a> `upload((\danog\MadelineProto\FileCallbackInterface|\danog\MadelineProto\LocalFile|\danog\MadelineProto\RemoteUrl|\danog\MadelineProto\BotApiFileId|\Amp\ByteStream\ReadableStream|array|resource) $file, string $fileName = '', callable $cb = NULL, boolean $encrypted = false, ?\Amp\Cancellation $cancellation = NULL): array`
 
 Upload file.
 
 
 Parameters:
 
-* `$file`: `(\danog\MadelineProto\FileCallbackInterface|\danog\MadelineProto\LocalFile|\danog\MadelineProto\RemoteUrl|\danog\MadelineProto\BotApiFileId|\Amp\ByteStream\ReadableStream|string|array|resource)` File, URL or Telegram file to upload  
+* `$file`: `(\danog\MadelineProto\FileCallbackInterface|\danog\MadelineProto\LocalFile|\danog\MadelineProto\RemoteUrl|\danog\MadelineProto\BotApiFileId|\Amp\ByteStream\ReadableStream|array|resource)` File, URL or Telegram file to upload  
 * `$fileName`: `string` File name  
 * `$cb`: `callable` Callback  
 * `$encrypted`: `boolean` Whether to encrypt file for secret chats  
@@ -4503,14 +4506,14 @@ Parameters:
 
 
 
-### <a name="uploadEncrypted"></a> `uploadEncrypted((\danog\MadelineProto\FileCallbackInterface|\danog\MadelineProto\LocalFile|\danog\MadelineProto\RemoteUrl|\danog\MadelineProto\BotApiFileId|string|array|resource) $file, string $fileName = '', callable $cb = NULL, ?\Amp\Cancellation $cancellation = NULL): array`
+### <a name="uploadEncrypted"></a> `uploadEncrypted((\danog\MadelineProto\FileCallbackInterface|\danog\MadelineProto\LocalFile|\danog\MadelineProto\RemoteUrl|\danog\MadelineProto\BotApiFileId|\Amp\ByteStream\ReadableStream|array|resource) $file, string $fileName = '', callable $cb = NULL, ?\Amp\Cancellation $cancellation = NULL): array`
 
 Upload file to secret chat.
 
 
 Parameters:
 
-* `$file`: `(\danog\MadelineProto\FileCallbackInterface|\danog\MadelineProto\LocalFile|\danog\MadelineProto\RemoteUrl|\danog\MadelineProto\BotApiFileId|string|array|resource)` File, URL or Telegram file to upload  
+* `$file`: `(\danog\MadelineProto\FileCallbackInterface|\danog\MadelineProto\LocalFile|\danog\MadelineProto\RemoteUrl|\danog\MadelineProto\BotApiFileId|\Amp\ByteStream\ReadableStream|array|resource)` File, URL or Telegram file to upload  
 * `$fileName`: `string` File name  
 * `$cb`: `callable` Callback  
 * `$cancellation`: `?\Amp\Cancellation`   
@@ -4523,6 +4526,7 @@ Return value: InputFile constructor
 * [`\danog\MadelineProto\LocalFile`: Indicates a local file to upload.](../../danog/MadelineProto/LocalFile.html)
 * [`\danog\MadelineProto\RemoteUrl`: Indicates a remote URL to upload.](../../danog/MadelineProto/RemoteUrl.html)
 * [`\danog\MadelineProto\BotApiFileId`: Indicates a bot API file ID to upload using sendDocument, sendPhoto etc...](../../danog/MadelineProto/BotApiFileId.html)
+* `\Amp\ByteStream\ReadableStream`
 * `resource`
 * `\Amp\Cancellation`
 

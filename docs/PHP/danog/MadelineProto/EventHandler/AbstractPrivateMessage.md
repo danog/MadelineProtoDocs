@@ -22,8 +22,8 @@ Represents a private or secret chat message.
 * `$commandType`: `?danog\MadelineProto\EventHandler\CommandType` Bot command type (if present)
 * `$commandArgs`: `list<string>` Bot command arguments (if present)
 * `$protected`: `bool` Whether this message is protected
-* `$matches`: `list<string>` 
-Regex matches, if a filter regex is present
+* `$matches`: `array<array-key, (string | null | list{(string | null), int})>` 
+Regex matches, if a filter regex is present (by group number and name; with the flags of the filter, null for an unmatched group, or the match and its offset)
 * `$matchesAll`: `array<array-key, (array<array-key, (list{string, int} | null | string)> | mixed)>` 
 Regex matches, if a filter multiple match regex is present
 * `$media`: `(danog\MadelineProto\EventHandler\Media\Audio | danog\MadelineProto\EventHandler\Media\Document | danog\MadelineProto\EventHandler\Media\DocumentPhoto | danog\MadelineProto\EventHandler\Media\Gif | danog\MadelineProto\EventHandler\Media\MaskSticker | danog\MadelineProto\EventHandler\Media\Photo | danog\MadelineProto\EventHandler\Media\RoundVideo | danog\MadelineProto\EventHandler\Media\Sticker | danog\MadelineProto\EventHandler\Media\Video | danog\MadelineProto\EventHandler\Media\Voice | null)` Attached media.
@@ -35,7 +35,7 @@ Used to signify non-content related updates such as reactions.
 * `$keyboard`: `(danog\MadelineProto\EventHandler\Keyboard\InlineKeyboard | danog\MadelineProto\EventHandler\Keyboard\ReplyKeyboard | null)` Inline or reply keyboard.
 * `$imported`: `bool` Whether this message was [imported from a foreign chat service](https://core.telegram.org/api/import)
 * `$psaType`: `?string` For Public Service Announcement messages, the PSA type
-* `$nextSent`: `?self` 
+* `$nextSent`: `?danog\MadelineProto\EventHandler\Message` 
 * `$views`: `?int` View counter for messages from channels or forwarded from channels
 * `$forwards`: `?int` Forward counter for messages from channels or forwarded from channels
 * `$signature`: `?string` Author of the post, if signatures are enabled for messages from channels or forwarded from channels
@@ -87,6 +87,7 @@ All messages associated to the same album will have an identical grouped ID.
 * [`replyOrEdit(string $message, \danog\MadelineProto\ParseMode $parseMode = \danog\MadelineProto\ParseMode::TEXT, (array|null) $replyMarkup = NULL, (int|null) $scheduleDate = NULL, bool $noWebpage = false): \danog\MadelineProto\EventHandler\Message`](#replyOrEdit)
 * [`replyOrEditRich((string|array|\danog\MadelineProto\EventHandler\Message\RichMessage) $message, \danog\MadelineProto\RichParseMode $parseMode = \danog\MadelineProto\RichParseMode::TEXT, (array|null) $replyMarkup = NULL, (int|null) $scheduleDate = NULL, array $media = [], boolean $rtl = false, boolean $noAutolink = false): \danog\MadelineProto\EventHandler\Message`](#replyOrEditRich)
 * [`forward((integer|string) $peer, list<int> $id = [], bool $dropAuthor = false, bool $dropCaption = false, int $topicId = 1, boolean $silent = false, boolean $noForwards = false, boolean $background = false, boolean $score = false, (integer|null) $scheduleDate = NULL, (integer|string|null) $sendAs = NULL): non-empty-list<\danog\MadelineProto\EventHandler\Message>`](#forward)
+* [`getHTML(bool $allowTelegramTags = false): string`](#getHTML)
 * [`isReply(): bool`](#isReply)
 * [`getReply(class-string<T> $class = 'danog\\MadelineProto\\EventHandler\\AbstractMessage'): ?T`](#getReply)
 * [`delete(boolean $revoke = true): void`](#delete)
@@ -110,7 +111,6 @@ All messages associated to the same album will have an identical grouped ID.
 * [`disableTTL(): \danog\MadelineProto\EventHandler\Message\Service\DialogSetTTL`](#disableTTL)
 * [`enableAutoTranslate(): bool`](#enableAutoTranslate)
 * [`disableAutoTranslate(): bool`](#disableAutoTranslate)
-* [`getHTML(bool $allowTelegramTags = false): string`](#getHTML)
 
 ## Methods:
 ### <a name="screenShot"></a> `screenShot(): \danog\MadelineProto\EventHandler\Message\Service\DialogScreenshotTaken`
@@ -417,6 +417,17 @@ Parameters:
 #### See also: 
 * `non-empty-list`
 
+
+
+
+### <a name="getHTML"></a> `getHTML(bool $allowTelegramTags = false): string`
+
+Get an HTML version of the message.
+
+
+Parameters:
+
+* `$allowTelegramTags`: `bool` Whether to allow telegram-specific tags like tg-spoiler, tg-emoji, mention links and so on...  
 
 
 
@@ -967,17 +978,6 @@ Show the [real-time chat translation popup](https://core.telegram.org/api/transl
 ### <a name="disableAutoTranslate"></a> `disableAutoTranslate(): bool`
 
 Hide the [real-time chat translation popup](https://core.telegram.org/api/translation) for a certain chat.
-
-
-
-### <a name="getHTML"></a> `getHTML(bool $allowTelegramTags = false): string`
-
-Get an HTML version of the message.
-
-
-Parameters:
-
-* `$allowTelegramTags`: `bool` Whether to allow telegram-specific tags like tg-spoiler, tg-emoji, mention links and so on...  
 
 
 

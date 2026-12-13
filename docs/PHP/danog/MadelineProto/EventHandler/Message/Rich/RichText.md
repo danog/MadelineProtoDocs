@@ -19,20 +19,20 @@ Like a message, it has a plain text version (getText()) with entities (getEntiti
 
 
 ## Method list:
-* [`from(self|string $text): self`](#from)
+* [`from(\danog\MadelineProto\EventHandler\Message\Rich\RichText|string $text): \danog\MadelineProto\EventHandler\Message\Rich\RichText`](#from)
 * [`getText(): string`](#getText)
 * [`getEntities(): list<\danog\MadelineProto\EventHandler\Message\Entities\MessageEntity>`](#getEntities)
 * [`getHTML(bool $allowTelegramTags = false): string`](#getHTML)
 
 ## Methods:
-### <a name="from"></a> `from(self|string $text): self`
+### <a name="from"></a> `from(\danog\MadelineProto\EventHandler\Message\Rich\RichText|string $text): \danog\MadelineProto\EventHandler\Message\Rich\RichText`
 
 Get a rich text from a rich text or a plain string.
 
 
 Parameters:
 
-* `$text`: `self|string`   
+* `$text`: `\danog\MadelineProto\EventHandler\Message\Rich\RichText|string`   
 
 
 

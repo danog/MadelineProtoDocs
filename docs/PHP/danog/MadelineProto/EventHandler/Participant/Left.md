@@ -19,17 +19,22 @@ A participant that left the channel/supergroup.
 * `$peer`: `int` The peer that left
 
 ## Method list:
-* [`fromRawParticipant(array $rawParticipant): self`](#fromRawParticipant)
+* [`fromRawParticipant(array{_: string, 1: ...} $rawParticipant): \danog\MadelineProto\EventHandler\Participant`](#fromRawParticipant)
 
 ## Methods:
-### <a name="fromRawParticipant"></a> `fromRawParticipant(array $rawParticipant): self`
+### <a name="fromRawParticipant"></a> `fromRawParticipant(array{_: string, 1: ...} $rawParticipant): \danog\MadelineProto\EventHandler\Participant`
 
 
 
 
 Parameters:
 
-* `$rawParticipant`: `array`   
+* `$rawParticipant`: `array{_: string, 1: ...}` A ChannelParticipant  
+
+
+#### See also: 
+* `...`
+
 
 
 

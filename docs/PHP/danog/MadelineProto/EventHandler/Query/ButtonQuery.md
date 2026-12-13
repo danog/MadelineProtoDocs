@@ -17,7 +17,7 @@ Represents a query sent by the user by clicking on a button.
 
 ## Properties
 * `$data`: `string` Data associated with the callback button. Be aware that a bad client can send arbitrary data in this field.
-* `$matches`: `list<string>` Regex matches, if a filter regex is present.
+* `$matches`: `array<array-key, (string | null | list{(string | null), int})>` Regex matches, if a filter regex is present (by group number and name; with the flags of the filter, null for an unmatched group, or the match and its offset).
 * `$matchesAll`: `array<array-key, (array<array-key, (list{string, int} | null | string)> | mixed)>` 
 Regex matches, if a filter multiple match regex is present
 * `$queryId`: `int` Query ID

@@ -22,8 +22,8 @@ to a directory of yours, and add it with {@see self::addDirectory()}.
 
 ## Method list:
 * [`getDirectories(): list<string>`](#getDirectories)
-* [`setDirectories(list<string> $directories): self`](#setDirectories)
-* [`addDirectory(string $directory): self`](#addDirectory)
+* [`setDirectories(list<string> $directories): \danog\MadelineProto\Settings\Templates`](#setDirectories)
+* [`addDirectory(string $directory): \danog\MadelineProto\Settings\Templates`](#addDirectory)
 
 ## Methods:
 ### <a name="getDirectories"></a> `getDirectories(): list<string>`
@@ -32,7 +32,7 @@ Get the template directories, searched in order before the builtin one.
 
 
 
-### <a name="setDirectories"></a> `setDirectories(list<string> $directories): self`
+### <a name="setDirectories"></a> `setDirectories(list<string> $directories): \danog\MadelineProto\Settings\Templates`
 
 Set the template directories, searched in order before the builtin one.
   
@@ -45,7 +45,7 @@ Parameters:
 
 
 
-### <a name="addDirectory"></a> `addDirectory(string $directory): self`
+### <a name="addDirectory"></a> `addDirectory(string $directory): \danog\MadelineProto\Settings\Templates`
 
 Add a template directory, searched before the ones that were already added and the builtin one.
   

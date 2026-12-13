@@ -23,17 +23,22 @@ Banned/kicked user.
 * `$bannedRights`: `danog\MadelineProto\EventHandler\Participant\Rights\Banned` Banned [rights](https://core.telegram.org/api/rights)
 
 ## Method list:
-* [`fromRawParticipant(array $rawParticipant): self`](#fromRawParticipant)
+* [`fromRawParticipant(array{_: string, 1: ...} $rawParticipant): \danog\MadelineProto\EventHandler\Participant`](#fromRawParticipant)
 
 ## Methods:
-### <a name="fromRawParticipant"></a> `fromRawParticipant(array $rawParticipant): self`
+### <a name="fromRawParticipant"></a> `fromRawParticipant(array{_: string, 1: ...} $rawParticipant): \danog\MadelineProto\EventHandler\Participant`
 
 
 
 
 Parameters:
 
-* `$rawParticipant`: `array`   
+* `$rawParticipant`: `array{_: string, 1: ...}` A ChannelParticipant  
+
+
+#### See also: 
+* `...`
+
 
 
 

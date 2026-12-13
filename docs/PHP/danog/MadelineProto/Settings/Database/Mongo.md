@@ -23,11 +23,11 @@ loop for every query, is refused.
 ## Method list:
 * [`getOrmSettings(): \danog\AsyncOrm\Settings`](#getOrmSettings)
 * [`getDatabase(): string`](#getDatabase)
-* [`setDatabase(string $database): self`](#setDatabase)
+* [`setDatabase(string $database): \danog\MadelineProto\Settings\Database\Mongo`](#setDatabase)
 * [`getUri(): string`](#getUri)
 * [`setUri(string $uri): static`](#setUri)
 * [`getUsername(): string`](#getUsername)
-* [`setUsername(string $username): self`](#setUsername)
+* [`setUsername(string $username): \danog\MadelineProto\Settings\Database\Mongo`](#setUsername)
 * [`getEphemeralFilesystemPrefix(): ?string`](#getEphemeralFilesystemPrefix)
 * [`setEphemeralFilesystemPrefix(?string $ephemeralFilesystemPrefix): static`](#setEphemeralFilesystemPrefix)
 * [`getCacheTtl(): int`](#getCacheTtl)
@@ -65,7 +65,7 @@ Get database name.
 
 
 
-### <a name="setDatabase"></a> `setDatabase(string $database): self`
+### <a name="setDatabase"></a> `setDatabase(string $database): \danog\MadelineProto\Settings\Database\Mongo`
 
 Set database name.
 
@@ -99,7 +99,7 @@ Get username.
 
 
 
-### <a name="setUsername"></a> `setUsername(string $username): self`
+### <a name="setUsername"></a> `setUsername(string $username): \danog\MadelineProto\Settings\Database\Mongo`
 
 Set username, if not in the URI.
 
