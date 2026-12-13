@@ -22,11 +22,11 @@ no database server is needed, and lookups are much faster than with a server.
 ## Method list:
 * [`getOrmSettings(): \danog\AsyncOrm\Settings`](#getOrmSettings)
 * [`getPath(): string`](#getPath)
-* [`setPath(string $path): self`](#setPath)
+* [`setPath(string $path): \danog\MadelineProto\Settings\Database\Sqlite`](#setPath)
 * [`getCacheTtl(): int`](#getCacheTtl)
-* [`setCacheTtl((int|string) $cacheTtl): self`](#setCacheTtl)
+* [`setCacheTtl((int|string) $cacheTtl): \danog\MadelineProto\Settings\Database\Sqlite`](#setCacheTtl)
 * [`getSerializer(): ?\danog\MadelineProto\Settings\Database\SerializerType`](#getSerializer)
-* [`setSerializer(?\danog\MadelineProto\Settings\Database\SerializerType $serializer): self`](#setSerializer)
+* [`setSerializer(?\danog\MadelineProto\Settings\Database\SerializerType $serializer): \danog\MadelineProto\Settings\Database\Sqlite`](#setSerializer)
 * [`getEnableFileReferenceDb(): bool`](#getEnableFileReferenceDb)
 * [`setEnableFileReferenceDb(bool $enableFileReferenceDb): static`](#setEnableFileReferenceDb)
 * [`getEnableMinDb(): bool`](#getEnableMinDb)
@@ -56,7 +56,7 @@ Get the absolute path of the database file.
 
 
 
-### <a name="setPath"></a> `setPath(string $path): self`
+### <a name="setPath"></a> `setPath(string $path): \danog\MadelineProto\Settings\Database\Sqlite`
 
 Set the absolute path of the database file (created if it doesn't exist).
 
@@ -73,7 +73,7 @@ Get for how long to keep records in memory after last read, for cached backends.
 
 
 
-### <a name="setCacheTtl"></a> `setCacheTtl((int|string) $cacheTtl): self`
+### <a name="setCacheTtl"></a> `setCacheTtl((int|string) $cacheTtl): \danog\MadelineProto\Settings\Database\Sqlite`
 
 Set for how long to keep records in memory after last read, for cached backends.
   
@@ -97,7 +97,7 @@ Get the serializer to use by default.
 
 
 
-### <a name="setSerializer"></a> `setSerializer(?\danog\MadelineProto\Settings\Database\SerializerType $serializer): self`
+### <a name="setSerializer"></a> `setSerializer(?\danog\MadelineProto\Settings\Database\SerializerType $serializer): \danog\MadelineProto\Settings\Database\Sqlite`
 
 Set the serializer to use by default.
 

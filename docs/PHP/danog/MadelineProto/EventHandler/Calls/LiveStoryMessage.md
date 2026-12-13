@@ -32,8 +32,8 @@ donation ({@see self::$paidStars}); a donation with an empty text is a standalon
 * `$command`: `?string` Bot command (if present)
 * `$commandType`: `?danog\MadelineProto\EventHandler\CommandType` Bot command type (if present)
 * `$commandArgs`: `list<string>` Bot command arguments (if present)
-* `$matches`: `list<string>` 
-Regex matches, if a filter regex is present
+* `$matches`: `array<array-key, (string | null | list{(string | null), int})>` 
+Regex matches, if a filter regex is present (by group number and name; with the flags of the filter, null for an unmatched group, or the match and its offset)
 * `$matchesAll`: `array<array-key, (array<array-key, (list{string, int} | null | string)> | mixed)>` 
 Regex matches, if a filter multiple match regex is present
 

@@ -16,36 +16,22 @@ Represents a query sent by the user by clicking on a button in an inline message
 
 
 ## Properties
+* `$inlineMessageId`: `string` Inline message ID
 * `$data`: `string` Data associated with the callback button. Be aware that a bad client can send arbitrary data in this field.
-* `$matches`: `list<string>` Regex matches, if a filter regex is present.
+* `$matches`: `array<array-key, (string | null | list{(string | null), int})>` Regex matches, if a filter regex is present (by group number and name; with the flags of the filter, null for an unmatched group, or the match and its offset).
 * `$matchesAll`: `array<array-key, (array<array-key, (list{string, int} | null | string)> | mixed)>` 
 Regex matches, if a filter multiple match regex is present
 * `$queryId`: `int` Query ID
 * `$userId`: `int` ID of the user that pressed the button
 * `$chatInstance`: `int` Global identifier, uniquely corresponding to the chat to which the message with the callback button was sent. Useful for high scores in games.
-* `$inlineMessageId`: `string` Inline message ID
 
 ## Method list:
-* [`answer(?string $message = NULL, bool $alert = false, (string|null) $url = NULL, int $cacheTime = 300): bool`](#answer)
 * [`editText(string $message, (array|null) $replyMarkup = NULL, ParseMode $parseMode = \danog\MadelineProto\ParseMode::TEXT, bool $noWebpage = false): void`](#editText)
 * [`editRich((string|array|RichMessage) $message, (array|null) $replyMarkup = NULL, RichParseMode $parseMode = \danog\MadelineProto\RichParseMode::TEXT, array $media = [], boolean $rtl = false, boolean $noAutolink = false): void`](#editRich)
 * [`editReplyMarkup(array $replyMarkup): void`](#editReplyMarkup)
+* [`answer(?string $message = NULL, bool $alert = false, (string|null) $url = NULL, int $cacheTime = 300): bool`](#answer)
 
 ## Methods:
-### <a name="answer"></a> `answer(?string $message = NULL, bool $alert = false, (string|null) $url = NULL, int $cacheTime = 300): bool`
-
-
-
-
-Parameters:
-
-* `$message`: `?string` Popup to show  
-* `$alert`: `bool` Whether to show the message as a popup instead of a toast notification  
-* `$url`: `(string|null)` URL to open  
-* `$cacheTime`: `int` Cache validity (default set to 5 min based on telegram official docs ...)  
-
-
-
 ### <a name="editText"></a> `editText(string $message, (array|null) $replyMarkup = NULL, ParseMode $parseMode = \danog\MadelineProto\ParseMode::TEXT, bool $noWebpage = false): void`
 
 Edit message text.
@@ -97,6 +83,20 @@ Edit message keyboard.
 Parameters:
 
 * `$replyMarkup`: `array` Reply markup for inline keyboards  
+
+
+
+### <a name="answer"></a> `answer(?string $message = NULL, bool $alert = false, (string|null) $url = NULL, int $cacheTime = 300): bool`
+
+
+
+
+Parameters:
+
+* `$message`: `?string` Popup to show  
+* `$alert`: `bool` Whether to show the message as a popup instead of a toast notification  
+* `$url`: `(string|null)` URL to open  
+* `$cacheTime`: `int` Cache validity (default set to 5 min based on telegram official docs ...)  
 
 
 

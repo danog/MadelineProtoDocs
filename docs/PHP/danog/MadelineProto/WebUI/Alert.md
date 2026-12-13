@@ -23,10 +23,10 @@ A message shown on a page.
 
 ## Method list:
 * [`__construct(\danog\MadelineProto\WebUI\AlertLevel $level, (string|\danog\MadelineProto\WebUI\SafeHtml) $message, (string|\danog\MadelineProto\WebUI\SafeHtml|null) $title = NULL, (string|\danog\MadelineProto\WebUI\SafeHtml|null) $code = NULL)`](#__construct)
-* [`info(\danog\MadelineProto\WebUI\SafeHtml|string $message, \danog\MadelineProto\WebUI\SafeHtml|string|null $title = NULL): self`](#info)
-* [`success(\danog\MadelineProto\WebUI\SafeHtml|string $message, \danog\MadelineProto\WebUI\SafeHtml|string|null $title = NULL): self`](#success)
-* [`warning(\danog\MadelineProto\WebUI\SafeHtml|string $message, \danog\MadelineProto\WebUI\SafeHtml|string|null $title = NULL): self`](#warning)
-* [`error(\danog\MadelineProto\WebUI\SafeHtml|string $message, \danog\MadelineProto\WebUI\SafeHtml|string|null $title = NULL): self`](#error)
+* [`info(\danog\MadelineProto\WebUI\SafeHtml|string $message, \danog\MadelineProto\WebUI\SafeHtml|string|null $title = NULL): \danog\MadelineProto\WebUI\Alert`](#info)
+* [`success(\danog\MadelineProto\WebUI\SafeHtml|string $message, \danog\MadelineProto\WebUI\SafeHtml|string|null $title = NULL): \danog\MadelineProto\WebUI\Alert`](#success)
+* [`warning(\danog\MadelineProto\WebUI\SafeHtml|string $message, \danog\MadelineProto\WebUI\SafeHtml|string|null $title = NULL): \danog\MadelineProto\WebUI\Alert`](#warning)
+* [`error(\danog\MadelineProto\WebUI\SafeHtml|string $message, \danog\MadelineProto\WebUI\SafeHtml|string|null $title = NULL): \danog\MadelineProto\WebUI\Alert`](#error)
 * [`jsonSerialize(): array`](#jsonSerialize)
 * [`toText(): string`](#toText)
 
@@ -51,7 +51,7 @@ Parameters:
 
 
 
-### <a name="info"></a> `info(\danog\MadelineProto\WebUI\SafeHtml|string $message, \danog\MadelineProto\WebUI\SafeHtml|string|null $title = NULL): self`
+### <a name="info"></a> `info(\danog\MadelineProto\WebUI\SafeHtml|string $message, \danog\MadelineProto\WebUI\SafeHtml|string|null $title = NULL): \danog\MadelineProto\WebUI\Alert`
 
 
 
@@ -68,7 +68,7 @@ Parameters:
 
 
 
-### <a name="success"></a> `success(\danog\MadelineProto\WebUI\SafeHtml|string $message, \danog\MadelineProto\WebUI\SafeHtml|string|null $title = NULL): self`
+### <a name="success"></a> `success(\danog\MadelineProto\WebUI\SafeHtml|string $message, \danog\MadelineProto\WebUI\SafeHtml|string|null $title = NULL): \danog\MadelineProto\WebUI\Alert`
 
 
 
@@ -85,7 +85,7 @@ Parameters:
 
 
 
-### <a name="warning"></a> `warning(\danog\MadelineProto\WebUI\SafeHtml|string $message, \danog\MadelineProto\WebUI\SafeHtml|string|null $title = NULL): self`
+### <a name="warning"></a> `warning(\danog\MadelineProto\WebUI\SafeHtml|string $message, \danog\MadelineProto\WebUI\SafeHtml|string|null $title = NULL): \danog\MadelineProto\WebUI\Alert`
 
 
 
@@ -102,7 +102,7 @@ Parameters:
 
 
 
-### <a name="error"></a> `error(\danog\MadelineProto\WebUI\SafeHtml|string $message, \danog\MadelineProto\WebUI\SafeHtml|string|null $title = NULL): self`
+### <a name="error"></a> `error(\danog\MadelineProto\WebUI\SafeHtml|string $message, \danog\MadelineProto\WebUI\SafeHtml|string|null $title = NULL): \danog\MadelineProto\WebUI\Alert`
 
 
 

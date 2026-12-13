@@ -20,7 +20,7 @@ An anchor: a position in the rich message that anchor links point to.
 
 ## Method list:
 * [`__construct(string $name)`](#__construct)
-* [`from(self|string $text): self`](#from)
+* [`from(\danog\MadelineProto\EventHandler\Message\Rich\RichText|string $text): \danog\MadelineProto\EventHandler\Message\Rich\RichText`](#from)
 * [`getText(): string`](#getText)
 * [`getEntities(): list<\danog\MadelineProto\EventHandler\Message\Entities\MessageEntity>`](#getEntities)
 * [`getHTML(bool $allowTelegramTags = false): string`](#getHTML)
@@ -37,14 +37,14 @@ Parameters:
 
 
 
-### <a name="from"></a> `from(self|string $text): self`
+### <a name="from"></a> `from(\danog\MadelineProto\EventHandler\Message\Rich\RichText|string $text): \danog\MadelineProto\EventHandler\Message\Rich\RichText`
 
 Get a rich text from a rich text or a plain string.
 
 
 Parameters:
 
-* `$text`: `self|string`   
+* `$text`: `\danog\MadelineProto\EventHandler\Message\Rich\RichText|string`   
 
 
 

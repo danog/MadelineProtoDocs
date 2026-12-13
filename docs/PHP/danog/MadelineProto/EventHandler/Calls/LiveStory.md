@@ -47,10 +47,10 @@ recorded server-side, and does not support screen sharing.
 ## Method list:
 * [`exportInvite(bool $canSelfUnmute = false): string`](#exportInvite)
 * [`removeParticipant(string|int ...$participants): static`](#removeParticipant)
-* [`donate(int $stars): self`](#donate)
+* [`donate(int $stars): \danog\MadelineProto\EventHandler\Calls\LiveStory`](#donate)
 * [`getStars(): \danog\MadelineProto\EventHandler\Calls\GroupCallStars`](#getStars)
-* [`setDefaultSendAs(string|int $peer): self`](#setDefaultSendAs)
-* [`setPaidMessagesStars(?int $stars): self`](#setPaidMessagesStars)
+* [`setDefaultSendAs(string|int $peer): \danog\MadelineProto\EventHandler\Calls\LiveStory`](#setDefaultSendAs)
+* [`setPaidMessagesStars(?int $stars): \danog\MadelineProto\EventHandler\Calls\LiveStory`](#setPaidMessagesStars)
 * [`join(bool $muted = false): static`](#join)
 * [`leave(): static`](#leave)
 * [`discard(): static`](#discard)
@@ -115,7 +115,7 @@ Parameters:
 
 
 
-### <a name="donate"></a> `donate(int $stars): self`
+### <a name="donate"></a> `donate(int $stars): \danog\MadelineProto\EventHandler\Calls\LiveStory`
 
 donate Telegram Stars to the streamer, without a message.
 
@@ -137,7 +137,7 @@ the Telegram Stars donated so far and the top donors.
 
 
 
-### <a name="setDefaultSendAs"></a> `setDefaultSendAs(string|int $peer): self`
+### <a name="setDefaultSendAs"></a> `setDefaultSendAs(string|int $peer): \danog\MadelineProto\EventHandler\Calls\LiveStory`
 
 the peer we send in-call messages as by default.
 
@@ -148,7 +148,7 @@ Parameters:
 
 
 
-### <a name="setPaidMessagesStars"></a> `setPaidMessagesStars(?int $stars): self`
+### <a name="setPaidMessagesStars"></a> `setPaidMessagesStars(?int $stars): \danog\MadelineProto\EventHandler\Calls\LiveStory`
 
 the minimum Telegram Stars donation required to comment, or null to let
 everyone comment for free.  
