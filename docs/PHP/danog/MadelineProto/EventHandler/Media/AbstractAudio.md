@@ -39,7 +39,7 @@ which are downloaded from memory, without contacting Telegram.
 * [`getStream((callable(float, float, float): voi)|null) $cb = NULL, int $offset = 0, int $end = -1, ?\Amp\Cancellation $cancellation = NULL): \Amp\ByteStream\ReadableStream&danog\MadelineProto\ResumableStream`](#getStream)
 * [`downloadToDir(string $dir = NULL, (callable(float, float, float): voi)|null) $cb = NULL, ?\Amp\Cancellation $cancellation = NULL): string`](#downloadToDir)
 * [`downloadToFile(string $file, (callable(float, float, float): voi)|null) $cb = NULL, ?\Amp\Cancellation $cancellation = NULL): string`](#downloadToFile)
-* [`getDownloadInfo(): array{ext: string, name: string, mime: string, size: int, InputFileLocation: array, key_fingerprint?: string, key?: string, iv?: string}`](#getDownloadInfo)
+* [`getDownloadInfo(): array{ext: string, name: string, mime: string, size: int, InputFileLocation: array, key_fingerprint?: int, key?: string, iv?: string}`](#getDownloadInfo)
 
 ## Methods:
 ### <a name="getDownloadLink"></a> `getDownloadLink((string|null) $scriptUrl = NULL): string`
@@ -112,7 +112,7 @@ Parameters:
 
 
 
-### <a name="getDownloadInfo"></a> `getDownloadInfo(): array{ext: string, name: string, mime: string, size: int, InputFileLocation: array, key_fingerprint?: string, key?: string, iv?: string}`
+### <a name="getDownloadInfo"></a> `getDownloadInfo(): array{ext: string, name: string, mime: string, size: int, InputFileLocation: array, key_fingerprint?: int, key?: string, iv?: string}`
 
 
 
