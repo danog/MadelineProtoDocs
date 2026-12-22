@@ -24,19 +24,17 @@ redirect_from: /API_docs/types/auth_SentCode.html
 
 [$MadelineProto->auth->sendCode](/API_docs/methods/auth.sendCode.html)  
 
-[$MadelineProto->auth->resendCode](/API_docs/methods/auth.resendCode.html)  
-
-[$MadelineProto->auth->resetLoginEmail](/API_docs/methods/auth.resetLoginEmail.html)  
-
-[$MadelineProto->auth->checkPaidAuth](/API_docs/methods/auth.checkPaidAuth.html)  
-
 [$MadelineProto->account->sendChangePhoneCode](/API_docs/methods/account.sendChangePhoneCode.html)  
+
+[$MadelineProto->auth->resendCode](/API_docs/methods/auth.resendCode.html)  
 
 [$MadelineProto->account->sendConfirmPhoneCode](/API_docs/methods/account.sendConfirmPhoneCode.html)  
 
 [$MadelineProto->account->sendVerifyPhoneCode](/API_docs/methods/account.sendVerifyPhoneCode.html)  
 
-[$MadelineProto->account->requestSimBind](/API_docs/methods/account.requestSimBind.html)  
+[$MadelineProto->auth->resetLoginEmail](/API_docs/methods/auth.resetLoginEmail.html)  
+
+[$MadelineProto->auth->checkPaidAuth](/API_docs/methods/auth.checkPaidAuth.html)  
 
 
 

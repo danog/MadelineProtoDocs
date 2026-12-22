@@ -30,6 +30,8 @@ redirect_from: /API_docs/types/messages_Messages.html
 
 [$MadelineProto->messages->search](/API_docs/methods/messages.search.html)  
 
+[$MadelineProto->channels->getMessages](/API_docs/methods/channels.getMessages.html)  
+
 [$MadelineProto->messages->searchGlobal](/API_docs/methods/messages.searchGlobal.html)  
 
 [$MadelineProto->messages->getUnreadMentions](/API_docs/methods/messages.getUnreadMentions.html)  
@@ -50,15 +52,13 @@ redirect_from: /API_docs/types/messages_Messages.html
 
 [$MadelineProto->messages->getQuickReplyMessages](/API_docs/methods/messages.getQuickReplyMessages.html)  
 
+[$MadelineProto->channels->searchPosts](/API_docs/methods/channels.searchPosts.html)  
+
 [$MadelineProto->messages->getUnreadPollVotes](/API_docs/methods/messages.getUnreadPollVotes.html)  
 
 [$MadelineProto->messages->getPersonalChannelHistory](/API_docs/methods/messages.getPersonalChannelHistory.html)  
 
 [$MadelineProto->messages->getRichMessage](/API_docs/methods/messages.getRichMessage.html)  
-
-[$MadelineProto->channels->getMessages](/API_docs/methods/channels.getMessages.html)  
-
-[$MadelineProto->channels->searchPosts](/API_docs/methods/channels.searchPosts.html)  
 
 
 

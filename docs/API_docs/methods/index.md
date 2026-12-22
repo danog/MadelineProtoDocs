@@ -2006,17 +2006,11 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 
 * <a href="account.confirmBotConnection.html" name="account.confirmBotConnection">account.confirmBotConnection</a>
 
-* <a href="account.confirmSimBind.html" name="account.confirmSimBind">account.confirmSimBind</a>
-
-* <a href="account.confirmSimBindOutbound.html" name="account.confirmSimBindOutbound">account.confirmSimBindOutbound</a>
-
 * <a href="account.deletePasskey.html" name="account.deletePasskey">account.deletePasskey</a>
 
 * <a href="account.deleteWebBrowserSettingsExceptions.html" name="account.deleteWebBrowserSettingsExceptions">account.deleteWebBrowserSettingsExceptions</a>
 
 * <a href="account.getPasskeys.html" name="account.getPasskeys">account.getPasskeys</a>
-
-* <a href="account.getSimBindState.html" name="account.getSimBindState">account.getSimBindState</a>
 
 * <a href="account.getWebBrowserSettings.html" name="account.getWebBrowserSettings">account.getWebBrowserSettings</a>
 
@@ -2025,12 +2019,6 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 * <a href="account.registerPasskey.html" name="account.registerPasskey">account.registerPasskey</a>
 
 * <a href="account.reportSimBindDiagnostics.html" name="account.reportSimBindDiagnostics">account.reportSimBindDiagnostics</a>
-
-* <a href="account.reportSimState.html" name="account.reportSimState">account.reportSimState</a>
-
-* <a href="account.requestSimBind.html" name="account.requestSimBind">account.requestSimBind</a>
-
-* <a href="account.requestSimBindOutbound.html" name="account.requestSimBindOutbound">account.requestSimBindOutbound</a>
 
 * <a href="account.toggleWebBrowserSettingsException.html" name="account.toggleWebBrowserSettingsException">account.toggleWebBrowserSettingsException</a>
 

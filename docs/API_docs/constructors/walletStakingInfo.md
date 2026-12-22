@@ -20,6 +20,9 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 |available|[long](/API_docs/types/long.html) | Yes|
 |pending\_ton|[long](/API_docs/types/long.html) | Yes|
 |round\_closes\_at|[int](/API_docs/types/int.html) | Yes|
+|daily\_profit|[long](/API_docs/types/long.html) | Optional|
+|monthly\_profit|[long](/API_docs/types/long.html) | Optional|
+|earned\_total|[long](/API_docs/types/long.html) | Optional|
 
 
 
@@ -29,5 +32,5 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 ### Example:
 
 ```
-$walletStakingInfo = ['_' => 'walletStakingInfo', 'halted' => Bool, 'deposits_closed' => Bool, 'apr' => double, 'staked' => long, 'available' => long, 'pending_ton' => long, 'round_closes_at' => int];
+$walletStakingInfo = ['_' => 'walletStakingInfo', 'halted' => Bool, 'deposits_closed' => Bool, 'apr' => double, 'staked' => long, 'available' => long, 'pending_ton' => long, 'round_closes_at' => int, 'daily_profit' => long, 'monthly_profit' => long, 'earned_total' => long];
 ```  
