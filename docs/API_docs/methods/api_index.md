@@ -73,14 +73,6 @@ $MadelineProto->[account->confirmPhone](/API_docs/methods/account.confirmPhone.h
 
 ***
 <br><br>
-$MadelineProto->[account->confirmSimBind](/API_docs/methods/account.confirmSimBind.html)(\[phone_code_hash: $[string](/API_docs/types/string.html), phone_code: $[string](/API_docs/types/string.html), sim: $[InputSimInfo](/API_docs/types/InputSimInfo.html), \]) === [$Updates](/API_docs/types/Updates.html)<a name="account.confirmSimBind"></a>  
-
-***
-<br><br>
-$MadelineProto->[account->confirmSimBindOutbound](/API_docs/methods/account.confirmSimBindOutbound.html)(\[token: $[string](/API_docs/types/string.html), \]) === [$Updates](/API_docs/types/Updates.html)<a name="account.confirmSimBindOutbound"></a>  
-
-***
-<br><br>
 $MadelineProto->[account->createBusinessChatLink](/API_docs/methods/account.createBusinessChatLink.html)(\[link: $[InputBusinessChatLink](/API_docs/types/InputBusinessChatLink.html), \]) === [$BusinessChatLink](/API_docs/types/BusinessChatLink.html)<a name="account.createBusinessChatLink"></a>  
 
 ***
@@ -261,10 +253,6 @@ $MadelineProto->[account->getSecureValue](/API_docs/methods/account.getSecureVal
 
 ***
 <br><br>
-$MadelineProto->[account->getSimBindState](/API_docs/methods/account.getSimBindState.html)(\[\]) === [$Updates](/API_docs/types/Updates.html)<a name="account.getSimBindState"></a>  
-
-***
-<br><br>
 $MadelineProto->[account->getTheme](/API_docs/methods/account.getTheme.html)(\[format: $[string](/API_docs/types/string.html), theme: $[InputTheme](/API_docs/types/InputTheme.html), \]) === [$Theme](/API_docs/types/Theme.html)<a name="account.getTheme"></a>  
 
 ***
@@ -338,18 +326,6 @@ $MadelineProto->[account->reportProfilePhoto](/API_docs/methods/account.reportPr
 ***
 <br><br>
 $MadelineProto->[account->reportSimBindDiagnostics](/API_docs/methods/account.reportSimBindDiagnostics.html)(\[events: \[$[InputSimBindDiagnosticEvent](/API_docs/types/InputSimBindDiagnosticEvent.html)\], \]) === [$Updates](/API_docs/types/Updates.html)<a name="account.reportSimBindDiagnostics"></a>  
-
-***
-<br><br>
-$MadelineProto->[account->reportSimState](/API_docs/methods/account.reportSimState.html)(\[sim_present: $[Bool](/API_docs/types/Bool.html), sim_changed: $[Bool](/API_docs/types/Bool.html), sim: $[InputSimInfo](/API_docs/types/InputSimInfo.html), \]) === [$Updates](/API_docs/types/Updates.html)<a name="account.reportSimState"></a>  
-
-***
-<br><br>
-$MadelineProto->[account->requestSimBind](/API_docs/methods/account.requestSimBind.html)(\[settings: $[CodeSettings](/API_docs/types/CodeSettings.html), \]) === [$auth.SentCode](/API_docs/types/auth.SentCode.html)<a name="account.requestSimBind"></a>  
-
-***
-<br><br>
-$MadelineProto->[account->requestSimBindOutbound](/API_docs/methods/account.requestSimBindOutbound.html)(\[\]) === [$account.SimBindChallenge](/API_docs/types/account.SimBindChallenge.html)<a name="account.requestSimBindOutbound"></a>  
 
 ***
 <br><br>

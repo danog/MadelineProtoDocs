@@ -935,8 +935,6 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 
 [account.SentEmailCode](/API_docs/types/account.SentEmailCode.html)<a name="account.SentEmailCode"></a>  
 
-[account.SimBindChallenge](/API_docs/types/account.SimBindChallenge.html)<a name="account.SimBindChallenge"></a>  
-
 [account.SimBindState](/API_docs/types/account.SimBindState.html)<a name="account.SimBindState"></a>  
 
 [account.Takeout](/API_docs/types/account.Takeout.html)<a name="account.Takeout"></a>  

@@ -22,19 +22,19 @@ redirect_from: /API_docs/types/messages_Chats.html
 
 [$MadelineProto->messages->getChats](/API_docs/methods/messages.getChats.html)  
 
-[$MadelineProto->messages->getCommonChats](/API_docs/methods/messages.getCommonChats.html)  
-
 [$MadelineProto->channels->getChannels](/API_docs/methods/channels.getChannels.html)  
 
 [$MadelineProto->channels->getAdminedPublicChannels](/API_docs/methods/channels.getAdminedPublicChannels.html)  
+
+[$MadelineProto->messages->getCommonChats](/API_docs/methods/messages.getCommonChats.html)  
 
 [$MadelineProto->channels->getLeftChannels](/API_docs/methods/channels.getLeftChannels.html)  
 
 [$MadelineProto->channels->getGroupsForDiscussion](/API_docs/methods/channels.getGroupsForDiscussion.html)  
 
-[$MadelineProto->channels->getChannelRecommendations](/API_docs/methods/channels.getChannelRecommendations.html)  
-
 [$MadelineProto->stories->getChatsToSend](/API_docs/methods/stories.getChatsToSend.html)  
+
+[$MadelineProto->channels->getChannelRecommendations](/API_docs/methods/channels.getChannelRecommendations.html)  
 
 [$MadelineProto->communities->getJoinedCommunities](/API_docs/methods/communities.getJoinedCommunities.html)  
 

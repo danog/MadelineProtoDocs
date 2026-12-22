@@ -19,11 +19,11 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 
 ### Methods that return an object of this type (methods):
 
+[$MadelineProto->messages->getDocumentByHash](/API_docs/methods/messages.getDocumentByHash.html)  
+
 [$MadelineProto->account->uploadTheme](/API_docs/methods/account.uploadTheme.html)  
 
 [$MadelineProto->account->uploadRingtone](/API_docs/methods/account.uploadRingtone.html)  
-
-[$MadelineProto->messages->getDocumentByHash](/API_docs/methods/messages.getDocumentByHash.html)  
 
 [$MadelineProto->messages->getCustomEmojiDocuments](/API_docs/methods/messages.getCustomEmojiDocuments.html)  
 

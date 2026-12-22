@@ -56,23 +56,23 @@ You can also provide one of the following objects, instead, MadelineProto will h
 
 [$MadelineProto->account->updateProfile](/API_docs/methods/account.updateProfile.html)  
 
+[$MadelineProto->users->getUsers](/API_docs/methods/users.getUsers.html)  
+
 [$MadelineProto->account->updateUsername](/API_docs/methods/account.updateUsername.html)  
 
 [$MadelineProto->account->changePhone](/API_docs/methods/account.changePhone.html)  
 
-[$MadelineProto->users->getUsers](/API_docs/methods/users.getUsers.html)  
-
 [$MadelineProto->contacts->importContactToken](/API_docs/methods/contacts.importContactToken.html)  
-
-[$MadelineProto->contacts->importNoPaidMessagesToken](/API_docs/methods/contacts.importNoPaidMessagesToken.html)  
-
-[$MadelineProto->messages->getFutureChatCreatorAfterLeave](/API_docs/methods/messages.getFutureChatCreatorAfterLeave.html)  
-
-[$MadelineProto->channels->getMessageAuthor](/API_docs/methods/channels.getMessageAuthor.html)  
 
 [$MadelineProto->bots->getAdminedBots](/API_docs/methods/bots.getAdminedBots.html)  
 
+[$MadelineProto->channels->getMessageAuthor](/API_docs/methods/channels.getMessageAuthor.html)  
+
+[$MadelineProto->messages->getFutureChatCreatorAfterLeave](/API_docs/methods/messages.getFutureChatCreatorAfterLeave.html)  
+
 [$MadelineProto->bots->createBot](/API_docs/methods/bots.createBot.html)  
+
+[$MadelineProto->contacts->importNoPaidMessagesToken](/API_docs/methods/contacts.importNoPaidMessagesToken.html)  
 
 [$MadelineProto->bots->setBotSettings](/API_docs/methods/bots.setBotSettings.html)  
 

@@ -24,6 +24,8 @@ redirect_from: /API_docs/types/messages_AffectedHistory.html
 
 [$MadelineProto->messages->unpinAllMessages](/API_docs/methods/messages.unpinAllMessages.html)  
 
+[$MadelineProto->channels->deleteParticipantHistory](/API_docs/methods/channels.deleteParticipantHistory.html)  
+
 [$MadelineProto->messages->readReactions](/API_docs/methods/messages.readReactions.html)  
 
 [$MadelineProto->messages->deleteSavedHistory](/API_docs/methods/messages.deleteSavedHistory.html)  
@@ -31,8 +33,6 @@ redirect_from: /API_docs/types/messages_AffectedHistory.html
 [$MadelineProto->messages->deleteTopicHistory](/API_docs/methods/messages.deleteTopicHistory.html)  
 
 [$MadelineProto->messages->readPollVotes](/API_docs/methods/messages.readPollVotes.html)  
-
-[$MadelineProto->channels->deleteParticipantHistory](/API_docs/methods/channels.deleteParticipantHistory.html)  
 
 
 
