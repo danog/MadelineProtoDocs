@@ -78,7 +78,7 @@ All messages associated to the same album will have an identical grouped ID.
 * [`toSuperGroup(): integer`](#toSuperGroup)
 * [`enableAntiSpam(): void`](#enableAntiSpam)
 * [`disableAntiSpam(): void`](#disableAntiSpam)
-* [`enableTopics(): void`](#enableTopics)
+* [`enableTopics(bool $tabs = false, bool $sidebar = false): void`](#enableTopics)
 * [`disableTopics(): void`](#disableTopics)
 * [`createTopic(string $title, (\danog\MadelineProto\EventHandler\Topic\IconColor|int) $icon = \danog\MadelineProto\EventHandler\Topic\IconColor::NONE): \danog\MadelineProto\EventHandler\Message\Service\DialogTopicCreated`](#createTopic)
 * [`editTopic(string $title, integer $icon = 0, (integer|null) $topicId = NULL): \danog\MadelineProto\EventHandler\Message\Service\DialogTopicEdited`](#editTopic)
@@ -235,9 +235,15 @@ Disable the [native antispam system](https://core.telegram.org/api/antispam).
 
 
 
-### <a name="enableTopics"></a> `enableTopics(): void`
+### <a name="enableTopics"></a> `enableTopics(bool $tabs = false, bool $sidebar = false): void`
 
 Enable [forum functionality](https://core.telegram.org/api/forum) in a supergroup.
+
+
+Parameters:
+
+* `$tabs`: `bool` Whether to show the topics in tabs, rather than in a list  
+* `$sidebar`: `bool` Whether to show the topics in a sidebar; clients without support for it use the tabs  
 
 
 
