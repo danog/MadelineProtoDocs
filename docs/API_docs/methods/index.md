@@ -2006,11 +2006,19 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 
 * <a href="account.confirmBotConnection.html" name="account.confirmBotConnection">account.confirmBotConnection</a>
 
+* <a href="account.confirmSimBind.html" name="account.confirmSimBind">account.confirmSimBind</a>
+
+* <a href="account.confirmSimBindNative.html" name="account.confirmSimBindNative">account.confirmSimBindNative</a>
+
+* <a href="account.confirmSimBindOutbound.html" name="account.confirmSimBindOutbound">account.confirmSimBindOutbound</a>
+
 * <a href="account.deletePasskey.html" name="account.deletePasskey">account.deletePasskey</a>
 
 * <a href="account.deleteWebBrowserSettingsExceptions.html" name="account.deleteWebBrowserSettingsExceptions">account.deleteWebBrowserSettingsExceptions</a>
 
 * <a href="account.getPasskeys.html" name="account.getPasskeys">account.getPasskeys</a>
+
+* <a href="account.getSimBindState.html" name="account.getSimBindState">account.getSimBindState</a>
 
 * <a href="account.getWebBrowserSettings.html" name="account.getWebBrowserSettings">account.getWebBrowserSettings</a>
 
@@ -2020,9 +2028,35 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 
 * <a href="account.reportSimBindDiagnostics.html" name="account.reportSimBindDiagnostics">account.reportSimBindDiagnostics</a>
 
+* <a href="account.reportSimState.html" name="account.reportSimState">account.reportSimState</a>
+
+* <a href="account.reportSimStatus.html" name="account.reportSimStatus">account.reportSimStatus</a>
+
+* <a href="account.requestSimBind.html" name="account.requestSimBind">account.requestSimBind</a>
+
+* <a href="account.requestSimBindNative.html" name="account.requestSimBindNative">account.requestSimBindNative</a>
+
+* <a href="account.requestSimBindOutbound.html" name="account.requestSimBindOutbound">account.requestSimBindOutbound</a>
+
 * <a href="account.toggleWebBrowserSettingsException.html" name="account.toggleWebBrowserSettingsException">account.toggleWebBrowserSettingsException</a>
 
 * <a href="account.updateWebBrowserSettings.html" name="account.updateWebBrowserSettings">account.updateWebBrowserSettings</a>
+
+* <a href="agent.connect.html" name="agent.connect">agent.connect</a>
+
+* <a href="agent.disconnect.html" name="agent.disconnect">agent.disconnect</a>
+
+* <a href="agent.getModels.html" name="agent.getModels">agent.getModels</a>
+
+* <a href="agent.getProviders.html" name="agent.getProviders">agent.getProviders</a>
+
+* <a href="agent.getSettings.html" name="agent.getSettings">agent.getSettings</a>
+
+* <a href="agent.setActiveProvider.html" name="agent.setActiveProvider">agent.setActiveProvider</a>
+
+* <a href="agent.setEffort.html" name="agent.setEffort">agent.setEffort</a>
+
+* <a href="agent.setModel.html" name="agent.setModel">agent.setModel</a>
 
 * <a href="aicompose.createTone.html" name="aicompose.createTone">aicompose.createTone</a>
 
@@ -2157,6 +2191,8 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 * <a href="feed.setSelectedTab.html" name="feed.setSelectedTab">feed.setSelectedTab</a>
 
 * <a href="feed.translatePosts.html" name="feed.translatePosts">feed.translatePosts</a>
+
+* <a href="fragment.assignUsername.html" name="fragment.assignUsername">fragment.assignUsername</a>
 
 * <a href="messages.addPollAnswer.html" name="messages.addPollAnswer">messages.addPollAnswer</a>
 
@@ -2293,6 +2329,8 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 * <a href="payments.getStarGiftAuctionState.html" name="payments.getStarGiftAuctionState">payments.getStarGiftAuctionState</a>
 
 * <a href="payments.getStarGiftUpgradeAttributes.html" name="payments.getStarGiftUpgradeAttributes">payments.getStarGiftUpgradeAttributes</a>
+
+* <a href="payments.getUnlistedStarGifts.html" name="payments.getUnlistedStarGifts">payments.getUnlistedStarGifts</a>
 
 * <a href="payments.resolveStarGiftOffer.html" name="payments.resolveStarGiftOffer">payments.resolveStarGiftOffer</a>
 

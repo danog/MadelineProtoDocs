@@ -1079,6 +1079,8 @@ Here's a full list of all MTProto filters (click on each filter name to view the
 * [onUpdateReadFeed &raquo;](https://docs.madelineproto.xyz/API_docs/constructors/updateReadFeed.html) - 
 * [onUpdateSimBindState &raquo;](https://docs.madelineproto.xyz/API_docs/constructors/updateSimBindState.html) - 
 * [onUpdateForYouSettings &raquo;](https://docs.madelineproto.xyz/API_docs/constructors/updateForYouSettings.html) - 
+* [onUpdateDeleteMessagesUpTo &raquo;](https://docs.madelineproto.xyz/API_docs/constructors/updateDeleteMessagesUpTo.html) - 
+* [onUpdateAgentSettings &raquo;](https://docs.madelineproto.xyz/API_docs/constructors/updateAgentSettings.html) - 
 
 
 <!-- cut_here_end mtprotofilters -->

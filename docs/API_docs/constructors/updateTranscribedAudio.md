@@ -20,6 +20,7 @@ A pending [voice message transcription »](https://core.telegram.org/api/transcr
 |msg\_id|[int](/API_docs/types/int.html) | Yes|Transcribed message ID|
 |transcription\_id|[long](/API_docs/types/long.html) | Yes|Transcription ID|
 |text|[string](/API_docs/types/string.html) | Yes|Transcribed text|
+|timestamps|Array of [TranscriptionTimestamp](/API_docs/types/TranscriptionTimestamp.html) | Optional|
 
 
 
@@ -29,5 +30,5 @@ A pending [voice message transcription »](https://core.telegram.org/api/transcr
 ### Example:
 
 ```
-$updateTranscribedAudio = ['_' => 'updateTranscribedAudio', 'pending' => Bool, 'peer' => long, 'msg_id' => int, 'transcription_id' => long, 'text' => 'string'];
+$updateTranscribedAudio = ['_' => 'updateTranscribedAudio', 'pending' => Bool, 'peer' => long, 'msg_id' => int, 'transcription_id' => long, 'text' => 'string', 'timestamps' => [TranscriptionTimestamp, TranscriptionTimestamp]];
 ```  

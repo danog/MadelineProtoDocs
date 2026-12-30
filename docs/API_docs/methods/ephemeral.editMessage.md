@@ -17,10 +17,12 @@ redirect_from: /API_docs/methods/ephemeral_editMessage.html
 |----------|---------------|----------|
 |invert\_media|[Bool](/API_docs/types/Bool.html) | Optional|
 |welcome|[Bool](/API_docs/types/Bool.html) | Optional|
+|transcribed|[Bool](/API_docs/types/Bool.html) | Optional|
 |peer|[Username, chat ID, Update, Message or InputPeer](/API_docs/types/InputPeer.html) | Optional|
 |receiver\_id|[Username, chat ID, Update, Message or InputUser](/API_docs/types/InputUser.html) | Optional|
 |id|[int](/API_docs/types/int.html) | Optional|
 |message|[string](/API_docs/types/string.html) | Optional|
+|transcription\_timestamps|Array of [TranscriptionTimestamp](/API_docs/types/TranscriptionTimestamp.html) | Optional|
 |media|[MessageMedia, Update, Message or InputMedia](/API_docs/types/InputMedia.html) | Optional|
 |entities|Array of [MessageEntity](/API_docs/types/MessageEntity.html) | Optional|
 |parse\_mode| [string](/API_docs/types/string.html) | Whether to parse HTML or Markdown markup in the message| Optional |
@@ -51,7 +53,7 @@ include 'madeline.php';
 $MadelineProto = new \danog\MadelineProto\API('session.madeline');
 $MadelineProto->start();
 
-$Updates = $MadelineProto->ephemeral->editMessage(invert_media: $Bool, welcome: $Bool, peer: $InputPeer, receiver_id: $InputUser, id: $int, message: 'string', media: $InputMedia, entities: [$MessageEntity, $MessageEntity], parse_mode: 'string', reply_markup: $ReplyMarkup, rich_message: $InputRichMessage, );
+$Updates = $MadelineProto->ephemeral->editMessage(invert_media: $Bool, welcome: $Bool, transcribed: $Bool, peer: $InputPeer, receiver_id: $InputUser, id: $int, message: 'string', transcription_timestamps: [$TranscriptionTimestamp, $TranscriptionTimestamp], media: $InputMedia, entities: [$MessageEntity, $MessageEntity], parse_mode: 'string', reply_markup: $ReplyMarkup, rich_message: $InputRichMessage, );
 ```
 
 

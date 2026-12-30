@@ -21,6 +21,8 @@ If the difference is too long or if the channel isn't currently in the states, s
 |last\_msg\_id|[int](/API_docs/types/int.html) | Optional|
 |last\_msg\_date|[int](/API_docs/types/int.html) | Optional|
 |last\_message|[Message](/API_docs/types/Message.html) | Optional|
+|read\_inbox\_max\_id|[int](/API_docs/types/int.html) | Optional|
+|read\_outbox\_max\_id|[int](/API_docs/types/int.html) | Optional|
 
 
 
@@ -30,5 +32,5 @@ If the difference is too long or if the channel isn't currently in the states, s
 ### Example:
 
 ```
-$updateChannelTooLong = ['_' => 'updateChannelTooLong', 'channel_id' => long, 'pts' => int, 'last_msg_id' => int, 'last_msg_date' => int, 'last_message' => Message];
+$updateChannelTooLong = ['_' => 'updateChannelTooLong', 'channel_id' => long, 'pts' => int, 'last_msg_id' => int, 'last_msg_date' => int, 'last_message' => Message, 'read_inbox_max_id' => int, 'read_outbox_max_id' => int];
 ```  

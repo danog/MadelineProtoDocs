@@ -19,10 +19,12 @@ redirect_from: /API_docs/methods/ephemeral_sendMessage.html
 |welcome|[Bool](/API_docs/types/Bool.html) | Optional|
 |anchor|[Bool](/API_docs/types/Bool.html) | Optional|
 |noforwards|[Bool](/API_docs/types/Bool.html) | Optional|
+|transcribed|[Bool](/API_docs/types/Bool.html) | Optional|
 |peer|[Username, chat ID, Update, Message or InputPeer](/API_docs/types/InputPeer.html) | Optional|
 |receiver\_id|[Username, chat ID, Update, Message or InputUser](/API_docs/types/InputUser.html) | Optional|
 |query\_id|[long](/API_docs/types/long.html) | Optional|
 |message|[string](/API_docs/types/string.html) | Optional|
+|transcription\_timestamps|Array of [TranscriptionTimestamp](/API_docs/types/TranscriptionTimestamp.html) | Optional|
 |entities|Array of [MessageEntity](/API_docs/types/MessageEntity.html) | Optional|
 |parse\_mode| [string](/API_docs/types/string.html) | Whether to parse HTML or Markdown markup in the message| Optional |
 |media|[MessageMedia, Update, Message or InputMedia](/API_docs/types/InputMedia.html) | Optional|
@@ -54,7 +56,7 @@ include 'madeline.php';
 $MadelineProto = new \danog\MadelineProto\API('session.madeline');
 $MadelineProto->start();
 
-$Updates = $MadelineProto->ephemeral->sendMessage(invert_media: $Bool, welcome: $Bool, anchor: $Bool, noforwards: $Bool, peer: $InputPeer, receiver_id: $InputUser, query_id: $long, message: 'string', entities: [$MessageEntity, $MessageEntity], parse_mode: 'string', media: $InputMedia, reply_markup: $ReplyMarkup, rich_message: $InputRichMessage, reply_to: $InputReplyTo, );
+$Updates = $MadelineProto->ephemeral->sendMessage(invert_media: $Bool, welcome: $Bool, anchor: $Bool, noforwards: $Bool, transcribed: $Bool, peer: $InputPeer, receiver_id: $InputUser, query_id: $long, message: 'string', transcription_timestamps: [$TranscriptionTimestamp, $TranscriptionTimestamp], entities: [$MessageEntity, $MessageEntity], parse_mode: 'string', media: $InputMedia, reply_markup: $ReplyMarkup, rich_message: $InputRichMessage, reply_to: $InputReplyTo, );
 ```
 
 

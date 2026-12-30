@@ -401,7 +401,13 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 
 [InputSimBindDiagnosticSubscription](/API_docs/types/InputSimBindDiagnosticSubscription.html)<a name="InputSimBindDiagnosticSubscription"></a>  
 
+[InputSimEnvironment](/API_docs/types/InputSimEnvironment.html)<a name="InputSimEnvironment"></a>  
+
 [InputSimInfo](/API_docs/types/InputSimInfo.html)<a name="InputSimInfo"></a>  
+
+[InputSimSlot](/API_docs/types/InputSimSlot.html)<a name="InputSimSlot"></a>  
+
+[InputSimStatus](/API_docs/types/InputSimStatus.html)<a name="InputSimStatus"></a>  
 
 [InputSingleMedia](/API_docs/types/InputSingleMedia.html)<a name="InputSingleMedia"></a>  
 
@@ -631,6 +637,8 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 
 [RecentStory](/API_docs/types/RecentStory.html)<a name="RecentStory"></a>  
 
+[Rect](/API_docs/types/Rect.html)<a name="Rect"></a>  
+
 [ReplyMarkup](/API_docs/types/ReplyMarkup.html)<a name="ReplyMarkup"></a>  
 
 [ReportReason](/API_docs/types/ReportReason.html)<a name="ReportReason"></a>  
@@ -698,6 +706,10 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 [ShareThemeBackdrops](/API_docs/types/ShareThemeBackdrops.html)<a name="ShareThemeBackdrops"></a>  
 
 [ShippingOption](/API_docs/types/ShippingOption.html)<a name="ShippingOption"></a>  
+
+[SimBindPrompt](/API_docs/types/SimBindPrompt.html)<a name="SimBindPrompt"></a>  
+
+[SimMatchStatus](/API_docs/types/SimMatchStatus.html)<a name="SimMatchStatus"></a>  
 
 [SmsJob](/API_docs/types/SmsJob.html)<a name="SmsJob"></a>  
 
@@ -827,6 +839,8 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 
 [TranscriptionModel](/API_docs/types/TranscriptionModel.html)<a name="TranscriptionModel"></a>  
 
+[TranscriptionTimestamp](/API_docs/types/TranscriptionTimestamp.html)<a name="TranscriptionTimestamp"></a>  
+
 [True](/API_docs/types/True.html)<a name="True"></a>  
 
 [Update](/API_docs/types/Update.html)<a name="Update"></a>  
@@ -848,6 +862,16 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 [Username](/API_docs/types/Username.html)<a name="Username"></a>  
 
 [Vector t](/API_docs/types/Vector t.html)<a name="Vector t"></a>  
+
+[VideoMessageDisplayMetadata](/API_docs/types/VideoMessageDisplayMetadata.html)<a name="VideoMessageDisplayMetadata"></a>  
+
+[VideoMessageMappedTrack](/API_docs/types/VideoMessageMappedTrack.html)<a name="VideoMessageMappedTrack"></a>  
+
+[VideoMessageShape](/API_docs/types/VideoMessageShape.html)<a name="VideoMessageShape"></a>  
+
+[VideoMessageTrackEvent](/API_docs/types/VideoMessageTrackEvent.html)<a name="VideoMessageTrackEvent"></a>  
+
+[VideoMessageTrackEventData](/API_docs/types/VideoMessageTrackEventData.html)<a name="VideoMessageTrackEventData"></a>  
 
 [VideoSize](/API_docs/types/VideoSize.html)<a name="VideoSize"></a>  
 
@@ -935,6 +959,10 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 
 [account.SentEmailCode](/API_docs/types/account.SentEmailCode.html)<a name="account.SentEmailCode"></a>  
 
+[account.SimBindChallenge](/API_docs/types/account.SimBindChallenge.html)<a name="account.SimBindChallenge"></a>  
+
+[account.SimBindNonce](/API_docs/types/account.SimBindNonce.html)<a name="account.SimBindNonce"></a>  
+
 [account.SimBindState](/API_docs/types/account.SimBindState.html)<a name="account.SimBindState"></a>  
 
 [account.Takeout](/API_docs/types/account.Takeout.html)<a name="account.Takeout"></a>  
@@ -948,6 +976,18 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 [account.WebAuthorizations](/API_docs/types/account.WebAuthorizations.html)<a name="account.WebAuthorizations"></a>  
 
 [account.WebBrowserSettings](/API_docs/types/account.WebBrowserSettings.html)<a name="account.WebBrowserSettings"></a>  
+
+[agent.Model](/API_docs/types/agent.Model.html)<a name="agent.Model"></a>  
+
+[agent.Models](/API_docs/types/agent.Models.html)<a name="agent.Models"></a>  
+
+[agent.Provider](/API_docs/types/agent.Provider.html)<a name="agent.Provider"></a>  
+
+[agent.ProviderKey](/API_docs/types/agent.ProviderKey.html)<a name="agent.ProviderKey"></a>  
+
+[agent.Providers](/API_docs/types/agent.Providers.html)<a name="agent.Providers"></a>  
+
+[agent.Settings](/API_docs/types/agent.Settings.html)<a name="agent.Settings"></a>  
 
 [aicompose.Tones](/API_docs/types/aicompose.Tones.html)<a name="aicompose.Tones"></a>  
 
@@ -1034,6 +1074,8 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 [feed.InterestCategories](/API_docs/types/feed.InterestCategories.html)<a name="feed.InterestCategories"></a>  
 
 [feed.InterestCategory](/API_docs/types/feed.InterestCategory.html)<a name="feed.InterestCategory"></a>  
+
+[fragment.AssignUsernameResult](/API_docs/types/fragment.AssignUsernameResult.html)<a name="fragment.AssignUsernameResult"></a>  
 
 [fragment.CollectibleInfo](/API_docs/types/fragment.CollectibleInfo.html)<a name="fragment.CollectibleInfo"></a>  
 
@@ -1282,6 +1324,8 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 [payments.UniqueStarGift](/API_docs/types/payments.UniqueStarGift.html)<a name="payments.UniqueStarGift"></a>  
 
 [payments.UniqueStarGiftValueInfo](/API_docs/types/payments.UniqueStarGiftValueInfo.html)<a name="payments.UniqueStarGiftValueInfo"></a>  
+
+[payments.UnlistedStarGifts](/API_docs/types/payments.UnlistedStarGifts.html)<a name="payments.UnlistedStarGifts"></a>  
 
 [payments.ValidatedRequestedInfo](/API_docs/types/payments.ValidatedRequestedInfo.html)<a name="payments.ValidatedRequestedInfo"></a>  
 

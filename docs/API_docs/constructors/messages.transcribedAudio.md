@@ -21,6 +21,7 @@ redirect_from: /API_docs/constructors/messages_transcribedAudio.html
 |text|[string](/API_docs/types/string.html) | Yes|Transcripted text|
 |trial\_remains\_num|[int](/API_docs/types/int.html) | Optional|For non-[Premium](https://core.telegram.org/api/premium) users, this flag will be set, indicating the remaining transcriptions in the free trial period.|
 |trial\_remains\_until\_date|[int](/API_docs/types/int.html) | Optional|For non-[Premium](https://core.telegram.org/api/premium) users, this flag will be set, indicating the date when the `trial_remains_num` counter will be reset to the maximum value of [transcribe\_audio\_trial\_weekly\_number](https://core.telegram.org/api/config#transcribe-audio-trial-weekly-number).|
+|timestamps|Array of [TranscriptionTimestamp](/API_docs/types/TranscriptionTimestamp.html) | Optional|
 
 
 
@@ -30,5 +31,5 @@ redirect_from: /API_docs/constructors/messages_transcribedAudio.html
 ### Example:
 
 ```
-$messages_transcribedAudio = ['_' => 'messages.transcribedAudio', 'pending' => Bool, 'transcription_id' => long, 'text' => 'string', 'trial_remains_num' => int, 'trial_remains_until_date' => int];
+$messages_transcribedAudio = ['_' => 'messages.transcribedAudio', 'pending' => Bool, 'transcription_id' => long, 'text' => 'string', 'trial_remains_num' => int, 'trial_remains_until_date' => int, 'timestamps' => [TranscriptionTimestamp, TranscriptionTimestamp]];
 ```  
