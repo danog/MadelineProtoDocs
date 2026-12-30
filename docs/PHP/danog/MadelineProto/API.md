@@ -84,6 +84,7 @@ Main API wrapper for MadelineProto.
 * `$toncenter`: `\danog\MadelineProto\Namespace\Toncenter` 
 * `$wallet`: `\danog\MadelineProto\Namespace\Wallet` 
 * `$feed`: `\danog\MadelineProto\Namespace\Feed` 
+* `$agent`: `\danog\MadelineProto\Namespace\Agent` 
 
 ## Method list:
 * [`__construct(string $session, \danog\MadelineProto\SettingsAbstract $settings = NULL)`](#__construct)
