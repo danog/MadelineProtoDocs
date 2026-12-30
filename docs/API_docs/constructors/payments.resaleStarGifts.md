@@ -23,6 +23,7 @@ List of gifts currently on [resale »](https://core.telegram.org/api/gifts#resel
 |attributes\_hash|[long](/API_docs/types/long.html) | Optional|Hash of the `attributes` field, pass this to [payments.getResaleStarGifts](../methods/payments.getResaleStarGifts.html).`attributes_hash` to avoid returning any attributes (flag not set) if they haven't changed.|
 |chats|Array of [Chat](/API_docs/types/Chat.html) | Yes|Chats mentioned in the attributes.|
 |counters|Array of [StarGiftAttributeCounter](/API_docs/types/StarGiftAttributeCounter.html) | Optional|Indicates the total number of gifts that have a specific attribute, only set if [payments.getResaleStarGifts](../methods/payments.getResaleStarGifts.html).`offset` is empty (since this field is not related to the current result page but to all of them, it's only returned on the first page).|
+|unlisted\_count|[int](/API_docs/types/int.html) | Optional|
 |users|Array of [User](/API_docs/types/User.html) | Yes|Users mentioned in the attributes.|
 
 
@@ -33,5 +34,5 @@ List of gifts currently on [resale »](https://core.telegram.org/api/gifts#resel
 ### Example:
 
 ```
-$payments_resaleStarGifts = ['_' => 'payments.resaleStarGifts', 'count' => int, 'gifts' => [StarGift, StarGift], 'next_offset' => 'string', 'attributes' => [StarGiftAttribute, StarGiftAttribute], 'attributes_hash' => long, 'chats' => [Chat, Chat], 'counters' => [StarGiftAttributeCounter, StarGiftAttributeCounter], 'users' => [User, User]];
+$payments_resaleStarGifts = ['_' => 'payments.resaleStarGifts', 'count' => int, 'gifts' => [StarGift, StarGift], 'next_offset' => 'string', 'attributes' => [StarGiftAttribute, StarGiftAttribute], 'attributes_hash' => long, 'chats' => [Chat, Chat], 'counters' => [StarGiftAttributeCounter, StarGiftAttributeCounter], 'unlisted_count' => int, 'users' => [User, User]];
 ```  

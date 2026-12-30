@@ -73,6 +73,18 @@ $MadelineProto->[account->confirmPhone](/API_docs/methods/account.confirmPhone.h
 
 ***
 <br><br>
+$MadelineProto->[account->confirmSimBind](/API_docs/methods/account.confirmSimBind.html)(\[phone_code_hash: $[string](/API_docs/types/string.html), phone_code: $[string](/API_docs/types/string.html), sim: $[InputSimInfo](/API_docs/types/InputSimInfo.html), status: $[InputSimStatus](/API_docs/types/InputSimStatus.html), \]) === [$Updates](/API_docs/types/Updates.html)<a name="account.confirmSimBind"></a>  
+
+***
+<br><br>
+$MadelineProto->[account->confirmSimBindNative](/API_docs/methods/account.confirmSimBindNative.html)(\[nonce: $[string](/API_docs/types/string.html), status: $[InputSimStatus](/API_docs/types/InputSimStatus.html), \]) === [$Updates](/API_docs/types/Updates.html)<a name="account.confirmSimBindNative"></a>  
+
+***
+<br><br>
+$MadelineProto->[account->confirmSimBindOutbound](/API_docs/methods/account.confirmSimBindOutbound.html)(\[token: $[string](/API_docs/types/string.html), \]) === [$Updates](/API_docs/types/Updates.html)<a name="account.confirmSimBindOutbound"></a>  
+
+***
+<br><br>
 $MadelineProto->[account->createBusinessChatLink](/API_docs/methods/account.createBusinessChatLink.html)(\[link: $[InputBusinessChatLink](/API_docs/types/InputBusinessChatLink.html), \]) === [$BusinessChatLink](/API_docs/types/BusinessChatLink.html)<a name="account.createBusinessChatLink"></a>  
 
 ***
@@ -253,6 +265,10 @@ $MadelineProto->[account->getSecureValue](/API_docs/methods/account.getSecureVal
 
 ***
 <br><br>
+$MadelineProto->[account->getSimBindState](/API_docs/methods/account.getSimBindState.html)(\[\]) === [$Updates](/API_docs/types/Updates.html)<a name="account.getSimBindState"></a>  
+
+***
+<br><br>
 $MadelineProto->[account->getTheme](/API_docs/methods/account.getTheme.html)(\[format: $[string](/API_docs/types/string.html), theme: $[InputTheme](/API_docs/types/InputTheme.html), \]) === [$Theme](/API_docs/types/Theme.html)<a name="account.getTheme"></a>  
 
 ***
@@ -326,6 +342,26 @@ $MadelineProto->[account->reportProfilePhoto](/API_docs/methods/account.reportPr
 ***
 <br><br>
 $MadelineProto->[account->reportSimBindDiagnostics](/API_docs/methods/account.reportSimBindDiagnostics.html)(\[events: \[$[InputSimBindDiagnosticEvent](/API_docs/types/InputSimBindDiagnosticEvent.html)\], \]) === [$Updates](/API_docs/types/Updates.html)<a name="account.reportSimBindDiagnostics"></a>  
+
+***
+<br><br>
+$MadelineProto->[account->reportSimState](/API_docs/methods/account.reportSimState.html)(\[sim_present: $[Bool](/API_docs/types/Bool.html), sim_changed: $[Bool](/API_docs/types/Bool.html), sim: $[InputSimInfo](/API_docs/types/InputSimInfo.html), \]) === [$Updates](/API_docs/types/Updates.html)<a name="account.reportSimState"></a>  
+
+***
+<br><br>
+$MadelineProto->[account->reportSimStatus](/API_docs/methods/account.reportSimStatus.html)(\[status: $[InputSimStatus](/API_docs/types/InputSimStatus.html), \]) === [$Updates](/API_docs/types/Updates.html)<a name="account.reportSimStatus"></a>  
+
+***
+<br><br>
+$MadelineProto->[account->requestSimBind](/API_docs/methods/account.requestSimBind.html)(\[settings: $[CodeSettings](/API_docs/types/CodeSettings.html), \]) === [$auth.SentCode](/API_docs/types/auth.SentCode.html)<a name="account.requestSimBind"></a>  
+
+***
+<br><br>
+$MadelineProto->[account->requestSimBindNative](/API_docs/methods/account.requestSimBindNative.html)(\[\]) === [$account.SimBindNonce](/API_docs/types/account.SimBindNonce.html)<a name="account.requestSimBindNative"></a>  
+
+***
+<br><br>
+$MadelineProto->[account->requestSimBindOutbound](/API_docs/methods/account.requestSimBindOutbound.html)(\[\]) === [$account.SimBindChallenge](/API_docs/types/account.SimBindChallenge.html)<a name="account.requestSimBindOutbound"></a>  
 
 ***
 <br><br>
@@ -553,6 +589,38 @@ $MadelineProto->[account->verifyPhone](/API_docs/methods/account.verifyPhone.htm
 
 ***
 <br><br>
+$MadelineProto->[agent->connect](/API_docs/methods/agent.connect.html)(\[provider: $[string](/API_docs/types/string.html), key: $[string](/API_docs/types/string.html), \]) === [$agent.Settings](/API_docs/types/agent.Settings.html)<a name="agent.connect"></a>  
+
+***
+<br><br>
+$MadelineProto->[agent->disconnect](/API_docs/methods/agent.disconnect.html)(\[provider: $[string](/API_docs/types/string.html), \]) === [$agent.Settings](/API_docs/types/agent.Settings.html)<a name="agent.disconnect"></a>  
+
+***
+<br><br>
+$MadelineProto->[agent->getModels](/API_docs/methods/agent.getModels.html)(\[provider: $[string](/API_docs/types/string.html), query: $[string](/API_docs/types/string.html), offset: $[string](/API_docs/types/string.html), limit: $[int](/API_docs/types/int.html), \]) === [$agent.Models](/API_docs/types/agent.Models.html)<a name="agent.getModels"></a>  
+
+***
+<br><br>
+$MadelineProto->[agent->getProviders](/API_docs/methods/agent.getProviders.html)(\[hash: $[long](/API_docs/types/long.html), \]) === [$agent.Providers](/API_docs/types/agent.Providers.html)<a name="agent.getProviders"></a>  
+
+***
+<br><br>
+$MadelineProto->[agent->getSettings](/API_docs/methods/agent.getSettings.html)(\[\]) === [$agent.Settings](/API_docs/types/agent.Settings.html)<a name="agent.getSettings"></a>  
+
+***
+<br><br>
+$MadelineProto->[agent->setActiveProvider](/API_docs/methods/agent.setActiveProvider.html)(\[provider: $[string](/API_docs/types/string.html), \]) === [$agent.Settings](/API_docs/types/agent.Settings.html)<a name="agent.setActiveProvider"></a>  
+
+***
+<br><br>
+$MadelineProto->[agent->setEffort](/API_docs/methods/agent.setEffort.html)(\[effort: $[string](/API_docs/types/string.html), \]) === [$agent.Settings](/API_docs/types/agent.Settings.html)<a name="agent.setEffort"></a>  
+
+***
+<br><br>
+$MadelineProto->[agent->setModel](/API_docs/methods/agent.setModel.html)(\[model: $[string](/API_docs/types/string.html), \]) === [$agent.Settings](/API_docs/types/agent.Settings.html)<a name="agent.setModel"></a>  
+
+***
+<br><br>
 $MadelineProto->[aicompose->createTone](/API_docs/methods/aicompose.createTone.html)(\[display_author: $[Bool](/API_docs/types/Bool.html), emoji_id: $[long](/API_docs/types/long.html), title: $[string](/API_docs/types/string.html), prompt: $[string](/API_docs/types/string.html), \]) === [$AiComposeTone](/API_docs/types/AiComposeTone.html)<a name="aicompose.createTone"></a>  
 
 ***
@@ -697,11 +765,11 @@ $MadelineProto->[auth->sendCode](/API_docs/methods/auth.sendCode.html)(\[phone_n
 
 ***
 <br><br>
-$MadelineProto->[auth->signIn](/API_docs/methods/auth.signIn.html)(\[phone_number: $[string](/API_docs/types/string.html), phone_code_hash: $[string](/API_docs/types/string.html), phone_code: $[string](/API_docs/types/string.html), email_verification: $[EmailVerification](/API_docs/types/EmailVerification.html), \]) === [$auth.Authorization](/API_docs/types/auth.Authorization.html)<a name="auth.signIn"></a>  
+$MadelineProto->[auth->signIn](/API_docs/methods/auth.signIn.html)(\[auto_code_entry: $[Bool](/API_docs/types/Bool.html), phone_number: $[string](/API_docs/types/string.html), phone_code_hash: $[string](/API_docs/types/string.html), phone_code: $[string](/API_docs/types/string.html), email_verification: $[EmailVerification](/API_docs/types/EmailVerification.html), \]) === [$auth.Authorization](/API_docs/types/auth.Authorization.html)<a name="auth.signIn"></a>  
 
 ***
 <br><br>
-$MadelineProto->[auth->signUp](/API_docs/methods/auth.signUp.html)(\[no_joined_notifications: $[Bool](/API_docs/types/Bool.html), phone_number: $[string](/API_docs/types/string.html), phone_code_hash: $[string](/API_docs/types/string.html), first_name: $[string](/API_docs/types/string.html), last_name: $[string](/API_docs/types/string.html), \]) === [$auth.Authorization](/API_docs/types/auth.Authorization.html)<a name="auth.signUp"></a>  
+$MadelineProto->[auth->signUp](/API_docs/methods/auth.signUp.html)(\[no_joined_notifications: $[Bool](/API_docs/types/Bool.html), auto_code_entry: $[Bool](/API_docs/types/Bool.html), phone_number: $[string](/API_docs/types/string.html), phone_code_hash: $[string](/API_docs/types/string.html), first_name: $[string](/API_docs/types/string.html), last_name: $[string](/API_docs/types/string.html), \]) === [$auth.Authorization](/API_docs/types/auth.Authorization.html)<a name="auth.signUp"></a>  
 
 ***
 <br><br>
@@ -849,7 +917,7 @@ $MadelineProto->[bots->setBotGroupDefaultAdminRights](/API_docs/methods/bots.set
 
 ***
 <br><br>
-$MadelineProto->[bots->setBotInfo](/API_docs/methods/bots.setBotInfo.html)(\[bot: $[InputUser](/API_docs/types/InputUser.html), lang_code: $[string](/API_docs/types/string.html), name: $[string](/API_docs/types/string.html), about: $[string](/API_docs/types/string.html), description: $[string](/API_docs/types/string.html), \]) === [$Bool](/API_docs/types/Bool.html)<a name="bots.setBotInfo"></a>  
+$MadelineProto->[bots->setBotInfo](/API_docs/methods/bots.setBotInfo.html)(\[bot: $[InputUser](/API_docs/types/InputUser.html), lang_code: $[string](/API_docs/types/string.html), name: $[string](/API_docs/types/string.html), about: $[string](/API_docs/types/string.html), description: $[string](/API_docs/types/string.html), description_photo: $[InputPhoto](/API_docs/types/InputPhoto.html), description_document: $[InputDocument](/API_docs/types/InputDocument.html), \]) === [$Bool](/API_docs/types/Bool.html)<a name="bots.setBotInfo"></a>  
 
 ***
 <br><br>
@@ -1209,7 +1277,7 @@ $MadelineProto->[contacts->addContact](/API_docs/methods/contacts.addContact.htm
 
 ***
 <br><br>
-$MadelineProto->[contacts->block](/API_docs/methods/contacts.block.html)(\[my_stories_from: $[Bool](/API_docs/types/Bool.html), id: $[InputPeer](/API_docs/types/InputPeer.html), \]) === [$Bool](/API_docs/types/Bool.html)<a name="contacts.block"></a>  
+$MadelineProto->[contacts->block](/API_docs/methods/contacts.block.html)(\[my_stories_from: $[Bool](/API_docs/types/Bool.html), until_date: $[int](/API_docs/types/int.html), id: $[InputPeer](/API_docs/types/InputPeer.html), \]) === [$Bool](/API_docs/types/Bool.html)<a name="contacts.block"></a>  
 
 ***
 <br><br>
@@ -1333,7 +1401,7 @@ $MadelineProto->[ephemeral->deleteWelcomeMessage](/API_docs/methods/ephemeral.de
 
 ***
 <br><br>
-$MadelineProto->[ephemeral->editMessage](/API_docs/methods/ephemeral.editMessage.html)(\[invert_media: $[Bool](/API_docs/types/Bool.html), welcome: $[Bool](/API_docs/types/Bool.html), peer: $[InputPeer](/API_docs/types/InputPeer.html), receiver_id: $[InputUser](/API_docs/types/InputUser.html), id: $[int](/API_docs/types/int.html), message: $[string](/API_docs/types/string.html), media: $[InputMedia](/API_docs/types/InputMedia.html), entities: \[$[MessageEntity](/API_docs/types/MessageEntity.html)\], reply_markup: $[ReplyMarkup](/API_docs/types/ReplyMarkup.html), rich_message: $[InputRichMessage](/API_docs/types/InputRichMessage.html), \]) === [$Updates](/API_docs/types/Updates.html)<a name="ephemeral.editMessage"></a>  
+$MadelineProto->[ephemeral->editMessage](/API_docs/methods/ephemeral.editMessage.html)(\[invert_media: $[Bool](/API_docs/types/Bool.html), welcome: $[Bool](/API_docs/types/Bool.html), transcribed: $[Bool](/API_docs/types/Bool.html), peer: $[InputPeer](/API_docs/types/InputPeer.html), receiver_id: $[InputUser](/API_docs/types/InputUser.html), id: $[int](/API_docs/types/int.html), message: $[string](/API_docs/types/string.html), transcription_timestamps: \[$[TranscriptionTimestamp](/API_docs/types/TranscriptionTimestamp.html)\], media: $[InputMedia](/API_docs/types/InputMedia.html), entities: \[$[MessageEntity](/API_docs/types/MessageEntity.html)\], reply_markup: $[ReplyMarkup](/API_docs/types/ReplyMarkup.html), rich_message: $[InputRichMessage](/API_docs/types/InputRichMessage.html), \]) === [$Updates](/API_docs/types/Updates.html)<a name="ephemeral.editMessage"></a>  
 
 ***
 <br><br>
@@ -1349,7 +1417,7 @@ $MadelineProto->[ephemeral->reportMessage](/API_docs/methods/ephemeral.reportMes
 
 ***
 <br><br>
-$MadelineProto->[ephemeral->sendMessage](/API_docs/methods/ephemeral.sendMessage.html)(\[invert_media: $[Bool](/API_docs/types/Bool.html), welcome: $[Bool](/API_docs/types/Bool.html), anchor: $[Bool](/API_docs/types/Bool.html), noforwards: $[Bool](/API_docs/types/Bool.html), peer: $[InputPeer](/API_docs/types/InputPeer.html), receiver_id: $[InputUser](/API_docs/types/InputUser.html), query_id: $[long](/API_docs/types/long.html), message: $[string](/API_docs/types/string.html), entities: \[$[MessageEntity](/API_docs/types/MessageEntity.html)\], media: $[InputMedia](/API_docs/types/InputMedia.html), reply_markup: $[ReplyMarkup](/API_docs/types/ReplyMarkup.html), rich_message: $[InputRichMessage](/API_docs/types/InputRichMessage.html), reply_to: $[InputReplyTo](/API_docs/types/InputReplyTo.html), \]) === [$Updates](/API_docs/types/Updates.html)<a name="ephemeral.sendMessage"></a>  
+$MadelineProto->[ephemeral->sendMessage](/API_docs/methods/ephemeral.sendMessage.html)(\[invert_media: $[Bool](/API_docs/types/Bool.html), welcome: $[Bool](/API_docs/types/Bool.html), anchor: $[Bool](/API_docs/types/Bool.html), noforwards: $[Bool](/API_docs/types/Bool.html), transcribed: $[Bool](/API_docs/types/Bool.html), peer: $[InputPeer](/API_docs/types/InputPeer.html), receiver_id: $[InputUser](/API_docs/types/InputUser.html), query_id: $[long](/API_docs/types/long.html), message: $[string](/API_docs/types/string.html), transcription_timestamps: \[$[TranscriptionTimestamp](/API_docs/types/TranscriptionTimestamp.html)\], entities: \[$[MessageEntity](/API_docs/types/MessageEntity.html)\], media: $[InputMedia](/API_docs/types/InputMedia.html), reply_markup: $[ReplyMarkup](/API_docs/types/ReplyMarkup.html), rich_message: $[InputRichMessage](/API_docs/types/InputRichMessage.html), reply_to: $[InputReplyTo](/API_docs/types/InputReplyTo.html), \]) === [$Updates](/API_docs/types/Updates.html)<a name="ephemeral.sendMessage"></a>  
 
 ***
 <br><br>
@@ -1414,6 +1482,10 @@ $MadelineProto->[feed->translatePosts](/API_docs/methods/feed.translatePosts.htm
 ***
 <br><br>
 $MadelineProto->[folders->editPeerFolders](/API_docs/methods/folders.editPeerFolders.html)(\[folder_peers: \[$[InputFolderPeer](/API_docs/types/InputFolderPeer.html)\], \]) === [$Updates](/API_docs/types/Updates.html)<a name="folders.editPeerFolders"></a>  
+
+***
+<br><br>
+$MadelineProto->[fragment->assignUsername](/API_docs/methods/fragment.assignUsername.html)(\[peer: $[InputPeer](/API_docs/types/InputPeer.html), username: $[string](/API_docs/types/string.html), \]) === [$fragment.AssignUsernameResult](/API_docs/types/fragment.AssignUsernameResult.html)<a name="fragment.assignUsername"></a>  
 
 ***
 <br><br>
@@ -1769,7 +1841,7 @@ $MadelineProto->[messages->editForumTopic](/API_docs/methods/messages.editForumT
 
 ***
 <br><br>
-$MadelineProto->[messages->editInlineBotMessage](/API_docs/methods/messages.editInlineBotMessage.html)(\[no_webpage: $[Bool](/API_docs/types/Bool.html), invert_media: $[Bool](/API_docs/types/Bool.html), id: $[InputBotInlineMessageID](/API_docs/types/InputBotInlineMessageID.html), message: $[string](/API_docs/types/string.html), media: $[InputMedia](/API_docs/types/InputMedia.html), reply_markup: $[ReplyMarkup](/API_docs/types/ReplyMarkup.html), entities: \[$[MessageEntity](/API_docs/types/MessageEntity.html)\], rich_message: $[InputRichMessage](/API_docs/types/InputRichMessage.html), \]) === [$Bool](/API_docs/types/Bool.html)<a name="messages.editInlineBotMessage"></a>  
+$MadelineProto->[messages->editInlineBotMessage](/API_docs/methods/messages.editInlineBotMessage.html)(\[no_webpage: $[Bool](/API_docs/types/Bool.html), invert_media: $[Bool](/API_docs/types/Bool.html), transcribed: $[Bool](/API_docs/types/Bool.html), id: $[InputBotInlineMessageID](/API_docs/types/InputBotInlineMessageID.html), message: $[string](/API_docs/types/string.html), transcription_timestamps: \[$[TranscriptionTimestamp](/API_docs/types/TranscriptionTimestamp.html)\], media: $[InputMedia](/API_docs/types/InputMedia.html), reply_markup: $[ReplyMarkup](/API_docs/types/ReplyMarkup.html), entities: \[$[MessageEntity](/API_docs/types/MessageEntity.html)\], rich_message: $[InputRichMessage](/API_docs/types/InputRichMessage.html), \]) === [$Bool](/API_docs/types/Bool.html)<a name="messages.editInlineBotMessage"></a>  
 
 ***
 <br><br>
@@ -1777,7 +1849,7 @@ $MadelineProto->[messages->editInlineBotMessageWidgetData](/API_docs/methods/mes
 
 ***
 <br><br>
-$MadelineProto->[messages->editMessage](/API_docs/methods/messages.editMessage.html)(\[no_webpage: $[Bool](/API_docs/types/Bool.html), invert_media: $[Bool](/API_docs/types/Bool.html), peer: $[InputPeer](/API_docs/types/InputPeer.html), id: $[int](/API_docs/types/int.html), message: $[string](/API_docs/types/string.html), media: $[InputMedia](/API_docs/types/InputMedia.html), reply_markup: $[ReplyMarkup](/API_docs/types/ReplyMarkup.html), entities: \[$[MessageEntity](/API_docs/types/MessageEntity.html)\], schedule_date: $[int](/API_docs/types/int.html), schedule_repeat_period: $[int](/API_docs/types/int.html), quick_reply_shortcut_id: $[int](/API_docs/types/int.html), rich_message: $[InputRichMessage](/API_docs/types/InputRichMessage.html), \]) === [$Updates](/API_docs/types/Updates.html)<a name="messages.editMessage"></a>  
+$MadelineProto->[messages->editMessage](/API_docs/methods/messages.editMessage.html)(\[no_webpage: $[Bool](/API_docs/types/Bool.html), invert_media: $[Bool](/API_docs/types/Bool.html), transcribed: $[Bool](/API_docs/types/Bool.html), peer: $[InputPeer](/API_docs/types/InputPeer.html), id: $[int](/API_docs/types/int.html), message: $[string](/API_docs/types/string.html), transcription_timestamps: \[$[TranscriptionTimestamp](/API_docs/types/TranscriptionTimestamp.html)\], media: $[InputMedia](/API_docs/types/InputMedia.html), reply_markup: $[ReplyMarkup](/API_docs/types/ReplyMarkup.html), entities: \[$[MessageEntity](/API_docs/types/MessageEntity.html)\], schedule_date: $[int](/API_docs/types/int.html), schedule_repeat_period: $[int](/API_docs/types/int.html), quick_reply_shortcut_id: $[int](/API_docs/types/int.html), rich_message: $[InputRichMessage](/API_docs/types/InputRichMessage.html), \]) === [$Updates](/API_docs/types/Updates.html)<a name="messages.editMessage"></a>  
 
 ***
 <br><br>
@@ -2457,7 +2529,7 @@ $MadelineProto->[messages->sendInlineBotResult](/API_docs/methods/messages.sendI
 
 ***
 <br><br>
-$MadelineProto->[messages->sendMedia](/API_docs/methods/messages.sendMedia.html)(\[silent: $[Bool](/API_docs/types/Bool.html), background: $[Bool](/API_docs/types/Bool.html), clear_draft: $[Bool](/API_docs/types/Bool.html), noforwards: $[Bool](/API_docs/types/Bool.html), update_stickersets_order: $[Bool](/API_docs/types/Bool.html), invert_media: $[Bool](/API_docs/types/Bool.html), allow_paid_floodskip: $[Bool](/API_docs/types/Bool.html), peer: $[InputPeer](/API_docs/types/InputPeer.html), reply_to: $[InputReplyTo](/API_docs/types/InputReplyTo.html), media: $[InputMedia](/API_docs/types/InputMedia.html), message: $[string](/API_docs/types/string.html), reply_markup: $[ReplyMarkup](/API_docs/types/ReplyMarkup.html), entities: \[$[MessageEntity](/API_docs/types/MessageEntity.html)\], schedule_date: $[int](/API_docs/types/int.html), schedule_repeat_period: $[int](/API_docs/types/int.html), send_as: $[InputPeer](/API_docs/types/InputPeer.html), quick_reply_shortcut: $[InputQuickReplyShortcut](/API_docs/types/InputQuickReplyShortcut.html), effect: $[long](/API_docs/types/long.html), allow_paid_stars: $[long](/API_docs/types/long.html), suggested_post: $[SuggestedPost](/API_docs/types/SuggestedPost.html), \]) === [$Updates](/API_docs/types/Updates.html)<a name="messages.sendMedia"></a>  
+$MadelineProto->[messages->sendMedia](/API_docs/methods/messages.sendMedia.html)(\[silent: $[Bool](/API_docs/types/Bool.html), background: $[Bool](/API_docs/types/Bool.html), clear_draft: $[Bool](/API_docs/types/Bool.html), noforwards: $[Bool](/API_docs/types/Bool.html), update_stickersets_order: $[Bool](/API_docs/types/Bool.html), invert_media: $[Bool](/API_docs/types/Bool.html), allow_paid_floodskip: $[Bool](/API_docs/types/Bool.html), transcribed: $[Bool](/API_docs/types/Bool.html), peer: $[InputPeer](/API_docs/types/InputPeer.html), reply_to: $[InputReplyTo](/API_docs/types/InputReplyTo.html), media: $[InputMedia](/API_docs/types/InputMedia.html), message: $[string](/API_docs/types/string.html), transcription_timestamps: \[$[TranscriptionTimestamp](/API_docs/types/TranscriptionTimestamp.html)\], reply_markup: $[ReplyMarkup](/API_docs/types/ReplyMarkup.html), entities: \[$[MessageEntity](/API_docs/types/MessageEntity.html)\], schedule_date: $[int](/API_docs/types/int.html), schedule_repeat_period: $[int](/API_docs/types/int.html), send_as: $[InputPeer](/API_docs/types/InputPeer.html), quick_reply_shortcut: $[InputQuickReplyShortcut](/API_docs/types/InputQuickReplyShortcut.html), effect: $[long](/API_docs/types/long.html), allow_paid_stars: $[long](/API_docs/types/long.html), suggested_post: $[SuggestedPost](/API_docs/types/SuggestedPost.html), \]) === [$Updates](/API_docs/types/Updates.html)<a name="messages.sendMedia"></a>  
 
 ***
 <br><br>
@@ -2629,11 +2701,11 @@ $MadelineProto->[messages->transcribeAudioFile](/API_docs/methods/messages.trans
 
 ***
 <br><br>
-$MadelineProto->[messages->translateRichMessage](/API_docs/methods/messages.translateRichMessage.html)(\[peer: $[InputPeer](/API_docs/types/InputPeer.html), id: \[$[int](/API_docs/types/int.html)\], text: \[$[InputRichMessage](/API_docs/types/InputRichMessage.html)\], to_lang: $[string](/API_docs/types/string.html), tone: $[string](/API_docs/types/string.html), \]) === [$messages.TranslatedRichMessage](/API_docs/types/messages.TranslatedRichMessage.html)<a name="messages.translateRichMessage"></a>  
+$MadelineProto->[messages->translateRichMessage](/API_docs/methods/messages.translateRichMessage.html)(\[peer: $[InputPeer](/API_docs/types/InputPeer.html), id: \[$[int](/API_docs/types/int.html)\], text: \[$[InputRichMessage](/API_docs/types/InputRichMessage.html)\], to_lang: $[string](/API_docs/types/string.html), tone: $[string](/API_docs/types/string.html), ref: $[string](/API_docs/types/string.html), \]) === [$messages.TranslatedRichMessage](/API_docs/types/messages.TranslatedRichMessage.html)<a name="messages.translateRichMessage"></a>  
 
 ***
 <br><br>
-$MadelineProto->[messages->translateText](/API_docs/methods/messages.translateText.html)(\[peer: $[InputPeer](/API_docs/types/InputPeer.html), id: \[$[int](/API_docs/types/int.html)\], text: \[$[TextWithEntities](/API_docs/types/TextWithEntities.html)\], to_lang: $[string](/API_docs/types/string.html), tone: $[string](/API_docs/types/string.html), \]) === [$messages.TranslatedText](/API_docs/types/messages.TranslatedText.html)<a name="messages.translateText"></a>  
+$MadelineProto->[messages->translateText](/API_docs/methods/messages.translateText.html)(\[peer: $[InputPeer](/API_docs/types/InputPeer.html), id: \[$[int](/API_docs/types/int.html)\], text: \[$[TextWithEntities](/API_docs/types/TextWithEntities.html)\], to_lang: $[string](/API_docs/types/string.html), tone: $[string](/API_docs/types/string.html), ref: $[string](/API_docs/types/string.html), \]) === [$messages.TranslatedText](/API_docs/types/messages.TranslatedText.html)<a name="messages.translateText"></a>  
 
 ***
 <br><br>
@@ -2942,6 +3014,10 @@ $MadelineProto->[payments->getUniqueStarGift](/API_docs/methods/payments.getUniq
 ***
 <br><br>
 $MadelineProto->[payments->getUniqueStarGiftValueInfo](/API_docs/methods/payments.getUniqueStarGiftValueInfo.html)(\[slug: $[string](/API_docs/types/string.html), \]) === [$payments.UniqueStarGiftValueInfo](/API_docs/types/payments.UniqueStarGiftValueInfo.html)<a name="payments.getUniqueStarGiftValueInfo"></a>  
+
+***
+<br><br>
+$MadelineProto->[payments->getUnlistedStarGifts](/API_docs/methods/payments.getUnlistedStarGifts.html)(\[offerable: $[Bool](/API_docs/types/Bool.html), gift_ids: \[$[long](/API_docs/types/long.html)\], attributes: \[$[StarGiftAttributeId](/API_docs/types/StarGiftAttributeId.html)\], gift_num: $[int](/API_docs/types/int.html), offset: $[string](/API_docs/types/string.html), limit: $[int](/API_docs/types/int.html), \]) === [$payments.UnlistedStarGifts](/API_docs/types/payments.UnlistedStarGifts.html)<a name="payments.getUnlistedStarGifts"></a>  
 
 ***
 <br><br>

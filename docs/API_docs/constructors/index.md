@@ -101,7 +101,13 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 <br><br>[$account.sentEmailCode](/API_docs/constructors/account.sentEmailCode.html) = \['email_pattern' => [string](/API_docs/types/string.html), 'length' => [int](/API_docs/types/int.html), \];<a name="account.sentEmailCode"></a>  
 
 ***
-<br><br>[$account.simBindState](/API_docs/constructors/account.simBindState.html) = \['bound' => [Bool](/API_docs/types/Bool.html), 'primary' => [Bool](/API_docs/types/Bool.html), 'weak' => [Bool](/API_docs/types/Bool.html), 'required' => [Bool](/API_docs/types/Bool.html), 'restricted' => [Bool](/API_docs/types/Bool.html), 'until_date' => [int](/API_docs/types/int.html), \];<a name="account.simBindState"></a>  
+<br><br>[$account.simBindChallenge](/API_docs/constructors/account.simBindChallenge.html) = \['token' => [string](/API_docs/types/string.html), 'expires' => [int](/API_docs/types/int.html), 'numbers' => \[[string](/API_docs/types/string.html)\], \];<a name="account.simBindChallenge"></a>  
+
+***
+<br><br>[$account.simBindNonce](/API_docs/constructors/account.simBindNonce.html) = \['nonce' => [string](/API_docs/types/string.html), 'expires' => [int](/API_docs/types/int.html), \];<a name="account.simBindNonce"></a>  
+
+***
+<br><br>[$account.simBindState](/API_docs/constructors/account.simBindState.html) = \['bound' => [Bool](/API_docs/types/Bool.html), 'primary' => [Bool](/API_docs/types/Bool.html), 'weak' => [Bool](/API_docs/types/Bool.html), 'required' => [Bool](/API_docs/types/Bool.html), 'restricted' => [Bool](/API_docs/types/Bool.html), 'limited' => [Bool](/API_docs/types/Bool.html), 'until_date' => [int](/API_docs/types/int.html), 'prompt' => [SimBindPrompt](/API_docs/types/SimBindPrompt.html), 'next_check' => [int](/API_docs/types/int.html), 'last_seq' => [long](/API_docs/types/long.html), \];<a name="account.simBindState"></a>  
 
 ***
 <br><br>[$account.takeout](/API_docs/constructors/account.takeout.html) = \['id' => [long](/API_docs/types/long.html), \];<a name="account.takeout"></a>  
@@ -132,6 +138,27 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 
 ***
 <br><br>[$accountDaysTTL](/API_docs/constructors/accountDaysTTL.html) = \['days' => [int](/API_docs/types/int.html), \];<a name="accountDaysTTL"></a>  
+
+***
+<br><br>[$agent.models](/API_docs/constructors/agent.models.html) = \['models' => \[[agent.Model](/API_docs/types/agent.Model.html)\], 'next_offset' => [string](/API_docs/types/string.html), \];<a name="agent.models"></a>  
+
+***
+<br><br>[$agent.providerKey](/API_docs/constructors/agent.providerKey.html) = \['provider' => [string](/API_docs/types/string.html), 'key_last4' => [string](/API_docs/types/string.html), 'date_connected' => [int](/API_docs/types/int.html), \];<a name="agent.providerKey"></a>  
+
+***
+<br><br>[$agent.providers](/API_docs/constructors/agent.providers.html) = \['hash' => [long](/API_docs/types/long.html), 'providers' => \[[agent.Provider](/API_docs/types/agent.Provider.html)\], \];<a name="agent.providers"></a>  
+
+***
+<br><br>[$agent.providersNotModified](/API_docs/constructors/agent.providersNotModified.html) = \[\];<a name="agent.providersNotModified"></a>  
+
+***
+<br><br>[$agent.settings](/API_docs/constructors/agent.settings.html) = \['effort_supported' => [Bool](/API_docs/types/Bool.html), 'keys' => \[[agent.ProviderKey](/API_docs/types/agent.ProviderKey.html)\], 'active_provider' => [string](/API_docs/types/string.html), 'model' => [string](/API_docs/types/string.html), 'model_name' => [string](/API_docs/types/string.html), 'effort' => [string](/API_docs/types/string.html), \];<a name="agent.settings"></a>  
+
+***
+<br><br>[$agentModel](/API_docs/constructors/agentModel.html) = \['effort_supported' => [Bool](/API_docs/types/Bool.html), 'id' => [string](/API_docs/types/string.html), 'name' => [string](/API_docs/types/string.html), 'description' => [string](/API_docs/types/string.html), 'icon_emoji_id' => [long](/API_docs/types/long.html), \];<a name="agentModel"></a>  
+
+***
+<br><br>[$agentProvider](/API_docs/constructors/agentProvider.html) = \['models_searchable' => [Bool](/API_docs/types/Bool.html), 'id' => [string](/API_docs/types/string.html), 'title' => [string](/API_docs/types/string.html), 'vendor' => [string](/API_docs/types/string.html), 'key_url' => [string](/API_docs/types/string.html), 'icon_emoji_id' => [long](/API_docs/types/long.html), \];<a name="agentProvider"></a>  
 
 ***
 <br><br>[$aiComposeTone](/API_docs/constructors/aiComposeTone.html) = \['creator' => [Bool](/API_docs/types/Bool.html), 'id' => [long](/API_docs/types/long.html), 'access_hash' => [long](/API_docs/types/long.html), 'slug' => [string](/API_docs/types/string.html), 'title' => [string](/API_docs/types/string.html), 'emoji_id' => [long](/API_docs/types/long.html), 'prompt' => [string](/API_docs/types/string.html), 'installs_count' => [int](/API_docs/types/int.html), 'author_id' => [long](/API_docs/types/long.html), 'example_english' => [AiComposeToneExample](/API_docs/types/AiComposeToneExample.html), \];<a name="aiComposeTone"></a>  
@@ -188,7 +215,7 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 <br><br>[$auth.authorization](/API_docs/constructors/auth.authorization.html) = \['setup_password_required' => [Bool](/API_docs/types/Bool.html), 'otherwise_relogin_days' => [int](/API_docs/types/int.html), 'tmp_sessions' => [int](/API_docs/types/int.html), 'future_auth_token' => [bytes](/API_docs/types/bytes.html), 'user' => [User](/API_docs/types/User.html), \];<a name="auth.authorization"></a>  
 
 ***
-<br><br>[$auth.authorizationSignUpRequired](/API_docs/constructors/auth.authorizationSignUpRequired.html) = \['terms_of_service' => [help.TermsOfService](/API_docs/types/help.TermsOfService.html), \];<a name="auth.authorizationSignUpRequired"></a>  
+<br><br>[$auth.authorizationSignUpRequired](/API_docs/constructors/auth.authorizationSignUpRequired.html) = \['sim_check_required' => [Bool](/API_docs/types/Bool.html), 'terms_of_service' => [help.TermsOfService](/API_docs/types/help.TermsOfService.html), \];<a name="auth.authorizationSignUpRequired"></a>  
 
 ***
 <br><br>[$auth.codeTypeCall](/API_docs/constructors/auth.codeTypeCall.html) = \[\];<a name="auth.codeTypeCall"></a>  
@@ -272,7 +299,7 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 <br><br>[$auth.sentCodeTypeSmsWord](/API_docs/constructors/auth.sentCodeTypeSmsWord.html) = \['beginning' => [string](/API_docs/types/string.html), \];<a name="auth.sentCodeTypeSmsWord"></a>  
 
 ***
-<br><br>[$authorization](/API_docs/constructors/authorization.html) = \['current' => [Bool](/API_docs/types/Bool.html), 'official_app' => [Bool](/API_docs/types/Bool.html), 'password_pending' => [Bool](/API_docs/types/Bool.html), 'encrypted_requests_disabled' => [Bool](/API_docs/types/Bool.html), 'call_requests_disabled' => [Bool](/API_docs/types/Bool.html), 'unconfirmed' => [Bool](/API_docs/types/Bool.html), 'hash' => [long](/API_docs/types/long.html), 'device_model' => [string](/API_docs/types/string.html), 'platform' => [string](/API_docs/types/string.html), 'system_version' => [string](/API_docs/types/string.html), 'api_id' => [int](/API_docs/types/int.html), 'app_name' => [string](/API_docs/types/string.html), 'app_version' => [string](/API_docs/types/string.html), 'date_created' => [int](/API_docs/types/int.html), 'date_active' => [int](/API_docs/types/int.html), 'ip' => [string](/API_docs/types/string.html), 'country' => [string](/API_docs/types/string.html), 'region' => [string](/API_docs/types/string.html), \];<a name="authorization"></a>  
+<br><br>[$authorization](/API_docs/constructors/authorization.html) = \['current' => [Bool](/API_docs/types/Bool.html), 'official_app' => [Bool](/API_docs/types/Bool.html), 'password_pending' => [Bool](/API_docs/types/Bool.html), 'encrypted_requests_disabled' => [Bool](/API_docs/types/Bool.html), 'call_requests_disabled' => [Bool](/API_docs/types/Bool.html), 'unconfirmed' => [Bool](/API_docs/types/Bool.html), 'sim_bind_primary' => [Bool](/API_docs/types/Bool.html), 'hash' => [long](/API_docs/types/long.html), 'device_model' => [string](/API_docs/types/string.html), 'platform' => [string](/API_docs/types/string.html), 'system_version' => [string](/API_docs/types/string.html), 'api_id' => [int](/API_docs/types/int.html), 'app_name' => [string](/API_docs/types/string.html), 'app_version' => [string](/API_docs/types/string.html), 'date_created' => [int](/API_docs/types/int.html), 'date_active' => [int](/API_docs/types/int.html), 'ip' => [string](/API_docs/types/string.html), 'country' => [string](/API_docs/types/string.html), 'region' => [string](/API_docs/types/string.html), \];<a name="authorization"></a>  
 
 ***
 <br><br>[$autoDownloadSettings](/API_docs/constructors/autoDownloadSettings.html) = \['disabled' => [Bool](/API_docs/types/Bool.html), 'video_preload_large' => [Bool](/API_docs/types/Bool.html), 'audio_preload_next' => [Bool](/API_docs/types/Bool.html), 'phonecalls_less_data' => [Bool](/API_docs/types/Bool.html), 'stories_preload' => [Bool](/API_docs/types/Bool.html), 'photo_size_max' => [int](/API_docs/types/int.html), 'video_size_max' => [long](/API_docs/types/long.html), 'file_size_max' => [long](/API_docs/types/long.html), 'video_upload_maxbitrate' => [int](/API_docs/types/int.html), 'small_queue_active_operations_max' => [int](/API_docs/types/int.html), 'large_queue_active_operations_max' => [int](/API_docs/types/int.html), \];<a name="autoDownloadSettings"></a>  
@@ -359,7 +386,7 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 <br><br>[$botInfo](/API_docs/constructors/botInfo.html) = \['has_preview_medias' => [Bool](/API_docs/types/Bool.html), 'user_id' => [long](/API_docs/types/long.html), 'description' => [string](/API_docs/types/string.html), 'description_photo' => [Photo](/API_docs/types/Photo.html), 'description_document' => [Document](/API_docs/types/Document.html), 'commands' => \[[BotCommand](/API_docs/types/BotCommand.html)\], 'menu_button' => [BotMenuButton](/API_docs/types/BotMenuButton.html), 'privacy_policy_url' => [string](/API_docs/types/string.html), 'app_settings' => [BotAppSettings](/API_docs/types/BotAppSettings.html), 'verifier_settings' => [BotVerifierSettings](/API_docs/types/BotVerifierSettings.html), \];<a name="botInfo"></a>  
 
 ***
-<br><br>[$botInlineMediaResult](/API_docs/constructors/botInlineMediaResult.html) = \['id' => [string](/API_docs/types/string.html), 'type' => [string](/API_docs/types/string.html), 'photo' => [Photo](/API_docs/types/Photo.html), 'document' => [Document](/API_docs/types/Document.html), 'title' => [string](/API_docs/types/string.html), 'description' => [string](/API_docs/types/string.html), 'send_message' => [BotInlineMessage](/API_docs/types/BotInlineMessage.html), \];<a name="botInlineMediaResult"></a>  
+<br><br>[$botInlineMediaResult](/API_docs/constructors/botInlineMediaResult.html) = \['transcribed' => [Bool](/API_docs/types/Bool.html), 'id' => [string](/API_docs/types/string.html), 'type' => [string](/API_docs/types/string.html), 'photo' => [Photo](/API_docs/types/Photo.html), 'document' => [Document](/API_docs/types/Document.html), 'title' => [string](/API_docs/types/string.html), 'description' => [string](/API_docs/types/string.html), 'transcription_timestamps' => \[[TranscriptionTimestamp](/API_docs/types/TranscriptionTimestamp.html)\], 'send_message' => [BotInlineMessage](/API_docs/types/BotInlineMessage.html), \];<a name="botInlineMediaResult"></a>  
 
 ***
 <br><br>[$botInlineMessageMediaAuto](/API_docs/constructors/botInlineMessageMediaAuto.html) = \['invert_media' => [Bool](/API_docs/types/Bool.html), 'message' => [string](/API_docs/types/string.html), 'entities' => \[[MessageEntity](/API_docs/types/MessageEntity.html)\], 'reply_markup' => [ReplyMarkup](/API_docs/types/ReplyMarkup.html), \];<a name="botInlineMessageMediaAuto"></a>  
@@ -836,7 +863,7 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 <br><br>[$chatlists.exportedInvites](/API_docs/constructors/chatlists.exportedInvites.html) = \['invites' => \[[ExportedChatlistInvite](/API_docs/types/ExportedChatlistInvite.html)\], 'chats' => \[[Chat](/API_docs/types/Chat.html)\], 'users' => \[[User](/API_docs/types/User.html)\], \];<a name="chatlists.exportedInvites"></a>  
 
 ***
-<br><br>[$codeSettings](/API_docs/constructors/codeSettings.html) = \['allow_flashcall' => [Bool](/API_docs/types/Bool.html), 'current_number' => [Bool](/API_docs/types/Bool.html), 'allow_app_hash' => [Bool](/API_docs/types/Bool.html), 'allow_missed_call' => [Bool](/API_docs/types/Bool.html), 'allow_firebase' => [Bool](/API_docs/types/Bool.html), 'unknown_number' => [Bool](/API_docs/types/Bool.html), 'logout_tokens' => \[[bytes](/API_docs/types/bytes.html)\], 'token' => [string](/API_docs/types/string.html), 'app_sandbox' => [Bool](/API_docs/types/Bool.html), \];<a name="codeSettings"></a>  
+<br><br>[$codeSettings](/API_docs/constructors/codeSettings.html) = \['allow_flashcall' => [Bool](/API_docs/types/Bool.html), 'current_number' => [Bool](/API_docs/types/Bool.html), 'allow_app_hash' => [Bool](/API_docs/types/Bool.html), 'allow_missed_call' => [Bool](/API_docs/types/Bool.html), 'allow_firebase' => [Bool](/API_docs/types/Bool.html), 'unknown_number' => [Bool](/API_docs/types/Bool.html), 'logout_tokens' => \[[bytes](/API_docs/types/bytes.html)\], 'token' => [string](/API_docs/types/string.html), 'app_sandbox' => [Bool](/API_docs/types/Bool.html), 'sim_status' => [InputSimStatus](/API_docs/types/InputSimStatus.html), \];<a name="codeSettings"></a>  
 
 ***
 <br><br>[$communities.participantJoinedChats](/API_docs/constructors/communities.participantJoinedChats.html) = \['creator_chat_ids' => \[[long](/API_docs/types/long.html)\], 'joined_chat_ids' => \[[long](/API_docs/types/long.html)\], 'chats' => \[[Chat](/API_docs/types/Chat.html)\], 'users' => \[[User](/API_docs/types/User.html)\], \];<a name="communities.participantJoinedChats"></a>  
@@ -1166,7 +1193,7 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 <br><br>[$ephemeral.welcomeMessagesNotModified](/API_docs/constructors/ephemeral.welcomeMessagesNotModified.html) = \[\];<a name="ephemeral.welcomeMessagesNotModified"></a>  
 
 ***
-<br><br>[$ephemeralMessage](/API_docs/constructors/ephemeralMessage.html) = \['out' => [Bool](/API_docs/types/Bool.html), 'welcome_template' => [Bool](/API_docs/types/Bool.html), 'invert_media' => [Bool](/API_docs/types/Bool.html), 'noforwards' => [Bool](/API_docs/types/Bool.html), 'id' => [int](/API_docs/types/int.html), 'from_id' => [Peer](/API_docs/types/Peer.html), 'peer_id' => [Peer](/API_docs/types/Peer.html), 'receiver_id' => [long](/API_docs/types/long.html), 'top_msg_id' => [int](/API_docs/types/int.html), 'date' => [int](/API_docs/types/int.html), 'message' => [string](/API_docs/types/string.html), 'entities' => \[[MessageEntity](/API_docs/types/MessageEntity.html)\], 'media' => [MessageMedia](/API_docs/types/MessageMedia.html), 'reply_markup' => [ReplyMarkup](/API_docs/types/ReplyMarkup.html), 'reply_to' => [MessageReplyHeader](/API_docs/types/MessageReplyHeader.html), 'rich_message' => [RichMessage](/API_docs/types/RichMessage.html), 'chat_instance' => [long](/API_docs/types/long.html), 'anchor_msg_id' => [int](/API_docs/types/int.html), \];<a name="ephemeralMessage"></a>  
+<br><br>[$ephemeralMessage](/API_docs/constructors/ephemeralMessage.html) = \['out' => [Bool](/API_docs/types/Bool.html), 'welcome_template' => [Bool](/API_docs/types/Bool.html), 'invert_media' => [Bool](/API_docs/types/Bool.html), 'noforwards' => [Bool](/API_docs/types/Bool.html), 'transcribed' => [Bool](/API_docs/types/Bool.html), 'id' => [int](/API_docs/types/int.html), 'from_id' => [Peer](/API_docs/types/Peer.html), 'peer_id' => [Peer](/API_docs/types/Peer.html), 'receiver_id' => [long](/API_docs/types/long.html), 'top_msg_id' => [int](/API_docs/types/int.html), 'date' => [int](/API_docs/types/int.html), 'message' => [string](/API_docs/types/string.html), 'transcription_timestamps' => \[[TranscriptionTimestamp](/API_docs/types/TranscriptionTimestamp.html)\], 'entities' => \[[MessageEntity](/API_docs/types/MessageEntity.html)\], 'media' => [MessageMedia](/API_docs/types/MessageMedia.html), 'reply_markup' => [ReplyMarkup](/API_docs/types/ReplyMarkup.html), 'reply_to' => [MessageReplyHeader](/API_docs/types/MessageReplyHeader.html), 'rich_message' => [RichMessage](/API_docs/types/RichMessage.html), 'chat_instance' => [long](/API_docs/types/long.html), 'anchor_msg_id' => [int](/API_docs/types/int.html), \];<a name="ephemeralMessage"></a>  
 
 ***
 <br><br>[$error](/API_docs/constructors/error.html) = \['code' => [int](/API_docs/types/int.html), 'text' => [string](/API_docs/types/string.html), \];<a name="error"></a>  
@@ -1256,7 +1283,13 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 <br><br>[$foundStory](/API_docs/constructors/foundStory.html) = \['peer' => [long](/API_docs/types/long.html), 'story' => [StoryItem](/API_docs/types/StoryItem.html), \];<a name="foundStory"></a>  
 
 ***
-<br><br>[$fragment.collectibleInfo](/API_docs/constructors/fragment.collectibleInfo.html) = \['purchase_date' => [int](/API_docs/types/int.html), 'currency' => [string](/API_docs/types/string.html), 'amount' => [long](/API_docs/types/long.html), 'crypto_currency' => [string](/API_docs/types/string.html), 'crypto_amount' => [long](/API_docs/types/long.html), 'url' => [string](/API_docs/types/string.html), \];<a name="fragment.collectibleInfo"></a>  
+<br><br>[$fragment.assignUsernameResultAssigned](/API_docs/constructors/fragment.assignUsernameResultAssigned.html) = \[\];<a name="fragment.assignUsernameResultAssigned"></a>  
+
+***
+<br><br>[$fragment.assignUsernameResultWallet](/API_docs/constructors/fragment.assignUsernameResultWallet.html) = \['nft_address' => [string](/API_docs/types/string.html), 'payload' => [bytes](/API_docs/types/bytes.html), 'amount' => [long](/API_docs/types/long.html), \];<a name="fragment.assignUsernameResultWallet"></a>  
+
+***
+<br><br>[$fragment.collectibleInfo](/API_docs/constructors/fragment.collectibleInfo.html) = \['bot_allowed' => [Bool](/API_docs/types/Bool.html), 'is_assigned_to_my_wallet' => [Bool](/API_docs/types/Bool.html), 'backdrop' => [ShareThemeBackdropOption](/API_docs/types/ShareThemeBackdropOption.html), 'assigned_to' => [Peer](/API_docs/types/Peer.html), 'owner_address' => [string](/API_docs/types/string.html), 'purchase_date' => [int](/API_docs/types/int.html), 'currency' => [string](/API_docs/types/string.html), 'amount' => [long](/API_docs/types/long.html), 'crypto_currency' => [string](/API_docs/types/string.html), 'crypto_amount' => [long](/API_docs/types/long.html), 'url' => [string](/API_docs/types/string.html), 'chats' => \[[Chat](/API_docs/types/Chat.html)\], 'users' => \[[User](/API_docs/types/User.html)\], \];<a name="fragment.collectibleInfo"></a>  
 
 ***
 <br><br>[$game](/API_docs/constructors/game.html) = \['id' => [long](/API_docs/types/long.html), 'access_hash' => [long](/API_docs/types/long.html), 'short_name' => [string](/API_docs/types/string.html), 'title' => [string](/API_docs/types/string.html), 'description' => [string](/API_docs/types/string.html), 'photo' => [Photo](/API_docs/types/Photo.html), 'document' => [Document](/API_docs/types/Document.html), \];<a name="game"></a>  
@@ -1517,7 +1550,7 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 <br><br>[$inputBotInlineResult](/API_docs/constructors/inputBotInlineResult.html) = \['id' => [string](/API_docs/types/string.html), 'type' => [string](/API_docs/types/string.html), 'title' => [string](/API_docs/types/string.html), 'description' => [string](/API_docs/types/string.html), 'url' => [string](/API_docs/types/string.html), 'thumb' => [InputWebDocument](/API_docs/types/InputWebDocument.html), 'content' => [InputWebDocument](/API_docs/types/InputWebDocument.html), 'send_message' => [InputBotInlineMessage](/API_docs/types/InputBotInlineMessage.html), \];<a name="inputBotInlineResult"></a>  
 
 ***
-<br><br>[$inputBotInlineResultDocument](/API_docs/constructors/inputBotInlineResultDocument.html) = \['id' => [string](/API_docs/types/string.html), 'type' => [string](/API_docs/types/string.html), 'title' => [string](/API_docs/types/string.html), 'description' => [string](/API_docs/types/string.html), 'document' => [InputDocument](/API_docs/types/InputDocument.html), 'send_message' => [InputBotInlineMessage](/API_docs/types/InputBotInlineMessage.html), \];<a name="inputBotInlineResultDocument"></a>  
+<br><br>[$inputBotInlineResultDocument](/API_docs/constructors/inputBotInlineResultDocument.html) = \['transcribed' => [Bool](/API_docs/types/Bool.html), 'id' => [string](/API_docs/types/string.html), 'type' => [string](/API_docs/types/string.html), 'title' => [string](/API_docs/types/string.html), 'description' => [string](/API_docs/types/string.html), 'transcription_timestamps' => \[[TranscriptionTimestamp](/API_docs/types/TranscriptionTimestamp.html)\], 'document' => [InputDocument](/API_docs/types/InputDocument.html), 'send_message' => [InputBotInlineMessage](/API_docs/types/InputBotInlineMessage.html), \];<a name="inputBotInlineResultDocument"></a>  
 
 ***
 <br><br>[$inputBotInlineResultGame](/API_docs/constructors/inputBotInlineResultGame.html) = \['id' => [string](/API_docs/types/string.html), 'short_name' => [string](/API_docs/types/string.html), 'send_message' => [InputBotInlineMessage](/API_docs/types/InputBotInlineMessage.html), \];<a name="inputBotInlineResultGame"></a>  
@@ -2141,7 +2174,16 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 <br><br>[$inputSimBindDiagnosticSubscription](/API_docs/constructors/inputSimBindDiagnosticSubscription.html) = \['subscription_id' => [int](/API_docs/types/int.html), 'slot_index' => [int](/API_docs/types/int.html), 'sim_state' => [int](/API_docs/types/int.html), 'home_mcc_mnc' => [string](/API_docs/types/string.html), \];<a name="inputSimBindDiagnosticSubscription"></a>  
 
 ***
+<br><br>[$inputSimEnvironment](/API_docs/constructors/inputSimEnvironment.html) = \['wifi' => [Bool](/API_docs/types/Bool.html), 'cellular' => [Bool](/API_docs/types/Bool.html), 'vpn' => [Bool](/API_docs/types/Bool.html), 'roaming' => [Bool](/API_docs/types/Bool.html), 'airplane' => [Bool](/API_docs/types/Bool.html), 'network_mcc_mnc' => [string](/API_docs/types/string.html), \];<a name="inputSimEnvironment"></a>  
+
+***
 <br><br>[$inputSimInfo](/API_docs/constructors/inputSimInfo.html) = \['ambiguous' => [Bool](/API_docs/types/Bool.html), 'subscription_id' => [int](/API_docs/types/int.html), 'carrier' => [string](/API_docs/types/string.html), 'ios_token' => [string](/API_docs/types/string.html), \];<a name="inputSimInfo"></a>  
+
+***
+<br><br>[$inputSimSlot](/API_docs/constructors/inputSimSlot.html) = \['embedded' => [Bool](/API_docs/types/Bool.html), 'number_readable' => [Bool](/API_docs/types/Bool.html), 'number_matches' => [Bool](/API_docs/types/Bool.html), 'data_default' => [Bool](/API_docs/types/Bool.html), 'slot_index' => [int](/API_docs/types/int.html), 'sim_state' => [int](/API_docs/types/int.html), 'subscription_id' => [int](/API_docs/types/int.html), 'home_mcc_mnc' => [string](/API_docs/types/string.html), 'carrier' => [string](/API_docs/types/string.html), \];<a name="inputSimSlot"></a>  
+
+***
+<br><br>[$inputSimStatus](/API_docs/constructors/inputSimStatus.html) = \['fresh' => [Bool](/API_docs/types/Bool.html), 'ambiguous' => [Bool](/API_docs/types/Bool.html), 'permission_prompted' => [Bool](/API_docs/types/Bool.html), 'status' => [SimMatchStatus](/API_docs/types/SimMatchStatus.html), 'trigger' => [string](/API_docs/types/string.html), 'seq' => [long](/API_docs/types/long.html), 'check_date' => [int](/API_docs/types/int.html), 'matched_subscription_id' => [int](/API_docs/types/int.html), 'slots' => \[[InputSimSlot](/API_docs/types/InputSimSlot.html)\], 'active_subscription_count' => [int](/API_docs/types/int.html), 'env' => [InputSimEnvironment](/API_docs/types/InputSimEnvironment.html), 'ios_auth_status' => [string](/API_docs/types/string.html), 'ios_hint' => [string](/API_docs/types/string.html), \];<a name="inputSimStatus"></a>  
 
 ***
 <br><br>[$inputSingleMedia](/API_docs/constructors/inputSingleMedia.html) = \['media' => [InputMedia](/API_docs/types/InputMedia.html), 'message' => [string](/API_docs/types/string.html), 'entities' => \[[MessageEntity](/API_docs/types/MessageEntity.html)\], \];<a name="inputSingleMedia"></a>  
@@ -2381,7 +2423,7 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 <br><br>[$mediaAreaWeather](/API_docs/constructors/mediaAreaWeather.html) = \['coordinates' => [MediaAreaCoordinates](/API_docs/types/MediaAreaCoordinates.html), 'emoji' => [string](/API_docs/types/string.html), 'temperature_c' => [double](/API_docs/types/double.html), 'color' => [int](/API_docs/types/int.html), \];<a name="mediaAreaWeather"></a>  
 
 ***
-<br><br>[$message](/API_docs/constructors/message.html) = \['out' => [Bool](/API_docs/types/Bool.html), 'mentioned' => [Bool](/API_docs/types/Bool.html), 'media_unread' => [Bool](/API_docs/types/Bool.html), 'silent' => [Bool](/API_docs/types/Bool.html), 'post' => [Bool](/API_docs/types/Bool.html), 'from_scheduled' => [Bool](/API_docs/types/Bool.html), 'legacy' => [Bool](/API_docs/types/Bool.html), 'edit_hide' => [Bool](/API_docs/types/Bool.html), 'pinned' => [Bool](/API_docs/types/Bool.html), 'noforwards' => [Bool](/API_docs/types/Bool.html), 'invert_media' => [Bool](/API_docs/types/Bool.html), 'offline' => [Bool](/API_docs/types/Bool.html), 'video_processing_pending' => [Bool](/API_docs/types/Bool.html), 'paid_suggested_post_stars' => [Bool](/API_docs/types/Bool.html), 'paid_suggested_post_ton' => [Bool](/API_docs/types/Bool.html), 'id' => [int](/API_docs/types/int.html), 'from_id' => [Peer](/API_docs/types/Peer.html), 'from_boosts_applied' => [int](/API_docs/types/int.html), 'from_rank' => [string](/API_docs/types/string.html), 'peer_id' => [Peer](/API_docs/types/Peer.html), 'saved_peer_id' => [Peer](/API_docs/types/Peer.html), 'fwd_from' => [MessageFwdHeader](/API_docs/types/MessageFwdHeader.html), 'via_bot_id' => [long](/API_docs/types/long.html), 'via_business_bot_id' => [long](/API_docs/types/long.html), 'guestchat_via_from' => [Peer](/API_docs/types/Peer.html), 'reply_to' => [MessageReplyHeader](/API_docs/types/MessageReplyHeader.html), 'date' => [int](/API_docs/types/int.html), 'message' => [string](/API_docs/types/string.html), 'media' => [MessageMedia](/API_docs/types/MessageMedia.html), 'reply_markup' => [ReplyMarkup](/API_docs/types/ReplyMarkup.html), 'entities' => \[[MessageEntity](/API_docs/types/MessageEntity.html)\], 'views' => [int](/API_docs/types/int.html), 'forwards' => [int](/API_docs/types/int.html), 'replies' => [MessageReplies](/API_docs/types/MessageReplies.html), 'edit_date' => [int](/API_docs/types/int.html), 'post_author' => [string](/API_docs/types/string.html), 'grouped_id' => [long](/API_docs/types/long.html), 'reactions' => [MessageReactions](/API_docs/types/MessageReactions.html), 'restriction_reason' => \[[RestrictionReason](/API_docs/types/RestrictionReason.html)\], 'ttl_period' => [int](/API_docs/types/int.html), 'quick_reply_shortcut_id' => [int](/API_docs/types/int.html), 'effect' => [long](/API_docs/types/long.html), 'factcheck' => [FactCheck](/API_docs/types/FactCheck.html), 'report_delivery_until_date' => [int](/API_docs/types/int.html), 'paid_message_stars' => [long](/API_docs/types/long.html), 'suggested_post' => [SuggestedPost](/API_docs/types/SuggestedPost.html), 'schedule_repeat_period' => [int](/API_docs/types/int.html), 'summary_from_language' => [string](/API_docs/types/string.html), 'rich_message' => [RichMessage](/API_docs/types/RichMessage.html), \];<a name="message"></a>  
+<br><br>[$message](/API_docs/constructors/message.html) = \['out' => [Bool](/API_docs/types/Bool.html), 'mentioned' => [Bool](/API_docs/types/Bool.html), 'media_unread' => [Bool](/API_docs/types/Bool.html), 'silent' => [Bool](/API_docs/types/Bool.html), 'post' => [Bool](/API_docs/types/Bool.html), 'from_scheduled' => [Bool](/API_docs/types/Bool.html), 'legacy' => [Bool](/API_docs/types/Bool.html), 'edit_hide' => [Bool](/API_docs/types/Bool.html), 'pinned' => [Bool](/API_docs/types/Bool.html), 'noforwards' => [Bool](/API_docs/types/Bool.html), 'invert_media' => [Bool](/API_docs/types/Bool.html), 'offline' => [Bool](/API_docs/types/Bool.html), 'video_processing_pending' => [Bool](/API_docs/types/Bool.html), 'paid_suggested_post_stars' => [Bool](/API_docs/types/Bool.html), 'paid_suggested_post_ton' => [Bool](/API_docs/types/Bool.html), 'transcribed' => [Bool](/API_docs/types/Bool.html), 'id' => [int](/API_docs/types/int.html), 'from_id' => [Peer](/API_docs/types/Peer.html), 'from_boosts_applied' => [int](/API_docs/types/int.html), 'from_rank' => [string](/API_docs/types/string.html), 'peer_id' => [Peer](/API_docs/types/Peer.html), 'saved_peer_id' => [Peer](/API_docs/types/Peer.html), 'fwd_from' => [MessageFwdHeader](/API_docs/types/MessageFwdHeader.html), 'via_bot_id' => [long](/API_docs/types/long.html), 'via_business_bot_id' => [long](/API_docs/types/long.html), 'guestchat_via_from' => [Peer](/API_docs/types/Peer.html), 'reply_to' => [MessageReplyHeader](/API_docs/types/MessageReplyHeader.html), 'date' => [int](/API_docs/types/int.html), 'message' => [string](/API_docs/types/string.html), 'transcription_timestamps' => \[[TranscriptionTimestamp](/API_docs/types/TranscriptionTimestamp.html)\], 'media' => [MessageMedia](/API_docs/types/MessageMedia.html), 'reply_markup' => [ReplyMarkup](/API_docs/types/ReplyMarkup.html), 'entities' => \[[MessageEntity](/API_docs/types/MessageEntity.html)\], 'views' => [int](/API_docs/types/int.html), 'forwards' => [int](/API_docs/types/int.html), 'replies' => [MessageReplies](/API_docs/types/MessageReplies.html), 'edit_date' => [int](/API_docs/types/int.html), 'post_author' => [string](/API_docs/types/string.html), 'grouped_id' => [long](/API_docs/types/long.html), 'reactions' => [MessageReactions](/API_docs/types/MessageReactions.html), 'restriction_reason' => \[[RestrictionReason](/API_docs/types/RestrictionReason.html)\], 'ttl_period' => [int](/API_docs/types/int.html), 'quick_reply_shortcut_id' => [int](/API_docs/types/int.html), 'effect' => [long](/API_docs/types/long.html), 'factcheck' => [FactCheck](/API_docs/types/FactCheck.html), 'report_delivery_until_date' => [int](/API_docs/types/int.html), 'paid_message_stars' => [long](/API_docs/types/long.html), 'suggested_post' => [SuggestedPost](/API_docs/types/SuggestedPost.html), 'schedule_repeat_period' => [int](/API_docs/types/int.html), 'summary_from_language' => [string](/API_docs/types/string.html), 'rich_message' => [RichMessage](/API_docs/types/RichMessage.html), \];<a name="message"></a>  
 
 ***
 <br><br>[$messageActionBoostApply](/API_docs/constructors/messageActionBoostApply.html) = \['boosts' => [int](/API_docs/types/int.html), \];<a name="messageActionBoostApply"></a>  
@@ -3065,7 +3107,7 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 <br><br>[$messages.stickersNotModified](/API_docs/constructors/messages.stickersNotModified.html) = \[\];<a name="messages.stickersNotModified"></a>  
 
 ***
-<br><br>[$messages.transcribedAudio](/API_docs/constructors/messages.transcribedAudio.html) = \['pending' => [Bool](/API_docs/types/Bool.html), 'transcription_id' => [long](/API_docs/types/long.html), 'text' => [string](/API_docs/types/string.html), 'trial_remains_num' => [int](/API_docs/types/int.html), 'trial_remains_until_date' => [int](/API_docs/types/int.html), \];<a name="messages.transcribedAudio"></a>  
+<br><br>[$messages.transcribedAudio](/API_docs/constructors/messages.transcribedAudio.html) = \['pending' => [Bool](/API_docs/types/Bool.html), 'transcription_id' => [long](/API_docs/types/long.html), 'text' => [string](/API_docs/types/string.html), 'trial_remains_num' => [int](/API_docs/types/int.html), 'trial_remains_until_date' => [int](/API_docs/types/int.html), 'timestamps' => \[[TranscriptionTimestamp](/API_docs/types/TranscriptionTimestamp.html)\], \];<a name="messages.transcribedAudio"></a>  
 
 ***
 <br><br>[$messages.translateResult](/API_docs/constructors/messages.translateResult.html) = \['result' => \[[TextWithEntities](/API_docs/types/TextWithEntities.html)\], \];<a name="messages.translateResult"></a>  
@@ -3383,7 +3425,7 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 <br><br>[$payments.paymentVerificationNeeded](/API_docs/constructors/payments.paymentVerificationNeeded.html) = \['url' => [string](/API_docs/types/string.html), \];<a name="payments.paymentVerificationNeeded"></a>  
 
 ***
-<br><br>[$payments.resaleStarGifts](/API_docs/constructors/payments.resaleStarGifts.html) = \['count' => [int](/API_docs/types/int.html), 'gifts' => \[[StarGift](/API_docs/types/StarGift.html)\], 'next_offset' => [string](/API_docs/types/string.html), 'attributes' => \[[StarGiftAttribute](/API_docs/types/StarGiftAttribute.html)\], 'attributes_hash' => [long](/API_docs/types/long.html), 'chats' => \[[Chat](/API_docs/types/Chat.html)\], 'counters' => \[[StarGiftAttributeCounter](/API_docs/types/StarGiftAttributeCounter.html)\], 'users' => \[[User](/API_docs/types/User.html)\], \];<a name="payments.resaleStarGifts"></a>  
+<br><br>[$payments.resaleStarGifts](/API_docs/constructors/payments.resaleStarGifts.html) = \['count' => [int](/API_docs/types/int.html), 'gifts' => \[[StarGift](/API_docs/types/StarGift.html)\], 'next_offset' => [string](/API_docs/types/string.html), 'attributes' => \[[StarGiftAttribute](/API_docs/types/StarGiftAttribute.html)\], 'attributes_hash' => [long](/API_docs/types/long.html), 'chats' => \[[Chat](/API_docs/types/Chat.html)\], 'counters' => \[[StarGiftAttributeCounter](/API_docs/types/StarGiftAttributeCounter.html)\], 'unlisted_count' => [int](/API_docs/types/int.html), 'users' => \[[User](/API_docs/types/User.html)\], \];<a name="payments.resaleStarGifts"></a>  
 
 ***
 <br><br>[$payments.savedInfo](/API_docs/constructors/payments.savedInfo.html) = \['has_saved_credentials' => [Bool](/API_docs/types/Bool.html), 'saved_info' => [PaymentRequestedInfo](/API_docs/types/PaymentRequestedInfo.html), \];<a name="payments.savedInfo"></a>  
@@ -3462,6 +3504,9 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 
 ***
 <br><br>[$payments.uniqueStarGiftValueInfo](/API_docs/constructors/payments.uniqueStarGiftValueInfo.html) = \['last_sale_on_fragment' => [Bool](/API_docs/types/Bool.html), 'value_is_average' => [Bool](/API_docs/types/Bool.html), 'currency' => [string](/API_docs/types/string.html), 'value' => [long](/API_docs/types/long.html), 'initial_sale_date' => [int](/API_docs/types/int.html), 'initial_sale_stars' => [long](/API_docs/types/long.html), 'initial_sale_price' => [long](/API_docs/types/long.html), 'last_sale_date' => [int](/API_docs/types/int.html), 'last_sale_price' => [long](/API_docs/types/long.html), 'floor_price' => [long](/API_docs/types/long.html), 'average_price' => [long](/API_docs/types/long.html), 'listed_count' => [int](/API_docs/types/int.html), 'fragment_listed_count' => [int](/API_docs/types/int.html), 'fragment_listed_url' => [string](/API_docs/types/string.html), \];<a name="payments.uniqueStarGiftValueInfo"></a>  
+
+***
+<br><br>[$payments.unlistedStarGifts](/API_docs/constructors/payments.unlistedStarGifts.html) = \['count' => [int](/API_docs/types/int.html), 'gifts' => \[[StarGift](/API_docs/types/StarGift.html)\], 'next_offset' => [string](/API_docs/types/string.html), 'chats' => \[[Chat](/API_docs/types/Chat.html)\], 'users' => \[[User](/API_docs/types/User.html)\], \];<a name="payments.unlistedStarGifts"></a>  
 
 ***
 <br><br>[$payments.validatedRequestedInfo](/API_docs/constructors/payments.validatedRequestedInfo.html) = \['id' => [string](/API_docs/types/string.html), 'shipping_options' => \[[ShippingOption](/API_docs/types/ShippingOption.html)\], \];<a name="payments.validatedRequestedInfo"></a>  
@@ -3806,6 +3851,9 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 <br><br>[$recentStory](/API_docs/constructors/recentStory.html) = \['live' => [Bool](/API_docs/types/Bool.html), 'max_id' => [int](/API_docs/types/int.html), \];<a name="recentStory"></a>  
 
 ***
+<br><br>[$rect](/API_docs/constructors/rect.html) = \['x' => [int](/API_docs/types/int.html), 'y' => [int](/API_docs/types/int.html), 'w' => [int](/API_docs/types/int.html), 'h' => [int](/API_docs/types/int.html), \];<a name="rect"></a>  
+
+***
 <br><br>[$replyInlineMarkup](/API_docs/constructors/replyInlineMarkup.html) = \['force_reply' => [Bool](/API_docs/types/Bool.html), 'rows' => \[[KeyboardInlineButtonRow](/API_docs/types/KeyboardInlineButtonRow.html)\], \];<a name="replyInlineMarkup"></a>  
 
 ***
@@ -4079,6 +4127,33 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 <br><br>[$shippingOption](/API_docs/constructors/shippingOption.html) = \['id' => [string](/API_docs/types/string.html), 'title' => [string](/API_docs/types/string.html), 'prices' => \[[LabeledPrice](/API_docs/types/LabeledPrice.html)\], \];<a name="shippingOption"></a>  
 
 ***
+<br><br>[$simBindPromptBind](/API_docs/constructors/simBindPromptBind.html) = \[\];<a name="simBindPromptBind"></a>  
+
+***
+<br><br>[$simBindPromptPermission](/API_docs/constructors/simBindPromptPermission.html) = \[\];<a name="simBindPromptPermission"></a>  
+
+***
+<br><br>[$simBindPromptWarning](/API_docs/constructors/simBindPromptWarning.html) = \[\];<a name="simBindPromptWarning"></a>  
+
+***
+<br><br>[$simMatchStatusMatched](/API_docs/constructors/simMatchStatusMatched.html) = \[\];<a name="simMatchStatusMatched"></a>  
+
+***
+<br><br>[$simMatchStatusNoNumberOnSim](/API_docs/constructors/simMatchStatusNoNumberOnSim.html) = \[\];<a name="simMatchStatusNoNumberOnSim"></a>  
+
+***
+<br><br>[$simMatchStatusNoPermission](/API_docs/constructors/simMatchStatusNoPermission.html) = \[\];<a name="simMatchStatusNoPermission"></a>  
+
+***
+<br><br>[$simMatchStatusNumberMismatch](/API_docs/constructors/simMatchStatusNumberMismatch.html) = \[\];<a name="simMatchStatusNumberMismatch"></a>  
+
+***
+<br><br>[$simMatchStatusSimMissing](/API_docs/constructors/simMatchStatusSimMissing.html) = \[\];<a name="simMatchStatusSimMissing"></a>  
+
+***
+<br><br>[$simMatchStatusUnsupported](/API_docs/constructors/simMatchStatusUnsupported.html) = \[\];<a name="simMatchStatusUnsupported"></a>  
+
+***
 <br><br>[$smsJob](/API_docs/constructors/smsJob.html) = \['job_id' => [string](/API_docs/types/string.html), 'phone_number' => [string](/API_docs/types/string.html), 'text' => [string](/API_docs/types/string.html), \];<a name="smsJob"></a>  
 
 ***
@@ -4172,7 +4247,7 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 <br><br>[$starGiftCollection](/API_docs/constructors/starGiftCollection.html) = \['collection_id' => [int](/API_docs/types/int.html), 'title' => [string](/API_docs/types/string.html), 'icon' => [Document](/API_docs/types/Document.html), 'gifts_count' => [int](/API_docs/types/int.html), 'hash' => [long](/API_docs/types/long.html), \];<a name="starGiftCollection"></a>  
 
 ***
-<br><br>[$starGiftUnique](/API_docs/constructors/starGiftUnique.html) = \['require_premium' => [Bool](/API_docs/types/Bool.html), 'resale_ton_only' => [Bool](/API_docs/types/Bool.html), 'theme_available' => [Bool](/API_docs/types/Bool.html), 'burned' => [Bool](/API_docs/types/Bool.html), 'crafted' => [Bool](/API_docs/types/Bool.html), 'onchain_sale' => [Bool](/API_docs/types/Bool.html), 'fixed_sale' => [Bool](/API_docs/types/Bool.html), 'my_sale' => [Bool](/API_docs/types/Bool.html), 'offer_min_amount' => [long](/API_docs/types/long.html), 'fee_bps' => [int](/API_docs/types/int.html), 'id' => [long](/API_docs/types/long.html), 'gift_id' => [long](/API_docs/types/long.html), 'title' => [string](/API_docs/types/string.html), 'slug' => [string](/API_docs/types/string.html), 'num' => [int](/API_docs/types/int.html), 'owner_id' => [Peer](/API_docs/types/Peer.html), 'owner_name' => [string](/API_docs/types/string.html), 'owner_address' => [string](/API_docs/types/string.html), 'attributes' => \[[StarGiftAttribute](/API_docs/types/StarGiftAttribute.html)\], 'availability_issued' => [int](/API_docs/types/int.html), 'availability_total' => [int](/API_docs/types/int.html), 'gift_address' => [string](/API_docs/types/string.html), 'resell_amount' => \[[StarsAmount](/API_docs/types/StarsAmount.html)\], 'released_by' => [Peer](/API_docs/types/Peer.html), 'value_amount' => [long](/API_docs/types/long.html), 'value_currency' => [string](/API_docs/types/string.html), 'value_usd_amount' => [long](/API_docs/types/long.html), 'theme_peer' => [Peer](/API_docs/types/Peer.html), 'peer_color' => [PeerColor](/API_docs/types/PeerColor.html), 'host_id' => [Peer](/API_docs/types/Peer.html), 'offer_min_stars' => [int](/API_docs/types/int.html), 'craft_chance_permille' => [int](/API_docs/types/int.html), \];<a name="starGiftUnique"></a>  
+<br><br>[$starGiftUnique](/API_docs/constructors/starGiftUnique.html) = \['require_premium' => [Bool](/API_docs/types/Bool.html), 'resale_ton_only' => [Bool](/API_docs/types/Bool.html), 'theme_available' => [Bool](/API_docs/types/Bool.html), 'burned' => [Bool](/API_docs/types/Bool.html), 'crafted' => [Bool](/API_docs/types/Bool.html), 'onchain_sale' => [Bool](/API_docs/types/Bool.html), 'fixed_sale' => [Bool](/API_docs/types/Bool.html), 'my_sale' => [Bool](/API_docs/types/Bool.html), 'offer_min_amount' => [long](/API_docs/types/long.html), 'fee_bps' => [int](/API_docs/types/int.html), 'id' => [long](/API_docs/types/long.html), 'gift_id' => [long](/API_docs/types/long.html), 'title' => [string](/API_docs/types/string.html), 'slug' => [string](/API_docs/types/string.html), 'num' => [int](/API_docs/types/int.html), 'owner_id' => [Peer](/API_docs/types/Peer.html), 'owner_name' => [string](/API_docs/types/string.html), 'owner_address' => [string](/API_docs/types/string.html), 'attributes' => \[[StarGiftAttribute](/API_docs/types/StarGiftAttribute.html)\], 'availability_issued' => [int](/API_docs/types/int.html), 'availability_total' => [int](/API_docs/types/int.html), 'gift_address' => [string](/API_docs/types/string.html), 'resell_amount' => \[[StarsAmount](/API_docs/types/StarsAmount.html)\], 'released_by' => [Peer](/API_docs/types/Peer.html), 'value_amount' => [long](/API_docs/types/long.html), 'value_currency' => [string](/API_docs/types/string.html), 'value_usd_amount' => [long](/API_docs/types/long.html), 'theme_peer' => [Peer](/API_docs/types/Peer.html), 'peer_color' => [PeerColor](/API_docs/types/PeerColor.html), 'host_id' => [Peer](/API_docs/types/Peer.html), 'offer_min_stars' => [int](/API_docs/types/int.html), 'craft_chance_permille' => [int](/API_docs/types/int.html), 'value_week_ago_usd_amount' => [long](/API_docs/types/long.html), \];<a name="starGiftUnique"></a>  
 
 ***
 <br><br>[$starGiftUpgradePrice](/API_docs/constructors/starGiftUpgradePrice.html) = \['date' => [int](/API_docs/types/int.html), 'upgrade_stars' => [long](/API_docs/types/long.html), \];<a name="starGiftUpgradePrice"></a>  
@@ -4589,7 +4664,13 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 <br><br>[$transcriptionModel](/API_docs/constructors/transcriptionModel.html) = \['document' => [Document](/API_docs/types/Document.html), 'languages' => \[[string](/API_docs/types/string.html)\], 'version' => [int](/API_docs/types/int.html), \];<a name="transcriptionModel"></a>  
 
 ***
+<br><br>[$transcriptionTimestamp](/API_docs/constructors/transcriptionTimestamp.html) = \['offset' => [int](/API_docs/types/int.html), 'time_ms' => [int](/API_docs/types/int.html), \];<a name="transcriptionTimestamp"></a>  
+
+***
 <br><br>[$true](/API_docs/constructors/true.html) = \[\];<a name="true"></a>  
+
+***
+<br><br>[$updateAgentSettings](/API_docs/constructors/updateAgentSettings.html) = \['settings' => [agent.Settings](/API_docs/types/agent.Settings.html), \];<a name="updateAgentSettings"></a>  
 
 ***
 <br><br>[$updateAiComposeTones](/API_docs/constructors/updateAiComposeTones.html) = \[\];<a name="updateAiComposeTones"></a>  
@@ -4700,7 +4781,7 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 <br><br>[$updateChannelReadMessagesContents](/API_docs/constructors/updateChannelReadMessagesContents.html) = \['channel_id' => [long](/API_docs/types/long.html), 'top_msg_id' => [int](/API_docs/types/int.html), 'saved_peer_id' => [Peer](/API_docs/types/Peer.html), 'messages' => \[[int](/API_docs/types/int.html)\], \];<a name="updateChannelReadMessagesContents"></a>  
 
 ***
-<br><br>[$updateChannelTooLong](/API_docs/constructors/updateChannelTooLong.html) = \['channel_id' => [long](/API_docs/types/long.html), 'pts' => [int](/API_docs/types/int.html), 'last_msg_id' => [int](/API_docs/types/int.html), 'last_msg_date' => [int](/API_docs/types/int.html), 'last_message' => [Message](/API_docs/types/Message.html), \];<a name="updateChannelTooLong"></a>  
+<br><br>[$updateChannelTooLong](/API_docs/constructors/updateChannelTooLong.html) = \['channel_id' => [long](/API_docs/types/long.html), 'pts' => [int](/API_docs/types/int.html), 'last_msg_id' => [int](/API_docs/types/int.html), 'last_msg_date' => [int](/API_docs/types/int.html), 'last_message' => [Message](/API_docs/types/Message.html), 'read_inbox_max_id' => [int](/API_docs/types/int.html), 'read_outbox_max_id' => [int](/API_docs/types/int.html), \];<a name="updateChannelTooLong"></a>  
 
 ***
 <br><br>[$updateChannelUserTyping](/API_docs/constructors/updateChannelUserTyping.html) = \['channel_id' => [long](/API_docs/types/long.html), 'top_msg_id' => [int](/API_docs/types/int.html), 'from_id' => [Peer](/API_docs/types/Peer.html), 'action' => [SendMessageAction](/API_docs/types/SendMessageAction.html), \];<a name="updateChannelUserTyping"></a>  
@@ -4758,6 +4839,9 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 
 ***
 <br><br>[$updateDeleteMessages](/API_docs/constructors/updateDeleteMessages.html) = \['messages' => \[[int](/API_docs/types/int.html)\], 'pts' => [int](/API_docs/types/int.html), 'pts_count' => [int](/API_docs/types/int.html), \];<a name="updateDeleteMessages"></a>  
+
+***
+<br><br>[$updateDeleteMessagesUpTo](/API_docs/constructors/updateDeleteMessagesUpTo.html) = \['peer' => [long](/API_docs/types/long.html), 'top_msg_id' => [int](/API_docs/types/int.html), 'max_id' => [int](/API_docs/types/int.html), 'pts' => [int](/API_docs/types/int.html), 'pts_count' => [int](/API_docs/types/int.html), \];<a name="updateDeleteMessagesUpTo"></a>  
 
 ***
 <br><br>[$updateDeleteQuickReply](/API_docs/constructors/updateDeleteQuickReply.html) = \['shortcut_id' => [int](/API_docs/types/int.html), \];<a name="updateDeleteQuickReply"></a>  
@@ -5102,10 +5186,10 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 <br><br>[$updateTheme](/API_docs/constructors/updateTheme.html) = \['theme' => [Theme](/API_docs/types/Theme.html), \];<a name="updateTheme"></a>  
 
 ***
-<br><br>[$updateTranscribedAudio](/API_docs/constructors/updateTranscribedAudio.html) = \['pending' => [Bool](/API_docs/types/Bool.html), 'peer' => [long](/API_docs/types/long.html), 'msg_id' => [int](/API_docs/types/int.html), 'transcription_id' => [long](/API_docs/types/long.html), 'text' => [string](/API_docs/types/string.html), \];<a name="updateTranscribedAudio"></a>  
+<br><br>[$updateTranscribedAudio](/API_docs/constructors/updateTranscribedAudio.html) = \['pending' => [Bool](/API_docs/types/Bool.html), 'peer' => [long](/API_docs/types/long.html), 'msg_id' => [int](/API_docs/types/int.html), 'transcription_id' => [long](/API_docs/types/long.html), 'text' => [string](/API_docs/types/string.html), 'timestamps' => \[[TranscriptionTimestamp](/API_docs/types/TranscriptionTimestamp.html)\], \];<a name="updateTranscribedAudio"></a>  
 
 ***
-<br><br>[$updateTranscribedAudioFile](/API_docs/constructors/updateTranscribedAudioFile.html) = \['pending' => [Bool](/API_docs/types/Bool.html), 'transcription_id' => [long](/API_docs/types/long.html), 'text' => [string](/API_docs/types/string.html), \];<a name="updateTranscribedAudioFile"></a>  
+<br><br>[$updateTranscribedAudioFile](/API_docs/constructors/updateTranscribedAudioFile.html) = \['pending' => [Bool](/API_docs/types/Bool.html), 'transcription_id' => [long](/API_docs/types/long.html), 'text' => [string](/API_docs/types/string.html), 'timestamps' => \[[TranscriptionTimestamp](/API_docs/types/TranscriptionTimestamp.html)\], \];<a name="updateTranscribedAudioFile"></a>  
 
 ***
 <br><br>[$updateUser](/API_docs/constructors/updateUser.html) = \['user_id' => [long](/API_docs/types/long.html), \];<a name="updateUser"></a>  
@@ -5264,6 +5348,42 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 <br><br>[$vector](/API_docs/constructors/vector.html) = \[\];<a name="vector"></a>  
 
 ***
+<br><br>[$videoMessageDisplayMetadata](/API_docs/constructors/videoMessageDisplayMetadata.html) = \['events' => \[[VideoMessageTrackEvent](/API_docs/types/VideoMessageTrackEvent.html)\], \];<a name="videoMessageDisplayMetadata"></a>  
+
+***
+<br><br>[$videoMessageMappedTrack](/API_docs/constructors/videoMessageMappedTrack.html) = \['rect' => [Rect](/API_docs/types/Rect.html), \];<a name="videoMessageMappedTrack"></a>  
+
+***
+<br><br>[$videoMessageShapeCircle](/API_docs/constructors/videoMessageShapeCircle.html) = \[\];<a name="videoMessageShapeCircle"></a>  
+
+***
+<br><br>[$videoMessageShapeHeart](/API_docs/constructors/videoMessageShapeHeart.html) = \[\];<a name="videoMessageShapeHeart"></a>  
+
+***
+<br><br>[$videoMessageShapeHexagon](/API_docs/constructors/videoMessageShapeHexagon.html) = \[\];<a name="videoMessageShapeHexagon"></a>  
+
+***
+<br><br>[$videoMessageShapeSquircle](/API_docs/constructors/videoMessageShapeSquircle.html) = \[\];<a name="videoMessageShapeSquircle"></a>  
+
+***
+<br><br>[$videoMessageTrackEvent](/API_docs/constructors/videoMessageTrackEvent.html) = \['instant' => [Bool](/API_docs/types/Bool.html), 'pts' => [long](/API_docs/types/long.html), 'data' => [VideoMessageTrackEventData](/API_docs/types/VideoMessageTrackEventData.html), \];<a name="videoMessageTrackEvent"></a>  
+
+***
+<br><br>[$videoMessageTrackEventDataLayout](/API_docs/constructors/videoMessageTrackEventDataLayout.html) = \['swapped' => [Bool](/API_docs/types/Bool.html), 'pip' => [Bool](/API_docs/types/Bool.html), \];<a name="videoMessageTrackEventDataLayout"></a>  
+
+***
+<br><br>[$videoMessageTrackEventDataPipCorner](/API_docs/constructors/videoMessageTrackEventDataPipCorner.html) = \['left' => [Bool](/API_docs/types/Bool.html), 'bottom' => [Bool](/API_docs/types/Bool.html), \];<a name="videoMessageTrackEventDataPipCorner"></a>  
+
+***
+<br><br>[$videoMessageTrackEventDataPipMove](/API_docs/constructors/videoMessageTrackEventDataPipMove.html) = \['x' => [int](/API_docs/types/int.html), 'y' => [int](/API_docs/types/int.html), \];<a name="videoMessageTrackEventDataPipMove"></a>  
+
+***
+<br><br>[$videoMessageTrackEventDataShape](/API_docs/constructors/videoMessageTrackEventDataShape.html) = \['shape' => [VideoMessageShape](/API_docs/types/VideoMessageShape.html), \];<a name="videoMessageTrackEventDataShape"></a>  
+
+***
+<br><br>[$videoMessageTrackEventDataTrackMap](/API_docs/constructors/videoMessageTrackEventDataTrackMap.html) = \['primary' => [VideoMessageMappedTrack](/API_docs/types/VideoMessageMappedTrack.html), 'secondary' => [VideoMessageMappedTrack](/API_docs/types/VideoMessageMappedTrack.html), \];<a name="videoMessageTrackEventDataTrackMap"></a>  
+
+***
 <br><br>[$videoSize](/API_docs/constructors/videoSize.html) = \['type' => [string](/API_docs/types/string.html), 'w' => [int](/API_docs/types/int.html), 'h' => [int](/API_docs/types/int.html), 'size' => [int](/API_docs/types/int.html), 'video_start_ts' => [double](/API_docs/types/double.html), \];<a name="videoSize"></a>  
 
 ***
@@ -5285,7 +5405,7 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 <br><br>[$wallPaperSettings](/API_docs/constructors/wallPaperSettings.html) = \['blur' => [Bool](/API_docs/types/Bool.html), 'motion' => [Bool](/API_docs/types/Bool.html), 'background_color' => [int](/API_docs/types/int.html), 'second_background_color' => [int](/API_docs/types/int.html), 'third_background_color' => [int](/API_docs/types/int.html), 'fourth_background_color' => [int](/API_docs/types/int.html), 'intensity' => [int](/API_docs/types/int.html), 'rotation' => [int](/API_docs/types/int.html), 'emoticon' => [string](/API_docs/types/string.html), \];<a name="wallPaperSettings"></a>  
 
 ***
-<br><br>[$wallet.card](/API_docs/constructors/wallet.card.html) = \['stickers' => \[[wallet.CardSticker](/API_docs/types/wallet.CardSticker.html)\], 'bg_nft_item' => [wallet.NftItem](/API_docs/types/wallet.NftItem.html), 'address' => [string](/API_docs/types/string.html), 'balance' => [long](/API_docs/types/long.html), \];<a name="wallet.card"></a>  
+<br><br>[$wallet.card](/API_docs/constructors/wallet.card.html) = \['stickers' => \[[wallet.CardSticker](/API_docs/types/wallet.CardSticker.html)\], 'bg_nft_item' => [wallet.NftItem](/API_docs/types/wallet.NftItem.html), 'address' => [string](/API_docs/types/string.html), 'balance' => [long](/API_docs/types/long.html), 'staked_balance' => [long](/API_docs/types/long.html), 'monthly_profit' => [long](/API_docs/types/long.html), \];<a name="wallet.card"></a>  
 
 ***
 <br><br>[$wallet.cardSticker](/API_docs/constructors/wallet.cardSticker.html) = \['coordinates' => [MediaAreaCoordinates](/API_docs/types/MediaAreaCoordinates.html), 'nft' => [wallet.NftItem](/API_docs/types/wallet.NftItem.html), \];<a name="wallet.cardSticker"></a>  

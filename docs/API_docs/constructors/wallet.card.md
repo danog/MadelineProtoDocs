@@ -18,6 +18,8 @@ redirect_from: /API_docs/constructors/wallet_card.html
 |bg\_nft\_item|[wallet.NftItem](/API_docs/constructors/wallet.NftItem.html) | Optional|
 |address|[string](/API_docs/types/string.html) | Yes|
 |balance|[long](/API_docs/types/long.html) | Yes|
+|staked\_balance|[long](/API_docs/types/long.html) | Optional|
+|monthly\_profit|[long](/API_docs/types/long.html) | Optional|
 
 
 
@@ -27,5 +29,5 @@ redirect_from: /API_docs/constructors/wallet_card.html
 ### Example:
 
 ```
-$wallet_card = ['_' => 'wallet.card', 'stickers' => [wallet.CardSticker, wallet.CardSticker], 'bg_nft_item' => wallet.NftItem, 'address' => 'string', 'balance' => long];
+$wallet_card = ['_' => 'wallet.card', 'stickers' => [wallet.CardSticker, wallet.CardSticker], 'bg_nft_item' => wallet.NftItem, 'address' => 'string', 'balance' => long, 'staked_balance' => long, 'monthly_profit' => long];
 ```  

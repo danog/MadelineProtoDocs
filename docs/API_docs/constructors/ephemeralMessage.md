@@ -17,6 +17,7 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 |welcome\_template|[Bool](/API_docs/types/Bool.html) | Optional|
 |invert\_media|[Bool](/API_docs/types/Bool.html) | Optional|
 |noforwards|[Bool](/API_docs/types/Bool.html) | Optional|
+|transcribed|[Bool](/API_docs/types/Bool.html) | Optional|
 |id|[int](/API_docs/types/int.html) | Yes|
 |from\_id|[Peer](/API_docs/types/Peer.html) | Yes|
 |peer\_id|[Peer](/API_docs/types/Peer.html) | Optional|
@@ -24,6 +25,7 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 |top\_msg\_id|[int](/API_docs/types/int.html) | Optional|
 |date|[int](/API_docs/types/int.html) | Yes|
 |message|[string](/API_docs/types/string.html) | Yes|
+|transcription\_timestamps|Array of [TranscriptionTimestamp](/API_docs/types/TranscriptionTimestamp.html) | Optional|
 |entities|Array of [MessageEntity](/API_docs/types/MessageEntity.html) | Optional|
 |parse\_mode| [string](/API_docs/types/string.html) | Whether to parse HTML or Markdown markup in the message| Optional |
 |media|[MessageMedia](/API_docs/types/MessageMedia.html) | Optional|
@@ -101,5 +103,5 @@ pre-formatted fixed-width code block written in the PHP programming language
 ### Example:
 
 ```
-$ephemeralMessage = ['_' => 'ephemeralMessage', 'out' => Bool, 'welcome_template' => Bool, 'invert_media' => Bool, 'noforwards' => Bool, 'id' => int, 'from_id' => Peer, 'peer_id' => Peer, 'receiver_id' => long, 'top_msg_id' => int, 'date' => int, 'message' => 'string', 'entities' => [MessageEntity, MessageEntity]parse_mode: 'string', , 'media' => MessageMedia, 'reply_markup' => ReplyMarkup, 'reply_to' => MessageReplyHeader, 'rich_message' => RichMessage, 'chat_instance' => long, 'anchor_msg_id' => int];
+$ephemeralMessage = ['_' => 'ephemeralMessage', 'out' => Bool, 'welcome_template' => Bool, 'invert_media' => Bool, 'noforwards' => Bool, 'transcribed' => Bool, 'id' => int, 'from_id' => Peer, 'peer_id' => Peer, 'receiver_id' => long, 'top_msg_id' => int, 'date' => int, 'message' => 'string', 'transcription_timestamps' => [TranscriptionTimestamp, TranscriptionTimestamp], 'entities' => [MessageEntity, MessageEntity]parse_mode: 'string', , 'media' => MessageMedia, 'reply_markup' => ReplyMarkup, 'reply_to' => MessageReplyHeader, 'rich_message' => RichMessage, 'chat_instance' => long, 'anchor_msg_id' => int];
 ```  

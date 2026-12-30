@@ -16,6 +16,7 @@ An account with this phone number doesn't exist on telegram: the user has to [en
 
 | Name     |    Type       | Required | Description |
 |----------|---------------|----------|-------------|
+|sim\_check\_required|[Bool](/API_docs/types/Bool.html) | Optional|
 |terms\_of\_service|[help.TermsOfService](/API_docs/constructors/help.TermsOfService.html) | Optional|Telegram's terms of service: the user must read and accept the terms of service before signing up to telegram|
 
 
@@ -26,5 +27,5 @@ An account with this phone number doesn't exist on telegram: the user has to [en
 ### Example:
 
 ```
-$auth_authorizationSignUpRequired = ['_' => 'auth.authorizationSignUpRequired', 'terms_of_service' => help.TermsOfService];
+$auth_authorizationSignUpRequired = ['_' => 'auth.authorizationSignUpRequired', 'sim_check_required' => Bool, 'terms_of_service' => help.TermsOfService];
 ```  

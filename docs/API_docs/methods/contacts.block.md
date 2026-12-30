@@ -18,6 +18,7 @@ Adds a peer to a blocklist, see [here »](https://core.telegram.org/api/block) f
 | Name     |    Type       | Description | Required |
 |----------|---------------|-------------|----------|
 |my\_stories\_from|[Bool](/API_docs/types/Bool.html) | Whether the peer should be added to the story blocklist; if not set, the peer will be added to the main blocklist, see [here »](https://core.telegram.org/api/block) for more info. | Optional|
+|until\_date|[int](/API_docs/types/int.html) |  | Optional|
 |id|[Username, chat ID, Update, Message or InputPeer](/API_docs/types/InputPeer.html) | Peer | Optional|
 
 
@@ -44,6 +45,6 @@ include 'madeline.php';
 $MadelineProto = new \danog\MadelineProto\API('session.madeline');
 $MadelineProto->start();
 
-$Bool = $MadelineProto->contacts->block(my_stories_from: $Bool, id: $InputPeer, );
+$Bool = $MadelineProto->contacts->block(my_stories_from: $Bool, until_date: $int, id: $InputPeer, );
 ```
 

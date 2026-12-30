@@ -375,6 +375,10 @@ image: https://docs.madelineproto.xyz/favicons/android-chrome-256x256.png
 
 [updateForYouSettings](/API_docs/constructors/updateForYouSettings.html)  
 
+[updateDeleteMessagesUpTo](/API_docs/constructors/updateDeleteMessagesUpTo.html)  
+
+[updateAgentSettings](/API_docs/constructors/updateAgentSettings.html)  
+
 
 
 ### Methods that return an object of this type (methods):

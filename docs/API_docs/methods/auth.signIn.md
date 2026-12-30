@@ -17,6 +17,7 @@ You cannot use this method directly, use the completePhoneLogin method instead (
 
 | Name     |    Type       | Description | Required |
 |----------|---------------|-------------|----------|
+|auto\_code\_entry|[Bool](/API_docs/types/Bool.html) |  | Optional|
 |phone\_number|[string](/API_docs/types/string.html) | Phone number in the international format | Optional|
 |phone\_code\_hash|[string](/API_docs/types/string.html) | SMS-message ID, obtained from [auth.sendCode](../methods/auth.sendCode.html) | Optional|
 |phone\_code|[string](/API_docs/types/string.html) | Valid numerical code from the SMS-message | Optional|
@@ -46,6 +47,6 @@ include 'madeline.php';
 $MadelineProto = new \danog\MadelineProto\API('session.madeline');
 $MadelineProto->start();
 
-$auth_Authorization = $MadelineProto->auth->signIn(phone_number: 'string', phone_code_hash: 'string', phone_code: 'string', email_verification: $EmailVerification, );
+$auth_Authorization = $MadelineProto->auth->signIn(auto_code_entry: $Bool, phone_number: 'string', phone_code_hash: 'string', phone_code: 'string', email_verification: $EmailVerification, );
 ```
 

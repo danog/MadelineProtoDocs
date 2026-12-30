@@ -19,8 +19,10 @@ Edit an inline bot message
 |----------|---------------|-------------|----------|
 |no\_webpage|[Bool](/API_docs/types/Bool.html) | Disable webpage preview | Optional|
 |invert\_media|[Bool](/API_docs/types/Bool.html) | If set, any eventual webpage preview will be shown on top of the message instead of at the bottom. | Optional|
+|transcribed|[Bool](/API_docs/types/Bool.html) |  | Optional|
 |id|[InputBotInlineMessageID](/API_docs/types/InputBotInlineMessageID.html) | Sent inline message ID | Yes|
 |message|[string](/API_docs/types/string.html) | Message | Optional|
+|transcription\_timestamps|Array of [TranscriptionTimestamp](/API_docs/types/TranscriptionTimestamp.html) |  | Optional|
 |media|[MessageMedia, Update, Message or InputMedia](/API_docs/types/InputMedia.html) | Media | Optional|
 |reply\_markup|[ReplyMarkup](/API_docs/types/ReplyMarkup.html) | Reply markup for inline keyboards | Optional|
 |entities|Array of [MessageEntity](/API_docs/types/MessageEntity.html) | [Message entities for styled text](https://core.telegram.org/api/entities) | Optional|
@@ -51,7 +53,7 @@ include 'madeline.php';
 $MadelineProto = new \danog\MadelineProto\API('session.madeline');
 $MadelineProto->start();
 
-$Bool = $MadelineProto->messages->editInlineBotMessage(no_webpage: $Bool, invert_media: $Bool, id: $InputBotInlineMessageID, message: 'string', media: $InputMedia, reply_markup: $ReplyMarkup, entities: [$MessageEntity, $MessageEntity], parse_mode: 'string', rich_message: $InputRichMessage, );
+$Bool = $MadelineProto->messages->editInlineBotMessage(no_webpage: $Bool, invert_media: $Bool, transcribed: $Bool, id: $InputBotInlineMessageID, message: 'string', transcription_timestamps: [$TranscriptionTimestamp, $TranscriptionTimestamp], media: $InputMedia, reply_markup: $ReplyMarkup, entities: [$MessageEntity, $MessageEntity], parse_mode: 'string', rich_message: $InputRichMessage, );
 ```
 
 

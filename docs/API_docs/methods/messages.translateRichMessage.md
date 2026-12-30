@@ -20,6 +20,7 @@ redirect_from: /API_docs/methods/messages_translateRichMessage.html
 |text|Array of [InputRichMessage](/API_docs/types/InputRichMessage.html) | Optional|
 |to\_lang|[string](/API_docs/types/string.html) | Optional|
 |tone|[string](/API_docs/types/string.html) | Optional|
+|ref|[string](/API_docs/types/string.html) | Optional|
 
 
 ### Return type: [messages.TranslatedRichMessage](/API_docs/types/messages.TranslatedRichMessage.html)
@@ -45,6 +46,6 @@ include 'madeline.php';
 $MadelineProto = new \danog\MadelineProto\API('session.madeline');
 $MadelineProto->start();
 
-$messages_TranslatedRichMessage = $MadelineProto->messages->translateRichMessage(peer: $InputPeer, id: [$int, $int], text: [$InputRichMessage, $InputRichMessage], to_lang: 'string', tone: 'string', );
+$messages_TranslatedRichMessage = $MadelineProto->messages->translateRichMessage(peer: $InputPeer, id: [$int, $int], text: [$InputRichMessage, $InputRichMessage], to_lang: 'string', tone: 'string', ref: 'string', );
 ```
 

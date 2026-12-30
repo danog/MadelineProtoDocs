@@ -22,6 +22,8 @@ Set localized name, about text and description of a bot (or of the current accou
 |name|[string](/API_docs/types/string.html) | New bot name | Optional|
 |about|[string](/API_docs/types/string.html) | New about text | Optional|
 |description|[string](/API_docs/types/string.html) | New description | Optional|
+|description\_photo|[MessageMedia, Update, Message or InputPhoto](/API_docs/types/InputPhoto.html) |  | Optional|
+|description\_document|[MessageMedia, Update, Message or InputDocument](/API_docs/types/InputDocument.html) |  | Optional|
 
 
 ### Return type: [Bool](/API_docs/types/Bool.html)
@@ -47,6 +49,6 @@ include 'madeline.php';
 $MadelineProto = new \danog\MadelineProto\API('session.madeline');
 $MadelineProto->start();
 
-$Bool = $MadelineProto->bots->setBotInfo(bot: $InputUser, lang_code: 'string', name: 'string', about: 'string', description: 'string', );
+$Bool = $MadelineProto->bots->setBotInfo(bot: $InputUser, lang_code: 'string', name: 'string', about: 'string', description: 'string', description_photo: $InputPhoto, description_document: $InputDocument, );
 ```
 
