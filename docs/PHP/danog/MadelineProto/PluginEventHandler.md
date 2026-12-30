@@ -44,6 +44,7 @@ Plugin event handler class.
 * `$toncenter`: `\danog\MadelineProto\Namespace\Toncenter` 
 * `$wallet`: `\danog\MadelineProto\Namespace\Wallet` 
 * `$feed`: `\danog\MadelineProto\Namespace\Feed` 
+* `$agent`: `\danog\MadelineProto\Namespace\Agent` 
 
 ## Method list:
 * [`getPluginPaths(): array|string|null`](#getPluginPaths)

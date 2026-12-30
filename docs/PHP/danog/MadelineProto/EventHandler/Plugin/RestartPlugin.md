@@ -44,6 +44,7 @@ Plugin that offers a /restart command to admins that can be used to restart the 
 * `$toncenter`: `\danog\MadelineProto\Namespace\Toncenter` 
 * `$wallet`: `\danog\MadelineProto\Namespace\Wallet` 
 * `$feed`: `\danog\MadelineProto\Namespace\Feed` 
+* `$agent`: `\danog\MadelineProto\Namespace\Agent` 
 
 ## Method list:
 * [`cmd(\danog\MadelineProto\EventHandler\SimpleFilter\Incoming&danog\MadelineProto\EventHandler\Message&danog\MadelineProto\EventHandler\SimpleFilter\FromAdmin $_): void`](#cmd)

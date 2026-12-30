@@ -44,6 +44,7 @@ Event handler.
 * `$toncenter`: `\danog\MadelineProto\Namespace\Toncenter` 
 * `$wallet`: `\danog\MadelineProto\Namespace\Wallet` 
 * `$feed`: `\danog\MadelineProto\Namespace\Feed` 
+* `$agent`: `\danog\MadelineProto\Namespace\Agent` 
 
 ## Method list:
 * [`startAndLoop(string $session, ?\danog\MadelineProto\SettingsAbstract $settings = NULL): void`](#startAndLoop)
