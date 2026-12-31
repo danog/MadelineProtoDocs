@@ -72,7 +72,7 @@ Created by [Daniil Gentili](https://daniil.it), licensed under AGPLv3, based on 
 
 While writing this client, I looked at many projects for inspiration and help. Here's the full list:
 
-[tdesktop](github.com/telegramdesktop/tdesktop/)
+[tdesktop](https://github.com/telegramdesktop/tdesktop/)
 
 [td](https://github.com/tdlib/td)
 
