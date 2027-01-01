@@ -28,12 +28,13 @@ To fix a wrong or missing string:
 3. Change only the value, never the key.
    Keep the same placeholders and HTML tags as the English string. A string whose placeholders or tags don't match `en.json` is ignored, and users see the English text instead. A missing or empty string also shows in English.
    To fix the English text itself, edit `en.json`.
-4. Check your change by running `php tools/translator.php` from the repository root: it prints every string it ignores because its placeholders or tags don't match.
-   The command also rewrites `src/Lang.php`, which is generated: don't commit that file (`git checkout src/Lang.php`).
-5. Commit only the files in `langs/` and open a pull request against `v8`, naming the language in the title (e.g. "Italian: fix the login prompts").
-   You don't need to bump the version or pick a release label: the maintainers handle that.
+4. Regenerate `src/Lang.php`, which is built from `langs/` and never edited by hand: run `composer install`, then `php tools/translator.php && composer cs-fix -- src/Lang.php` from the repository root.
+   `tools/translator.php` prints every string it ignores because its placeholders or tags don't match.
+5. Commit the files in `langs/` together with `src/Lang.php`, and open a pull request against `v8`, naming the language in the title (e.g. "Italian: fix the login prompts").
+   The CI fails with "Please run composer build!" if `src/Lang.php` doesn't match `langs/`.
+6. A translation fix ships in a patch release: if the `version` check of the pull request fails, bump the `RELEASE` constant of `src/API.php` with the command it prints.
 
-Once the pull request is merged, the automatic build regenerates `src/Lang.php` from `langs/`, and the next release ships your fix.
+Once the pull request is merged, the next release ships your fix.
 MadelineProto picks the language from the browser (`Accept-Language`) on the web, and from the `LANG` environment variable on the command line.
 
 ## Contribution guide
