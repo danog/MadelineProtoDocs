@@ -16,8 +16,25 @@ You can contribute in various ways.
 
 You can help by translating MadelineProto in your language.
 
-The translations are the JSON files in the [langs directory &raquo;](https://github.com/danog/MadelineProto/tree/v8/langs), one per language, named by its language code (`en.json` is the reference): edit the one of your language (or add it, with the keys of `en.json`) and open a pull request.  
+The translations are the JSON files in the [langs directory &raquo;](https://github.com/danog/MadelineProto/tree/v8/langs), one per language, named by its language code (`en.json` is the reference, the English text of every string): edit the one of your language (or add it, with the keys of `en.json`) and open a pull request.  
 Keep the placeholders (`%s`, `%d`, `%%`) and the HTML tags as they are.
+
+### Fixing a translation
+
+To fix a wrong or missing string:
+
+1. Fork [MadelineProto](https://github.com/danog/MadelineProto) and create a branch off `v8`.
+2. Find the string: search `langs/xx.json` (`xx` is your language's code) for the wrong text, or search `en.json` for the English text to get its key, then look for that key in your file.
+3. Change only the value, never the key.
+   Keep the same placeholders and HTML tags as the English string. A string whose placeholders or tags don't match `en.json` is ignored, and users see the English text instead. A missing or empty string also shows in English.
+   To fix the English text itself, edit `en.json`.
+4. Check your change by running `php tools/translator.php` from the repository root: it prints every string it ignores because its placeholders or tags don't match.
+   The command also rewrites `src/Lang.php`, which is generated: don't commit that file (`git checkout src/Lang.php`).
+5. Commit only the files in `langs/` and open a pull request against `v8`, naming the language in the title (e.g. "Italian: fix the login prompts").
+   You don't need to bump the version or pick a release label: the maintainers handle that.
+
+Once the pull request is merged, the automatic build regenerates `src/Lang.php` from `langs/`, and the next release ships your fix.
+MadelineProto picks the language from the browser (`Accept-Language`) on the web, and from the `LANG` environment variable on the command line.
 
 ## Contribution guide
 
